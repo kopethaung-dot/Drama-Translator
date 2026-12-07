@@ -80,6 +80,12 @@
 .ctarr.l{left:1px;border-radius:13px 0 0 13px;background:linear-gradient(to right,var(--surface2) 55%,transparent)}
 .ctarr.r{right:1px;border-radius:0 13px 13px 0;background:linear-gradient(to left,var(--surface2) 55%,transparent)}
 .ctarr.on{display:grid}.ctarr svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ctwrap.hasx{padding-right:52px}.ctwrap.hasx .ctarr.r{right:53px}
+.xbtn.ovx{position:absolute;top:50%;right:0;transform:translateY(-50%);z-index:4;width:44px;height:44px;box-shadow:none}
+.xpop{left:50%;right:auto;top:auto;transform:translateX(-50%);bottom:calc(150px + env(safe-area-inset-bottom));width:min(360px,calc(100vw - 24px));padding:14px}
+.xpop>div{margin:0 0 14px}.xpop label.f{display:block;margin:0 0 6px;font-size:12px}
+.xpop .enginebar{display:flex;width:100%;box-sizing:border-box}.xpop .enginebar button{flex:1;text-align:center}
+@media(min-width:641px){.xpop{bottom:80px}}
 </style><style id="ctools-css4">
 #exportBar{width:auto;gap:6px;padding:5px;border-radius:999px;background:color-mix(in srgb,var(--surface) 78%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border:1px solid var(--glass-brd);box-shadow:0 8px 24px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.08)}
 #exportBar .xb{flex:none;width:40px;height:40px;display:grid;place-items:center;margin:0;padding:0;border:0;border-radius:50%;background:transparent;color:var(--ink);cursor:pointer;transition:background .15s,transform .15s}
@@ -88,6 +94,18 @@
 #exportBar .xb.pri:hover{background:var(--grad-hover)}
 #exportBar .xb svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media(min-width:641px){#exportBar{bottom:20px}}
+</style><style id="vlib-css">
+#vlibFab{position:fixed;left:12px;bottom:calc(98px + env(safe-area-inset-bottom));z-index:56;width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:color-mix(in srgb,var(--surface) 80%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--ink);cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+#vlibFab svg,#vlib svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#vlibFab i{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:var(--acc);color:var(--acc-ink);font:700 11px/18px system-ui,sans-serif;text-align:center;font-style:normal}
+#vlib{position:fixed;left:12px;bottom:calc(150px + env(safe-area-inset-bottom));z-index:57;width:min(380px,calc(100vw - 24px));max-height:58vh;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:0 12px 36px rgba(0,0,0,.4);overflow:hidden}
+#vlib .vh{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 14px;border-bottom:1px solid var(--line);font-size:12px;color:var(--mut)}#vlib .vh span{flex:1}
+#vlib .vl{overflow:auto;padding:6px}
+#vlib .vr{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 10px;border-radius:12px}#vlib .vr:hover{background:var(--acc-soft)}
+#vlib .vn{flex:1;min-width:0;cursor:pointer}#vlib .vn b{display:block;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#vlib .vn small{font-size:11px;color:var(--mut)}
+#vlib button{flex:none;width:36px;height:36px;display:grid;place-items:center;border:0;border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;padding:0}#vlib button:hover{background:var(--acc-soft)}#vlib button.d{color:var(--err)}
+#vlib .ve{padding:18px;text-align:center;color:var(--mut)}
+@media(min-width:641px){#vlibFab{bottom:20px}#vlib{bottom:74px}}
 </style></head>
 <body>
 <div class="wrap">
@@ -2258,11 +2276,11 @@ addTool("style","စာသား အရောင် / ဘောင်",B(c.style
 API[c.pre]={register:register};
 addTool("pos","စာတန်း နေရာ",B(c.pos));
 var bl=$(c.blur);if(bl)addTool("blur","မူရင်းစာတန်း ဖုံးရန် (Blur)",[bl.closest("details")]);
-var w=$(c.vw);if(!w)return;var xb=document.createElement("button");xb.type="button";xb.className="xbtn ovx";xb.title="Export";xb.setAttribute("aria-label","Export");xb.innerHTML=svg("exp");w.appendChild(xb);
+var w=$(c.vw);if(!w)return;var xb=document.createElement("button");xb.type="button";xb.className="xbtn ovx";xb.title="Export";xb.setAttribute("aria-label","Export");xb.innerHTML=svg("exp");bar._xb=xb;
 var pop=document.createElement("div");pop.className="xpop hidden";
 c.exp.forEach(function(i){var b=blk(i);if(b){var d=b.parentElement.closest("details");pop.appendChild(b);cleanup(d)}});
 var go=document.createElement("button");go.type="button";go.className="xgo";go.title="Export";go.setAttribute("aria-label","Export");go.innerHTML=svg("exp");pop.appendChild(go);document.body.appendChild(pop);
-xb.onclick=function(ev){ev.stopPropagation();if(pop.classList.contains("hidden")){var r=xb.getBoundingClientRect();pop.style.top=(r.bottom+6)+"px";pop.style.right=Math.max(8,innerWidth-r.right)+"px";pop.classList.remove("hidden")}else pop.classList.add("hidden")};go.onclick=function(){pop.classList.add("hidden");var b=$(c.go);b&&b.click()};
+xb.onclick=function(ev){ev.stopPropagation();pop.classList.toggle("hidden")};go.onclick=function(){pop.classList.add("hidden");var b=$(c.go);b&&b.click()};
 document.addEventListener("click",function(e){if(!pop.contains(e.target)&&!xb.contains(e.target))pop.classList.add("hidden")})}
 function C(r){var R=r?"recap":"";var N=function(x){return r?"recap"+x:x[0].toLowerCase()+x.slice(1)};
 return {pre:r?"recapTl":"tl",vw:r?"recapVwrap":"vwrap",fill:r?"recapFillBlur":null,go:r?"recapExportBtn":"burnBtn",bold:r?"recapBurnBold":"burnBold",blur:r?"recapBlurPos":"burnBlurPos",
@@ -2292,11 +2310,36 @@ var fi=document.createElement("input");fi.type="file";fi.accept="image/*";fi.mul
 var list=document.createElement("div");list.className="ovlist";h.appendChild(add);h.appendChild(fi);h.appendChild(list);hosts.push(h);a.register("overlay","Overlay (ပုံ / sticker ထပ်တင်)",h)});
 window.__mtOv=function(cx,W,H){ovs.forEach(function(o){var im=o.img;if(!im.naturalWidth)return;var w=o.w*W,h=w*im.naturalHeight/im.naturalWidth;cx.save();cx.globalAlpha=o.op;try{cx.drawImage(im,o.x*W-w/2,o.y*H-h/2,w,h)}catch(_){}cx.restore()})};
 })();</script><script>(function(){
-document.querySelectorAll(".ctools").forEach(function(bar){var w=document.createElement("div");w.className="ctwrap";bar.before(w);w.appendChild(bar);
+document.querySelectorAll(".ctools").forEach(function(bar){var w=document.createElement("div");w.className="ctwrap";bar.before(w);w.appendChild(bar);if(bar._xb){w.classList.add("hasx");w.appendChild(bar._xb)}
 function arr(d){var b=document.createElement("button");b.type="button";b.className="ctarr "+d;b.setAttribute("aria-label",d==="l"?"ဘယ်":"ညာ");b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(d==="l"?"m15 5-7 7 7 7":"m9 5 7 7-7 7")+'"/></svg>';b.onclick=function(){bar.scrollBy({left:(d==="l"?-1:1)*Math.max(120,bar.clientWidth*.6),behavior:"smooth"})};w.appendChild(b);return b}
 var L=arr("l"),R=arr("r");function upd(){var m=bar.scrollWidth-bar.clientWidth;L.classList.toggle("on",bar.scrollLeft>4);R.classList.toggle("on",m>4&&bar.scrollLeft<m-4)}
 bar.addEventListener("scroll",upd,{passive:true});window.addEventListener("resize",upd);if(window.ResizeObserver)new ResizeObserver(upd).observe(bar);
 bar.addEventListener("wheel",function(e){if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&bar.scrollWidth>bar.clientWidth){bar.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});
 var dn=null;bar.addEventListener("pointerdown",function(e){if(e.pointerType==="mouse"&&e.target===bar)dn={x:e.clientX,s:bar.scrollLeft}});
-window.addEventListener("pointermove",function(e){if(dn)bar.scrollLeft=dn.s-(e.clientX-dn.x)});window.addEventListener("pointerup",function(){dn=null});upd()})})();</script></body>
+window.addEventListener("pointermove",function(e){if(dn)bar.scrollLeft=dn.s-(e.clientX-dn.x)});window.addEventListener("pointerup",function(){dn=null});upd()})})();</script><script>(function(){if(!("indexedDB"in window))return;var $=function(i){return document.getElementById(i)};
+var DB="mt-video-library",ST="videos",IDS={fileInputVideo:1,fileInputBatch:1,recapVideoInput:1,trFile:1},loading=false;
+var IC={film:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/>',play:'<path d="M7 4v16l13-8z"/>',trash:'<path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"/>'};
+var svg=function(k){return '<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[k]+'</svg>'};
+function db(){return new Promise(function(res,rej){var r=indexedDB.open(DB,1);r.onupgradeneeded=function(){r.result.createObjectStore(ST,{keyPath:"key"})};r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)}})}
+function tx(mode,fn){return db().then(function(d){return new Promise(function(res,rej){var t=d.transaction(ST,mode),rq=fn(t.objectStore(ST));t.oncomplete=function(){d.close();res(rq&&rq.result)};t.onerror=t.onabort=function(){rej(t.error)}})})}
+function mb(n){return n>=1e9?(n/1e9).toFixed(2)+" GB":(n/1e6).toFixed(n<1e7?1:0)+" MB"}
+function save(f){return tx("readwrite",function(s){return s.put({key:f.name+"|"+f.size+"|"+f.lastModified,name:f.name,size:f.size,type:f.type,lm:f.lastModified,added:Date.now(),blob:f})})}
+var fab=document.createElement("button");fab.id="vlibFab";fab.type="button";fab.title="Video library";fab.setAttribute("aria-label","Video library");fab.innerHTML=svg("film")+"<i>0</i>";
+var box=document.createElement("div");box.id="vlib";box.className="hidden";box.innerHTML='<div class="vh"><span></span><button type="button" class="d" title="အားလုံး ဖျက်မယ်" aria-label="အားလုံး ဖျက်မယ်">'+svg("trash")+'</button></div><div class="vl"></div>';
+document.body.appendChild(fab);document.body.appendChild(box);
+var list=box.querySelector(".vl"),info=box.querySelector(".vh span");
+function openItem(key){tx("readonly",function(s){return s.get(key)}).then(function(r){if(!r)return;var f=new File([r.blob],r.name,{type:r.type,lastModified:r.lm||Date.now()});var rec=$("panelRecap"),inp=$(rec&&!rec.classList.contains("hidden")?"recapVideoInput":"fileInputVideo");if(!inp)return;var dt=new DataTransfer();dt.items.add(f);loading=true;inp.files=dt.files;inp.dispatchEvent(new Event("change",{bubbles:true}));loading=false;box.classList.add("hidden")})}
+function refresh(){return tx("readonly",function(s){return s.getAll()}).then(function(all){all=(all||[]).sort(function(a,b){return b.added-a.added});fab.querySelector("i").textContent=all.length;fab.querySelector("i").style.display=all.length?"":"none";
+var tot=all.reduce(function(n,r){return n+r.size},0);info.textContent=all.length+" · "+mb(tot);list.innerHTML="";
+if(!all.length){list.innerHTML='<div class="ve">'+svg("film")+'</div>';return}
+all.forEach(function(r){var row=document.createElement("div");row.className="vr";row.innerHTML='<div class="vn"><b></b><small></small></div><button type="button" title="ဖွင့်မယ်" aria-label="ဖွင့်မယ်">'+svg("play")+'</button><button type="button" class="d" title="ဖျက်မယ်" aria-label="ဖျက်မယ်">'+svg("trash")+'</button>';
+row.querySelector("b").textContent=r.name;row.querySelector("small").textContent=mb(r.size)+" · "+new Date(r.added).toLocaleDateString();
+row.querySelector(".vn").onclick=row.querySelectorAll("button")[0].onclick=function(){openItem(r.key)};
+row.querySelectorAll("button")[1].onclick=function(){tx("readwrite",function(s){return s.delete(r.key)}).then(refresh)};list.appendChild(row)})}).catch(function(){})}
+fab.onclick=function(){box.classList.toggle("hidden");if(!box.classList.contains("hidden"))refresh()};
+box.querySelector(".vh button").onclick=function(){if(confirm("သိမ်းထားတဲ့ ဗီဒီယိုအားလုံး ဖျက်မလား?"))tx("readwrite",function(s){return s.clear()}).then(refresh)};
+document.addEventListener("click",function(e){if(!box.contains(e.target)&&!fab.contains(e.target))box.classList.add("hidden")});
+document.addEventListener("change",function(e){var t=e.target;if(loading||!t||t.type!=="file"||!IDS[t.id])return;Array.prototype.slice.call(t.files||[]).forEach(function(f){if(/^(video|audio)\//.test(f.type)||/\.(mkv|mp4|mov|webm|m4v|mp3|m4a|wav)$/i.test(f.name))save(f).then(refresh).catch(function(){})})},true);
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(_){}
+refresh()})();</script></body>
 </html>
