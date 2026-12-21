@@ -25,6 +25,28 @@
 .keyWrap input{width:100%;box-sizing:border-box;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px 44px 11px 11px;font-size:15px;font-family:inherit;min-height:46px}
 .eyeBtn{position:absolute;right:4px;top:50%;transform:translateY(-50%);border:0;background:transparent;cursor:pointer;font-size:18px;line-height:1;padding:8px;min-width:40px;min-height:40px;z-index:2;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .eyeBtn:focus-visible{outline:2px solid var(--acc);border-radius:8px}select:focus,input:focus,textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 22%,transparent)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:10px;padding:12px 20px;font-size:16px;font-weight:700;cursor:pointer;color:var(--acc-ink);background:var(--acc);min-height:48px;line-height:1.4;text-align:center}.btn:hover{background:var(--acc-dark)}.btn:disabled{opacity:.5;cursor:not-allowed}.btn.primary{width:100%;margin-top:16px}.btn.ghost:hover{background:var(--line)}.btn.small{padding:9px 14px;font-size:14px;min-height:42px}@media(max-width:640px){.btn{padding:10px 16px;font-size:15px;min-height:44px}.btn.small{padding:9px 14px;font-size:14px;min-height:44px}.btn.primary{margin-top:12px}.modebar button{padding:9px 6px;font-size:14px}}.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:10px;padding:11px 13px;font-size:13px;margin-top:14px;line-height:1.8}.hint{font-size:12.5px;color:var(--mut);margin-top:10px;line-height:1.8}.steps{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.step{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 7px;line-height:1.5}.step .dot{width:20px;height:20px;border-radius:50%;background:var(--surface2);color:var(--mut);display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex:none}.step.active{color:var(--ink);border-color:var(--blue)}.step.active .dot{background:var(--blue);color:#fff}.step.done{color:var(--ok);border-color:var(--ok)}.step.done .dot{background:var(--ok);color:#fff}.step.err{color:var(--err);border-color:var(--err)}.step.err .dot{background:var(--err);color:#fff}.prog{height:10px;background:var(--surface2);border-radius:6px;overflow:hidden}.prog>div{height:100%;width:0%;background:var(--acc);transition:width .3s}#status{font-size:14.5px;margin-top:10px;min-height:24px;line-height:1.7}#status.err{color:var(--err);font-weight:600}.elapsed{font-size:12.5px;color:var(--mut);font-variant-numeric:tabular-nums}#log{font-size:12px;color:var(--mut);margin-top:8px;max-height:130px;overflow:auto;white-space:pre-wrap;background:var(--surface2);border-radius:8px;padding:10px 12px;line-height:1.7;font-variant-numeric:tabular-nums}#logBox{margin-top:8px}#logBox summary{font-size:12.5px;color:var(--mut);cursor:pointer;line-height:1.6}.stats{color:var(--mut);font-size:13.5px;line-height:1.8}.resultgrid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:6px}@media(min-width:820px){.resultgrid{grid-template-columns:1.5fr 1fr;align-items:start}}.vwrap{position:relative;border-radius:12px;overflow:hidden;background:#000}#videoStage{position:sticky;top:0;z-index:30;background:#000;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 12px 28px #00000080}#videoStage #vwrap{position:relative;box-shadow:none}#recapStage{position:sticky;top:0;z-index:30;background:#000;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 12px 28px #00000080}#recapVwrap{position:relative;border-radius:14px;overflow:hidden;background:#000}#recapPreviewBg{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;filter:blur(16px) brightness(.55);transform:scale(1.15);z-index:0;display:none;background:#000}#recapVwrap.framed{margin-left:auto;margin-right:auto}#recapVwrap.framed.blurbg #recapPreviewBg{display:block}#recapVwrap.framed #recapVideo{position:absolute;inset:0;width:100%;height:100%;max-height:none;z-index:1;background:transparent}#recapVwrap.framed #recapVideo.contain{object-fit:contain}#recapVwrap.framed #recapVideo.cover{object-fit:cover}#recapVwrap.framed #recapCue,#recapVwrap.framed #recapBlurT,#recapVwrap.framed #recapBlurB,#recapVwrap.framed #recapBlurRect,.vwrap.framed #blurBarT,.vwrap.framed #blurBarB,.vwrap.framed #blurRect{z-index:2}#recapCue{position:absolute;left:0;right:0;bottom:10px;text-align:center;padding:0 14px;font-size:19px;font-weight:700;color:#fff;text-shadow:0 2px 6px #000,0 0 2px #000;pointer-events:none;line-height:1.55}#recapCueText{display:inline-block;padding:.16em .55em;border-radius:.3em;white-space:pre-line;max-width:100%;overflow-wrap:break-word}#tlScroll{overflow-x:auto;overflow-y:hidden;border:1px solid var(--line);border-radius:12px;background:var(--surface2);margin-top:10px}#tlInner{position:relative;min-width:100%;user-select:none;-webkit-user-select:none}#tlRuler{position:relative;height:24px;margin-left:64px;border-bottom:1px solid var(--line)}.tlTick{position:absolute;top:4px;font-size:11px;color:var(--mut);transform:translate(3px);white-space:nowrap}.tlTick:before{content:"";position:absolute;left:-3px;top:14px;width:1px;height:6px;background:var(--line)}.tlTrack{display:flex;border-bottom:1px solid var(--line)}.tlTrack:last-child{border-bottom:0}.tlTag{flex:none;width:64px;padding:13px 4px;font-size:12px;color:var(--mut);text-align:center}.tlLane{position:relative;flex:1;height:46px}.tlClip,.tlSub,.tlTitle{position:absolute;top:5px;height:36px;border-radius:8px;overflow:hidden;cursor:grab;touch-action:none;white-space:nowrap}.tlClip{background:linear-gradient(180deg,#3a3e47,#17191d);border:1px solid #6b7280;color:#fff}.tlSub{background:linear-gradient(180deg,#e9b44c,#c98a1b);border:1px solid #f0c674;color:#17191d}.tlTitle{background:linear-gradient(180deg,#8a5e0b,#5c3f06);border:1px solid #e9b44c;color:#fff}.tlClip.sel,.tlSub.sel,.tlTitle.sel{outline:2px solid #fff;outline-offset:1px}.tlSub.dead{opacity:.35}.tlClipTxt,.tlSubTxt,.tlTitleTxt{display:block;padding:9px 12px;font-size:12px;font-weight:600;overflow:hidden;text-overflow:ellipsis;pointer-events:none}#titleCue{position:absolute;left:50%;top:8%;transform:translate(-50%,-50%);text-align:center;padding:0 14px;font-size:19px;font-weight:700;color:#fff;text-shadow:0 2px 6px #000,0 0 2px #000;pointer-events:none;line-height:1.55;z-index:4;visibility:hidden;max-width:94%;touch-action:none}#titleCue.draggable{pointer-events:auto;cursor:grab;touch-action:none}#titleCue.draggable.sel{outline:2px dashed rgba(255,255,255,.85);outline-offset:4px;border-radius:8px}#titleCue.dragging{cursor:grabbing}#titleResize{position:absolute;right:-10px;bottom:-10px;width:26px;height:26px;border-radius:50%;background:#8a5e0b;color:#fff;font-size:13px;line-height:26px;text-align:center;cursor:nwse-resize;display:none;touch-action:none;pointer-events:auto;box-shadow:0 2px 8px #00000080}#titleCue.sel #titleResize{display:block}#titleCue.editing{pointer-events:auto;cursor:text}#titleCue.editing #titleText{white-space:pre-wrap;outline:2px solid #fff;outline-offset:3px;user-select:text;-webkit-user-select:text;cursor:text;min-width:1em;caret-color:#fff}#titleText{display:inline-block;padding:.16em .55em;border-radius:.3em;white-space:pre-line;max-width:100%;overflow-wrap:break-word}.tlHandle{position:absolute;top:0;bottom:0;width:12px;cursor:ew-resize;z-index:2}.tlHandle.l{left:0}.tlHandle.r{right:0}.tlHandle:after{content:"";position:absolute;top:6px;bottom:6px;left:4px;width:3px;border-radius:2px;background:#ffffffbf}#tlPlayhead{position:absolute;top:0;bottom:0;width:2px;background:#e9b44c;z-index:5;pointer-events:none}#tlPlayhead:before{content:"";position:absolute;top:0;left:-5px;border:6px solid transparent;border-top:8px solid #e9b44c}#recapTlScroll{overflow-x:auto;overflow-y:hidden;border:1px solid var(--line);border-radius:12px;background:var(--surface2);margin-top:10px}#recapTlInner{position:relative;min-width:100%;user-select:none;-webkit-user-select:none}#recapTlRuler{position:relative;height:24px;margin-left:64px;border-bottom:1px solid var(--line)}#recapTlPlayhead{position:absolute;top:0;bottom:0;width:2px;background:#e9b44c;z-index:5;pointer-events:none}#recapTlPlayhead:before{content:"";position:absolute;top:0;left:-5px;border:6px solid transparent;border-top:8px solid #e9b44c}.vwrap.framed{margin-left:auto;margin-right:auto}#previewBg{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;filter:blur(16px) brightness(.55);transform:scale(1.15);z-index:0;display:none;background:#000}.vwrap.framed.blurbg #previewBg{display:block}.vwrap.framed #preview{position:absolute;inset:0;width:100%;height:100%;max-height:none;z-index:1;background:transparent}.vwrap.framed #preview.contain{object-fit:contain}.vwrap.framed #preview.cover{object-fit:cover}.vwrap.framed #cue{z-index:2}.enginebar.wrap{flex-wrap:wrap}.enginebar.wrap button{flex:1 1 30%}video{width:100%;display:block;max-height:52vh;background:#000}#cue{position:absolute;left:0;right:0;bottom:10px;text-align:center;padding:0 14px;font-size:19px;font-weight:700;color:#fff;text-shadow:0 2px 6px #000,0 0 2px #000;pointer-events:none;line-height:1.55}#cueText{display:inline-block;padding:.16em .55em;border-radius:.3em;white-space:pre-line;max-width:100%;overflow-wrap:break-word}.blurBar{position:absolute;left:0;right:0;pointer-events:none;display:none;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:#0000001f}#blurBarT,#recapBlurT{top:0}#blurBarB,#recapBlurB{bottom:0}#blurRect,#recapBlurRect{position:absolute;pointer-events:auto;display:none;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:#0000001f;cursor:grab;touch-action:none}#blurRect.dragging,#recapBlurRect.dragging{cursor:grabbing}.blurResize{position:absolute;right:-11px;bottom:-11px;width:26px;height:26px;border-radius:50%;background:#3a3e47;color:#fff;font-size:13px;line-height:26px;text-align:center;cursor:nwse-resize;pointer-events:auto;box-shadow:0 2px 8px #00000080;z-index:4}#logoImg,#recapLogoImg{position:absolute;z-index:3;pointer-events:none}input[type=range]{width:100%;accent-color:var(--acc);min-height:32px;padding:0}input[type=color]{width:100%;height:46px;padding:4px;background:var(--surface);border:1px solid var(--line);border-radius:8px;cursor:pointer}.burnbox{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:14px}.burnbox h3{font-size:15.5px;margin:0 0 4px;font-weight:700;line-height:1.5}.burngrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.burngrid .full{grid-column:1/-1}.val{color:var(--ink);font-weight:700}.dl-stack{display:flex;flex-direction:column;gap:10px}.dl-stack .btn{width:100%}.shiftbox{border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:14px}.shiftbox .r{display:flex;gap:8px;align-items:center}.shiftbox input{flex:1;min-width:0}.seg{border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px;background:var(--surface)}.seg.active{border-color:var(--acc);background:var(--acc-soft)}.seg-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}.seg-num{font-weight:800;color:var(--blue);font-size:14px}.seg-head .sp{flex:1}.iconbtn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--mut);cursor:pointer;flex:none}.iconbtn:hover{color:var(--ink);background:var(--surface2)}.iconbtn.red{color:var(--err)}.times{display:flex;gap:8px;align-items:center;margin-bottom:8px;flex-wrap:wrap}.times input{width:104px;padding:8px;font-size:13.5px;font-family:ui-monospace,Menlo,Consolas,monospace;min-height:40px}.times .dur{color:var(--mut);font-size:12px}.orig{font-size:12.5px;color:var(--mut);margin-bottom:6px;line-height:1.7;word-break:break-word}.origEdit{width:100%;font-size:12.5px;color:var(--mut);line-height:1.7;margin-bottom:6px;background:transparent;border:1px dashed transparent;border-radius:8px;padding:2px 6px;resize:none;overflow:hidden;word-break:break-word}.origEdit:focus{border-color:var(--line);outline:none;background:var(--surface)}textarea.my{width:100%;min-height:58px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:15.5px;resize:vertical;font-family:inherit;line-height:1.75}.failbadge{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:var(--err);border:1px solid var(--err);border-radius:999px;padding:2px 10px}.cpsbadge{display:inline-block;font-size:11.5px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--mut);font-variant-numeric:tabular-nums;line-height:1.5}.cpsbadge.ok{color:var(--ok);border-color:var(--ok)}.cpsbadge.mid{color:var(--warn-ink);border-color:var(--warn-line);background:var(--warn-bg)}.cpsbadge.bad{color:var(--err);border-color:var(--err)}.qitem{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:8px;background:var(--surface)}.qitem .qn{font-weight:600;font-size:14px;word-break:break-all;line-height:1.5}.qitem .qs{font-size:12.5px;color:var(--mut);line-height:1.6}.qitem .qs.run{color:var(--blue)}.qitem .qs.done{color:var(--ok)}.qitem .qs.err{color:var(--err)}.qitem .sp{flex:1;min-width:0}.empty{color:var(--mut);font-size:14px;border:1px dashed var(--line);border-radius:10px;padding:18px;text-align:center;line-height:1.7}#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%) translateY(20px);background:#17191d;color:#f2f3f5;padding:11px 18px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;max-width:92vw;text-align:center;line-height:1.5;box-shadow:0 6px 24px #0000004d}#toast.show{opacity:1;transform:translate(-50%) translateY(0)}footer{color:var(--mut);font-size:12.5px;margin-top:34px;line-height:1.8;text-align:center}.credit{font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--acc);margin-bottom:6px;line-height:1.6}.topbar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:8px}.topbar button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;cursor:pointer;min-height:38px;min-width:46px}button,.drop{transition:transform .13s ease,background-color .15s,border-color .15s,color .15s,box-shadow .15s}button:active,.drop:active{transform:scale(.96)}.btn{position:relative;overflow:hidden}.btn .ripple{position:absolute;border-radius:50%;background:currentColor;opacity:.28;transform:scale(0);pointer-events:none;animation:ripple .5s ease-out forwards}@keyframes ripple{to{transform:scale(2.6);opacity:0}}.clickfx{position:fixed;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;border:2px solid var(--acc);pointer-events:none;z-index:90;animation:fxring .45s ease-out forwards}@keyframes fxring{0%{transform:scale(.4);opacity:.9}to{transform:scale(3.4);opacity:0}}.pop-in{animation:popin .38s cubic-bezier(.2,.9,.3,1.18) both}@keyframes popin{0%{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}@media(prefers-reduced-motion:reduce){.prog>div{transition:none}#toast,button,.drop{transition:none}button:active,.drop:active{transform:none}.pop-in,.btn .ripple,.clickfx{animation:none}.clickfx{display:none}}.fold{position:relative;padding-right:26px;cursor:pointer;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;line-clamp:1;overflow:hidden}.fold:after{content:"▾";position:absolute;right:9px;top:2px;font-size:12px;opacity:.7}.fold.open{display:block;-webkit-line-clamp:unset;line-clamp:unset;overflow:visible}.fold.open:after{content:"▴"}details.adv{margin-top:14px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface2)}details.adv>summary,details.burnbox>summary,#cardBatch>details>summary{cursor:pointer;font-weight:700;font-size:14.5px;line-height:1.6;color:var(--ink)}details.adv[open]>summary{margin-bottom:6px}details.burnbox>summary{font-size:15.5px}details.adv.full{grid-column:1/-1;margin-top:0}body{background-attachment:fixed}.card,.burnbox,.shiftbox{border-color:var(--line)}.modebar,.tabbar,.enginebar,.note,.rulesbox,#log{backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%)}.drop,.topbar button,.step{}.btn{background:var(--acc);color:#fff;border-color:transparent}.btn:hover{background:var(--acc-dark)}.btn.ghost{background:var(--surface2);color:var(--ink);border-color:var(--line)}.btn.ghost:hover{background:var(--surface)}.btn.danger-ghost{background:transparent;color:var(--err);border-color:var(--line)}.tabbar button[aria-pressed=true]{background:var(--acc);color:var(--acc-ink);box-shadow:0 1px 2px rgba(23,25,29,.2)}.prog>div{background:var(--grad)}#toast{background:#111318e6;color:#f5f1e6;border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%)}#vwrap{position:sticky;top:0;z-index:40;margin-left:auto;margin-right:auto;box-shadow:0 8px 20px #00000059}.seg,.qitem{border-color:var(--glass-brd)}.recapRow{display:flex;gap:8px;align-items:center;padding:6px 4px;border-bottom:1px solid var(--line);font-size:13.5px}.recapT{flex:0 0 54px;color:var(--mut);font-variant-numeric:tabular-nums}.recapTx{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.recapV{flex:0 0 104px;padding:4px 6px}.recapSt{flex:0 0 20px;text-align:center}.recapKeep{flex:0 0 auto;border:1px solid var(--line);background:transparent;border-radius:8px;padding:2px 7px;font-size:14px;cursor:pointer;line-height:1.4}.recapKeep[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}.recapRow.keepOrig .recapTx,.recapSeg.keepOrig .my,.recapSeg.keepOrig .origEdit{opacity:.55}#recapList.hideVoice .recapV{display:none}@media(max-width:640px){body{background-attachment:scroll}}.studioSteps{display:flex;gap:4px;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:4px;margin-top:14px}.studioSteps button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border:0;background:transparent;color:var(--mut);padding:10px 8px;border-radius:9px;font:inherit;font-weight:600;font-size:14px;cursor:pointer}.studioSteps button b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12px}.studioSteps button[aria-pressed=true]{background:var(--acc);color:var(--acc-ink);box-shadow:var(--shadow)}.studioSteps button[aria-pressed=true] b{background:#ffffff47;color:inherit}#panelTranslate>#videoStage{margin-top:14px}.studioSteps{display:none}.wf{display:flex;align-items:center;gap:6px;margin-top:14px}.wf.hidden{display:none}.wf button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:var(--surface2);color:var(--mut);padding:9px 8px;border-radius:12px;font:inherit;font-weight:600;font-size:13.5px;cursor:pointer;min-width:0}.wf button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.wf button b{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12px}.wf button[aria-pressed=true]{background:var(--acc);color:var(--acc-ink);border-color:transparent;box-shadow:var(--shadow)}.wf button[aria-pressed=true] b{background:#ffffff47;color:inherit}.wf button.done:not([aria-pressed=true]) b{background:var(--ok);color:#fff}.wf button.done:not([aria-pressed=true]) b{font-size:0}.wf button.done:not([aria-pressed=true]) b:after{content:"✓";font-size:13px}.wfl{flex:0 0 14px;height:2px;background:var(--line);border-radius:2px}@media(max-width:640px){.wf button{flex-direction:column;gap:3px;padding:7px 4px;font-size:11.5px}.wfl{flex-basis:8px}}.mainLang{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap;margin:16px 0 12px}.mainLang>div{flex:1 1 200px}.mainLang .btn{flex:none}.settingsBox{position:fixed;top:0;right:0;bottom:0;width:min(460px,94vw);z-index:90;margin:0;border-radius:18px 0 0 18px;border-right:0;overflow-y:auto;overscroll-behavior:contain;padding:0 16px 40px;background:var(--surface);box-shadow:-12px 0 40px #00000059;transform:translate(105%);transition:transform .25s ease;visibility:hidden}.settingsBox.open{transform:none;visibility:visible}.drawerHead{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0 10px;margin-bottom:6px;background:var(--surface);border-bottom:1px solid var(--line)}.drawerHead button{border:1px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:999px;width:34px;height:34px;cursor:pointer;font-size:15px}.settingsBox,.settingsBox .drawerHead{background:var(--bg-solid,#fff)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}#drawerBackdrop{position:fixed;inset:0;z-index:89;background:#0006}.subseg{display:flex;gap:4px;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:4px;margin-top:14px}.subseg button{flex:1;border:0;background:transparent;color:var(--mut);padding:9px 6px;border-radius:9px;font:inherit;font-weight:600;font-size:14px;cursor:pointer}.subseg button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}#exportBar{position:fixed;left:50%;transform:translate(-50%);bottom:calc(86px + env(safe-area-inset-bottom));z-index:55;display:flex;gap:8px;width:min(560px,calc(100vw - 32px));padding:8px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 10px 30px #00000059}#exportBar .btn{flex:1;margin:0;padding:11px 8px;font-size:14px}@media(min-width:641px){#exportBar{bottom:16px}}@media(min-width:1000px){.wrap:has(#panelTranslate:not(.hidden) #videoStage:not(.hidden)){max-width:1260px}#panelTranslate:not(.hidden):has(#videoStage:not(.hidden)){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 22px;align-items:start}#panelTranslate>#videoStage{grid-column:1;grid-row:1 / span 4;position:sticky;top:14px;margin-top:16px}#panelTranslate>#studioTr,#panelTranslate>#panelVideo{grid-column:2}}.brandmark{margin-right:auto;font-family:Bebas Neue,Noto Sans Myanmar,sans-serif;font-size:22px;letter-spacing:2.5px;color:var(--brand);line-height:1;display:flex;align-items:center}.brandmark b{color:var(--ink);font-weight:400;margin-left:7px}.brandlogo{width:34px;height:34px;border-radius:9px;margin-right:10px;display:block;flex:none}#startBtn{background:var(--acc);border-color:transparent;color:var(--acc-ink);box-shadow:0 1px 2px rgba(23,25,29,.2)}#startBtn:hover{filter:brightness(.9)}#startBtn:disabled{box-shadow:none}@media(max-width:640px){.brandmark{font-size:19px;letter-spacing:2px}}.keysSection{margin:14px 0 6px;padding:12px 12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface2)}.keysSection h3{margin:0 0 4px;font-size:16px}.keysSection>div{margin-top:10px}.keysSection>h3+div{margin-top:0}.keysSection #groqKeyWrap.hidden,.keysSection #deepgramKeyWrap.hidden,.keysSection #assemblyKeyWrap.hidden,.keysSection #gladiaKeyWrap.hidden,.keysSection #hfKeyWrap.hidden{display:block!important}.keysSection small{font-weight:400;color:var(--mut)}.keysLinks a{margin-right:2px}.keysSection .hint{height:auto!important;max-height:none!important;overflow:visible!important;text-overflow:clip!important;white-space:normal!important;cursor:default!important;display:block!important}.keysSection .hint:after,.keysSection .hint:before{display:none!important}#recapKeyBox{display:none!important}.keyNote{margin:12px 0 0;padding:10px 12px;border:1px dashed var(--line);border-radius:12px;background:var(--surface2);font-size:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}#panelTranslate>#panelEdit{grid-column:2}input[data-secret]{-webkit-text-security:disc;text-security:disc}input[data-secret].reveal{-webkit-text-security:none;text-security:none}
+
+/* Dubbing CapCut timeline (added 2026-12-21) — Studio tl tokens */
+#dubTlScroll{overflow-x:auto;overflow-y:hidden;border:1px solid var(--line);border-radius:12px;background:var(--surface2);margin-top:10px}
+#dubTlInner{position:relative;min-width:100%;user-select:none;-webkit-user-select:none}
+#dubTlRuler{position:relative;height:24px;margin-left:64px;border-bottom:1px solid var(--line);cursor:pointer;touch-action:none}
+#dubTlPlayhead{position:absolute;top:0;bottom:0;width:2px;background:#e9b44c;z-index:5;pointer-events:none}
+#dubTlPlayhead:before{content:"";position:absolute;top:0;left:-5px;border:6px solid transparent;border-top:8px solid #e9b44c}
+.dubTlClip{position:absolute;top:5px;height:36px;border-radius:8px;overflow:hidden;cursor:grab;touch-action:none;white-space:nowrap}
+.dubTlClip:active{cursor:grabbing}
+.dubTlClip.sel{outline:2px solid #fff;outline-offset:1px;z-index:3}
+.dubTlVideo{background:linear-gradient(180deg,#3a3e47,#17191d);border:1px solid #6b7280;color:#fff;cursor:default}
+.dubTlVideo canvas{position:absolute;inset:0;width:100%;height:100%}
+.dubTlThiha{background:linear-gradient(180deg,#e9b44c,#c98a1b);border:1px solid #f0c674;color:#17191d}
+.dubTlNilar{background:linear-gradient(180deg,#57c4b8,#2e8f84);border:1px solid #8fd8cf;color:#0b2422}
+.dubTlDubOk{box-shadow:inset 0 0 0 1px #2fbf7133}
+.dubTlDubWarn{box-shadow:inset 0 -4px 0 #e9b44c}
+.dubTlDubBad{box-shadow:inset 0 -4px 0 #e5484d}
+.dubTlEmpty{background:repeating-linear-gradient(45deg,rgba(128,128,128,.18) 0 6px,rgba(128,128,128,.05) 6px 12px);border:1px dashed var(--line);color:var(--mut)}
+.dubTlTxt{display:block;padding:9px 12px;font-size:12px;font-weight:600;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.dubSeg.dubTlSel{outline:2px solid var(--acc);outline-offset:1px}
+#dubCardTimeline:focus{outline:2px solid var(--acc);outline-offset:2px}
+#dubTlZoom{flex:1;min-width:70px;max-width:170px}
 </style>
 <style id="ctools-css">
 .ctools{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:10px;padding:6px;background:var(--surface2);border:1px solid var(--line);border-radius:14px;scrollbar-width:none}
@@ -116,7 +138,24 @@
 #panelProjects #profileHead .row,#panelProjects #profileHead label{margin-top:10px}
 #profileAbout{margin-top:14px}#profileAbout footer{margin:14px 0 0;padding:0;text-align:center}
 #pStorage{font-size:12px;color:var(--mut);margin-top:10px}
-</style></head>
+</style><style id="dub-studio-clone-css">
+/* Dubbing = Studio panel format clone: same stage/grid/ctools/ctsheet/xpop behaviour */
+#panelDubbing #dubVideoWrap{position:sticky;top:0;z-index:30;margin-top:14px;background:#000;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 12px 28px rgba(0,0,0,.5)}
+#panelDubbing #dubStage{position:relative;border:0;border-radius:14px;overflow:hidden;background:#000;box-shadow:none}
+#panelDubbing :is(.ctools,.ctabdock){background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:6px;gap:4px}
+#panelDubbing .ct{width:44px;height:44px;border-radius:9px}
+#panelDubbing .ctsheet{margin-top:8px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+#panelDubbing .xpop{border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);box-shadow:0 12px 28px rgba(0,0,0,.35)}
+#panelDubbing #dubCardTimeline{overflow:visible}
+@media(min-width:1000px){
+  .wrap:has(#panelDubbing:not(.hidden) #dubVideoWrap:not(.hidden)){max-width:1260px}
+  #panelDubbing:not(.hidden):has(#dubVideoWrap:not(.hidden)){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 22px;align-items:start}
+  #panelDubbing>#dubWf{grid-column:1/-1}
+  #panelDubbing>#dubVideoWrap{grid-column:1;grid-row:2/span 4;top:14px;margin-top:16px}
+  #panelDubbing>#dubStudioTr,#panelDubbing>#dubPanelEdit,#panelDubbing>#dubPanelVideo{grid-column:2}
+}
+</style>
+</head>
 <body>
 <div class="wrap">
 
@@ -1281,71 +1320,95 @@
 </section>
 </div>
 
-<div id="panelDubbing" class="hidden">
-<section class="card" id="cardDubbing">
-  <h2>🎙️ Dubbing — မြန်မာအသံ ထပ်မယ်</h2>
-
-  <div class="drop" id="dubDrop" role="button" tabindex="0" aria-label="ဗီဒီယိုဖိုင် ရွေးရန်" style="margin-top:14px">
-    <div style="font-size:30px;line-height:1">🎬</div>
-    <div style="margin-top:8px;font-weight:600">ဗီဒီယို ရွေးပါ / ဒီနေရာကို ဆွဲချပါ</div>
-    <div class="hint" id="dubFileName">ဖိုင် မရွေးရသေးပါဘူး</div>
-  </div>
-  <input type="file" id="dubFile" accept="video/*" class="hidden" />
-  <div id="dubVideoWrap" class="hidden">
-    <div id="dubStage">
-    <video id="dubVideoBg" muted playsinline aria-hidden="true" tabindex="-1"></video>
-    <video id="dubVideo" controls playsinline style="width:100%;max-height:52vh;border-radius:10px;background:#000;display:block"></video>
+<div class="hidden" id="panelDubbing"><div class="wf" id="dubWf" role="group" aria-label="အဆင့်များ"><button type="button" id="dubWf1" aria-pressed="true" onclick="window.__dubSetStep&amp;&amp;window.__dubSetStep('tr')"><b>၁</b><span>ဖိုင် / စတင်</span></button><i class="wfl"></i><button type="button" id="dubWf2" aria-pressed="false" onclick="window.__dubSetStep&amp;&amp;window.__dubSetStep('edit')"><b>၂</b><span>စာတန်းပြင်</span></button><i class="wfl"></i><button type="button" id="dubWf3" aria-pressed="false" onclick="window.__dubSetStep&amp;&amp;window.__dubSetStep('vid')"><b>၃</b><span>ဗီဒီယို / Export</span></button></div><div id="dubVideoWrap" class="hidden">
+    <div id="dubStage" class="vwrap">
+    <video id="dubVideoBg" muted="" playsinline="" aria-hidden="true" tabindex="-1"></video>
+    <video id="dubVideo" controls="" playsinline="" style="width:100%;max-height:52vh;border-radius:10px;background:#000;display:block"></video>
     <div id="dubSubOverlay" tabindex="0" role="button" aria-label="စာတန်း နေရာ — ဖိဆွဲပြီး ရွှေ့ပါ" title="ဖိဆွဲပြီး စာတန်း နေရာရွှေ့ပါ"></div>
-    </div>
-  </div>
-  <button type="button" class="btn small ghost hidden" id="dubSubPosToggleTop" aria-pressed="false" style="margin-top:8px">🎯 နေရာညှိမယ်</button>
-
-  <div class="dubGrid" style="margin-top:14px">
-    <div>
-      <label class="f" for="dubSrcLang">မူရင်းဘာသာစကား</label>
-      <select id="dubSrcLang">
-        <option value="auto">အလိုအလျောက် သိမယ်</option>
-        <option value="chinese" selected>တရုတ်</option>
-        <option value="english">အင်္ဂလိပ်</option>
-        <option value="korean">ကိုရီးယား</option>
-        <option value="japanese">ဂျပန်</option>
-        <option value="thai">ထိုင်း</option>
-        <option value="burmese">မြန်မာ</option>
-      </select>
-    </div>
-    <div>
-      <label class="f" for="dubEngine">နားထောင် Engine</label>
-      <select id="dubEngine">
-        <option value="g35" selected>Gemini 3.5 Transcribe</option>
+    <button class="xbtn ovx" id="dubExportXBtn" type="button" title="Export" aria-label="Export"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"></path></svg></button></div>
+  </div><div id="dubStudioTr"><div class="modebar" role="group" aria-label="လုပ်ဆောင်မည့်နည်းလမ်း ရွေးရန်"><button type="button" id="dubModeVideo" aria-pressed="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5"></path></svg><span class="modeFull">ဗီဒီယိုကနေ Dubbing လုပ်မယ်</span><span class="modeShort">ဗီဒီယို</span></button><button type="button" id="dubModeEdit" aria-pressed="false" onclick="window.__dubSetStep&amp;&amp;window.__dubSetStep('edit')"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M9 13h6M9 17h6"></path></svg><span class="modeFull">စာတန်းပြင် / အသံထုတ်</span><span class="modeShort">စာတန်းပြင်</span></button></div><section class="card" id="cardDubbing"><h2>၁ — ဖိုင်ရွေးပါ <span class="dubBuildTag">2026-12-21</span></h2><div class="drop" id="dubDrop" role="button" tabindex="0" aria-label="ဗီဒီယိုဖိုင် ရွေးရန်" style="margin-top:14px">
+    <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V5m0 0L8 9m4-4 4 4"></path><path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1"></path></svg>
+    <div class="t">နှိပ်ပြီး ဖိုင်ရွေးပါ (သို့) ဒီမှာ ဆွဲချလိုက်ပါ</div>
+  </div><input type="file" id="dubFile" accept="video/*" class="hidden"><div class="filemeta" id="dubFileName">ဖိုင် မရွေးရသေးပါဘူး</div><div class="grid2"><div><label class="f" for="dubEngine">🎙️ အသံနားထောင်မယ့် Engine</label><select id="dubEngine">
+        <option value="g35" selected="">Gemini 3.5 Transcribe</option>
         <option value="groq">Groq Whisper</option>
         <option value="deepgram">Deepgram</option>
         <option value="assembly">AssemblyAI</option>
         <option value="gladia">Gladia</option>
         <option value="scribe">ElevenLabs Scribe</option>
         <option value="hf">HF Whisper</option>
+      </select></div></div><div class="mainLang"><div><label class="f" for="dubSrcLang">မူရင်းဘာသာစကား</label><select id="dubSrcLang">
+        <option value="auto">အလိုအလျောက် သိမယ်</option>
+        <option value="chinese" selected="">တရုတ်</option>
+        <option value="english">အင်္ဂလိပ်</option>
+        <option value="korean">ကိုရီးယား</option>
+        <option value="japanese">ဂျပန်</option>
+        <option value="thai">ထိုင်း</option>
+        <option value="burmese">မြန်မာ</option>
+      </select></div><button class="btn small ghost" id="dubOpenDrawer" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"></circle><path d="M12 2.9v2.8M12 18.3v2.8M2.9 12h2.8M18.3 12h2.8M5.4 5.4l2 2M16.6 16.6l2 2M18.6 5.4l-2 2M7.4 16.6l-2 2"></path></svg> API Key / Engine</button></div><button type="button" class="btn primary" id="dubStep1Btn"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg><span id="dubStep1Text">စတင်လုပ်ဆောင်မယ်</span></button></section><section class="card hidden" id="dubCardProg" aria-live="polite"><h2>လုပ်ဆောင်နေပါတယ်… <span class="elapsed" id="dubElapsed"></span></h2><div class="steps" id="dubSteps"></div><div id="dubProg1"><div class="prog"><div class="dubBar" id="dubBar1"></div></div><div class="hint" id="dubStatus1" style="margin-top:6px"></div></div></section></div><div class="hidden" id="dubPanelEdit"><section class="card" id="dubEditEmpty"><div class="empty">ပြင်စရာစာတန်း မရှိသေးပါဘူး — "၁ ဖိုင် / စတင်" အဆင့်မှာ အရင် လုပ်ဆောင်ပါ။</div></section><section class="card hidden" id="dubSegWrap"><h2>ပြီးပါပြီ — စာတန်းတွေ အဆင်သင့်ဖြစ်ပါပြီ</h2><div class="stats" id="dubStats"><b id="dubSegCount"></b></div><div class="resultgrid"><div id="dubPreviewCol"><details class="burnbox" id="dubSyncBox"><summary>စာတန်းအချိန် လွဲနေရင် ညှိရန် (Sync)</summary><div class="hint hidden" id="dubSyncReport" style="margin-top:10px"></div></details><div class="burnbox" id="dubBurnBox"><h3>စာတန်းထိုးပြီး ဗီဒီယို ထုတ်မယ်</h3><div class="burngrid"><div class="full"><label class="f">စာတန်း နေရာ</label><div class="row" style="margin-top:0">
+          <button type="button" class="btn small ghost" id="dubSubPosToggle" aria-pressed="false" style="flex:1">🎯 နေရာညှိမယ်</button>
+          
+        </div></div><div class="full">
+        <label class="f" for="dubFontSize">ဖောင့်အရွယ်အစား <span class="val" id="dubFontSizeVal">30</span></label>
+        <input type="range" id="dubFontSize" min="16" max="72" step="1" value="30" style="width:100%">
+      </div><div>
+        <label class="f" for="dubFontColor">စာသား အရောင်</label>
+        <input type="color" id="dubFontColor" value="#ffffff">
+      </div><div>
+        <label class="f" for="dubFontBold">စာလုံးအထူ (Bold)</label>
+        <select id="dubFontBold">
+          <option value="1" selected="">Bold</option>
+          <option value="0">ပုံမှန်</option>
+        </select>
+      </div><div>
+        <label class="f" for="dubOutlineWidth">စာသား ဘောင် (Stroke) အထူ <span class="val" id="dubOutlineWidthVal">4</span></label>
+        <input type="range" id="dubOutlineWidth" min="1" max="12" step="1" value="4" style="width:100%">
+      </div><div>
+        <label class="f" for="dubOutlineColor">ဘောင် အရောင်</label>
+        <input type="color" id="dubOutlineColor" value="#000000">
+      </div><div>
+        <label class="f" for="dubOutlineOn">စာသား ဘောင် (Stroke)</label>
+        <select id="dubOutlineOn">
+          <option value="1" selected="">ထည့်မယ်</option>
+          <option value="0">မထည့်ဘူး</option>
+        </select>
+      </div><div>
+        <label class="f" for="dubFontFamily">စာတန်း ဖောင့်</label>
+        <select id="dubFontFamily"></select>
+      </div><div class="full">
+      <label class="f" for="dubAspect">ဗီဒီယို အချိုးအစား (Ratio)</label>
+      <select id="dubAspect">
+        <option value="original" selected="">မူရင်း (Original)</option>
+        <option value="16:9">16:9 (YouTube)</option>
+        <option value="9:16">9:16 (TikTok / Reels)</option>
+        <option value="1:1">1:1 (စတုရန်း)</option>
+        <option value="4:5">4:5 (Facebook / Instagram)</option>
       </select>
-    </div>
-    <div>
+    </div><div id="dubFillWrap" class="full">
+      <label class="f" for="dubFillMode">နေရာလွတ် ဖြည့်နည်း</label>
+      <select id="dubFillMode">
+        <option value="blur" selected="">မှုန်ဝါး နောက်ခံ</option>
+        <option value="bars">အမည်းဘောင်</option>
+        <option value="crop">ဖြတ်ယူ (အပြည့်ဖြည့်)</option>
+      </select>
+    </div><div class="full">
       <label class="f" for="dubProv">အသံ Provider</label>
       <select id="dubProv">
         <option value="eleven">ElevenLabs (အသံ A/B)</option>
-        <option value="gemini" selected>Gemini (အသံ A/B)</option>
+        <option value="gemini" selected="">Gemini (အသံ A/B)</option>
         <option value="edge">Edge TTS (အခမဲ့ Thiha/Nilar)</option>
         <option value="azure">Azure (Thiha/Nilar)</option>
       </select>
-    </div>
-    <div id="dubSlotWrapA">
+    </div><div id="dubSlotWrapA" class="full">
       <label class="f" for="dubSlotA">အသံ A (ကျား)</label>
       <select id="dubSlotA"></select>
-    </div>
-    <div id="dubSlotWrapB">
+    </div><div id="dubSlotWrapB" class="full">
       <label class="f" for="dubSlotB">အသံ B (မ)</label>
       <select id="dubSlotB"></select>
-    </div>
-    <div>
+    </div><div class="full">
       <label class="f" for="dubVoiceSpeed">Dub အသံ Speed</label>
       <select id="dubVoiceSpeed">
-        <option value="1" selected>1x (ပုံမှန်)</option>
+        <option value="1" selected="">1x (ပုံမှန်)</option>
         <option value="1.25">1.25x</option>
         <option value="1.5">1.5x</option>
         <option value="2">2x</option>
@@ -1353,131 +1416,40 @@
         <option value="4">4x</option>
         <option value="5">5x</option>
       </select>
-    </div>
-    <div id="dubRateWrap">
+    </div><div id="dubRateWrap" class="full">
       <label class="f" for="dubRate">အသံ အမြန်နှုန်း</label>
       <select id="dubRate">
         <option value="-10%">နှေး (-10%)</option>
-        <option value="+0%" selected>ပုံမှန်</option>
+        <option value="+0%" selected="">ပုံမှန်</option>
         <option value="+10%">မြန် (+10%)</option>
         <option value="+20%">ပိုမြန် (+20%)</option>
       </select>
-    </div>
-  </div>
-
-  <button type="button" class="btn primary" id="dubStep1Btn">၁။ အသံခွဲထုတ် + မြန်မာဘာသာပြန်</button>
-  <div id="dubProg1" class="hidden" style="margin-top:12px">
-    <div class="dubBarWrap"><div class="dubBar" id="dubBar1"></div></div>
-    <div class="hint" id="dubStatus1" style="margin-top:6px"></div>
-  </div>
-
-  <div id="dubSegWrap" class="hidden" style="margin-top:16px">
-    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
-      <b id="dubSegCount"></b>
-      <span class="hint">အသံ အားလုံး:</span>
-      <button type="button" class="btn small ghost" id="dubAllThiha">Thiha</button>
-      <button type="button" class="btn small ghost" id="dubAllNilar">Nilar</button>
-      <button type="button" class="btn small ghost" id="dubAlternate">တလှည့်စီ</button>
-    </div>
-    <div id="dubSegList" style="margin-top:10px"></div>
-  </div>
-
-  <div class="hint hidden" id="dubCreditInfo" style="margin-top:12px"></div>
-  <button type="button" class="btn primary hidden" id="dubGenBtn">၂။ မြန်မာအသံ ထုတ်မယ် (Dubbing)</button>
-  <div id="dubProg2" class="hidden" style="margin-top:12px">
-    <div class="dubBarWrap"><div class="dubBar" id="dubBar2"></div></div>
-    <div class="hint" id="dubStatus2" style="margin-top:6px"></div>
-    <button type="button" class="btn small ghost hidden" id="dubGenCancel" style="margin-top:8px">ရပ်မယ်</button>
-  </div>
-  <div class="hint hidden" id="dubSyncReport" style="margin-top:10px"></div>
-
-  <button type="button" class="btn primary" id="dubPrevBtn" aria-pressed="false" disabled>▶ Dub အသံနဲ့ နားထောင်မယ်</button>
-  <div class="hint" id="dubPrevHint">အဆင့် ၂ မှာ အသံ အရင်ထုတ်ပါ — ပြီးရင် Export မလုပ်ခင် video နဲ့ Dub အသံ တွဲနားထောင်လို့ရမယ်။</div>
-
-  <div id="dubExportWrap" class="hidden" style="margin-top:16px">
-    <div class="dubGrid">
-      <div>
+    </div><div class="full">
         <label class="f" for="dubDuck">မူလအသံ အတိုး/အကျယ် (<span id="dubDuckVal">15%</span>)</label>
-        <input type="range" id="dubDuck" min="0" max="100" value="15" style="width:100%" />
-      </div>
-      <div>
-        <label class="f" for="dubAspect">Video အချိုး (Aspect Ratio)</label>
-        <select id="dubAspect">
-          <option value="original" selected>မူရင်း (Original)</option>
-          <option value="16:9">16:9 (YouTube)</option>
-          <option value="9:16">9:16 (TikTok / Reels)</option>
-          <option value="1:1">1:1 (စတုရန်း)</option>
-          <option value="4:5">4:5 (Facebook / Instagram)</option>
-        </select>
-      </div>
-      <div id="dubFillWrap">
-        <label class="f" for="dubFillMode">နေရာလွတ် ဖြည့်ပုံ</label>
-        <select id="dubFillMode">
-          <option value="blur" selected>မှုန်ဝါး နောက်ခံ</option>
-          <option value="bars">အမည်းဘောင်</option>
-          <option value="crop">ဖြတ်ယူ (အပြည့်ဖြည့်)</option>
-        </select>
-      </div>
-      <div>
+        <input type="range" id="dubDuck" min="0" max="100" value="15" style="width:100%">
+      </div><div>
         <label class="f" for="dubBurnSub">မြန်မာစာတန်း ထည့်မယ်</label>
         <select id="dubBurnSub">
-          <option value="1" selected>ထည့်မယ်</option>
+          <option value="1" selected="">ထည့်မယ်</option>
           <option value="0">မထည့်ဘူး</option>
         </select>
-      </div>
-    </div>
-    <div class="dubGrid" style="margin-top:12px">
-      <div>
-        <label class="f" for="dubFontFamily">စာတန်း ဖောင့်</label>
-        <select id="dubFontFamily"></select>
-      </div>
-      <div>
-        <label class="f" for="dubFontSize">စာလုံး အရွယ် (<span id="dubFontSizeVal">30</span>)</label>
-        <input type="range" id="dubFontSize" min="16" max="72" step="1" value="30" style="width:100%" />
-      </div>
-      <div>
-        <label class="f" for="dubFontColor">စာသား အရောင်</label>
-        <input type="color" id="dubFontColor" value="#ffffff" style="width:100%;height:38px" />
-      </div>
-      <div>
-        <label class="f" for="dubFontBold">စာလုံး အထူ</label>
-        <select id="dubFontBold">
-          <option value="1" selected>Bold</option>
-          <option value="0">ပုံမှန်</option>
-        </select>
-      </div>
-      <div>
-        <label class="f" for="dubOutlineOn">အနားသတ် (Outline)</label>
-        <select id="dubOutlineOn">
-          <option value="1" selected>ထည့်မယ်</option>
-          <option value="0">မထည့်ဘူး</option>
-        </select>
-      </div>
-      <div>
-        <label class="f" for="dubOutlineColor">အနားသတ် အရောင်</label>
-        <input type="color" id="dubOutlineColor" value="#000000" style="width:100%;height:38px" />
-      </div>
-      <div>
-        <label class="f" for="dubOutlineWidth">အနားသတ် အထူ (<span id="dubOutlineWidthVal">4</span>)</label>
-        <input type="range" id="dubOutlineWidth" min="1" max="12" step="1" value="4" style="width:100%" />
-      </div>
-      <div>
-        <label class="f">စာတန်း နေရာ</label>
-        <button type="button" class="btn small ghost" id="dubSubPosToggle" aria-pressed="false" style="width:100%;margin-bottom:8px">🎯 နေရာညှိမယ်</button>
-        <button type="button" class="btn small ghost" id="dubSubPosReset" style="width:100%">နေရာ ပြန်ထားမယ် (အောက်ခြေ အလယ်)</button>
-      </div>
-    </div>
-    <div class="hint" id="dubFmtInfo" style="margin-top:10px"></div>
-    <button type="button" class="btn primary" id="dubExportBtn">၃။ ဗီဒီယို ထုတ်မယ်</button>
-    <div id="dubProg3" class="hidden" style="margin-top:12px">
+      </div><div class="full"><button type="button" class="btn primary" id="dubPrevBtn" aria-pressed="false" disabled="">▶ Dub အသံနဲ့ နားထောင်မယ်</button><div class="hint" id="dubPrevHint">အဆင့် ၂ မှာ အသံ အရင်ထုတ်ပါ — ပြီးရင် Export မလုပ်ခင် video နဲ့ Dub အသံ တွဲနားထောင်လို့ရမယ်။</div></div></div><div class="hint" id="dubFmtInfo" style="margin-top:10px"></div><div class="hint" id="dubExportState" style="margin-top:6px"></div><button type="button" class="btn primary" id="dubExportBtn">၃။ ဗီဒီယို ထုတ်မယ်</button><div id="dubProg3" class="hidden" style="margin-top:12px">
       <div class="dubBarWrap"><div class="dubBar" id="dubBar3"></div></div>
       <div class="hint" id="dubStatus3" style="margin-top:6px"></div>
-      <button type="button" class="btn small ghost hidden" id="dubExportCancel" style="margin-top:8px">ရပ်မယ်</button>
+      <button type="button" class="btn small danger-ghost hidden" id="dubExportCancel" style="margin-top:8px">ရပ်မယ်</button>
+    </div><a id="dubDownload" class="btn primary hidden" download="" style="text-align:center;text-decoration:none">⬇️ Dubbing ဗီဒီယို ဒေါင်းလုဒ်</a><div class="hint" style="margin-top:8px">သတိ — Export က ဗီဒီယိုကြာချိန်အတိုင်း အချိန်ယူတယ် (၁ မိနစ် video = ၁ မိနစ်ခန့်)။ ပြီးတဲ့အထိ ဒီ tab ကို ဖွင့်ထားပါ။</div></div></div><div><div class="dl-stack"><button type="button" class="btn primary hidden" id="dubGenBtn">၂။ မြန်မာအသံ ထုတ်မယ် (Dubbing)</button><button class="btn ghost" id="dubGoVideo" type="button" onclick="window.__dubSetStep&amp;&amp;window.__dubSetStep('vid')">ဗီဒီယို ပြင်ဆင်ရန်</button><div class="hint hidden" id="dubCreditInfo" style="margin-top:12px"></div></div></div></div><h2>စာတန်းများ ပြင်ဆင်မယ်</h2><div class="row"><span class="hint">အသံ အားလုံး:</span><button type="button" class="btn small ghost" id="dubAllThiha">Thiha</button><button type="button" class="btn small ghost" id="dubAllNilar">Nilar</button><button type="button" class="btn small ghost" id="dubAlternate">တလှည့်စီ</button></div><div id="dubSegList" style="margin-top:10px"></div><div id="dubProg2" class="hidden" style="margin-top:12px">
+    <div class="dubBarWrap"><div class="dubBar" id="dubBar2"></div></div>
+    <div class="hint" id="dubStatus2" style="margin-top:6px"></div>
+    <button type="button" class="btn small danger-ghost hidden" id="dubGenCancel" style="margin-top:8px">ရပ်မယ်</button>
+  </div></section></div><div class="hidden" id="dubPanelVideo"><section class="card" id="dubCardVideo"><h2>ဗီဒီယို ပြင်ဆင်ရန်</h2><div class="empty" id="dubVideoEmpty">စာတန်း မရှိသေးပါဘူး — "၁ ဖိုင် / စတင်" အဆင့်မှာ စာတန်းထုတ်ပြီးရင် Timeline ပေါ်လာမယ်။</div><div id="dubVideoSlot"></div></section><section class="card hidden" id="dubCardTimeline" tabindex="0" aria-label="Dubbing Timeline"><h2>⏱ Timeline — CapCut လို ဖြတ်ညှပ်မယ်</h2><div class="ctools" role="toolbar" aria-label="Edit tools"><button type="button" id="dubTlHome" class="ct" title="အစကို သွားမယ်" aria-label="အစကို သွားမယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14L9 12z"></path><path d="M5 5v14"></path></svg></button><button type="button" id="dubTlPlay" class="ct" title="ဖွင့် / ရပ်" aria-label="ဖွင့် / ရပ်">▶</button><button type="button" id="dubTlEnd" class="ct" title="အဆုံးကို သွားမယ်" aria-label="အဆုံးကို သွားမယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14l10-7z"></path><path d="M19 5v14"></path></svg></button><span class="ctsep"></span><button type="button" class="ct" id="dubTlSplit" title="စာတန်း ခွဲမယ်" aria-label="စာတန်း ခွဲမယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"></path></svg></button><button type="button" class="ct hidden" id="dubSubPosToggleTop" aria-pressed="false" style="margin-top:8px" title="စာတန်း နေရာညှိမယ်" aria-label="စာတန်း နေရာညှိမယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path></svg></button><span class="ctsep"></span><button type="button" class="ct" id="dubSubPosReset" style="flex:1" title="နေရာ ပြန်ထားမယ် (အောက်ခြေ အလယ်)" aria-label="နေရာ ပြန်ထားမယ် (အောက်ခြေ အလယ်)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg></button><span class="ctsep"></span><button class="ct" id="dubTlTool_ratio" type="button" title="အချိုးအစား (Ratio)" aria-label="အချိုးအစား (Ratio)" aria-pressed="false" data-dub-tool="ratio"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"></rect><path d="M3 8v8M21 8v8"></path></svg></button><button class="ct" id="dubTlTool_font" type="button" title="ဖောင့်" aria-label="ဖောင့်" aria-pressed="false" data-dub-tool="font"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 9 6l5 14M6 15h6M16 20l3-8 2 8M17 18h4"></path></svg></button><button class="ct" id="dubTlTool_size" type="button" title="စာလုံးအရွယ်" aria-label="စာလုံးအရွယ်" aria-pressed="false" data-dub-tool="size"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8 6l5 12M5 14h6M16 18v-8M14 12l2-2 2 2M14 16l2 2 2-2"></path></svg></button><button class="ct" id="dubTlTool_style" type="button" title="စာသား အရောင် / ဘောင်" aria-label="စာသား အရောင် / ဘောင်" aria-pressed="false" data-dub-tool="style"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3"></circle></svg></button><button class="ct" id="dubTlTool_pos" type="button" title="စာတန်း နေရာ" aria-label="စာတန်း နေရာ" aria-pressed="false" data-dub-tool="pos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"></path></svg></button><button class="ct" id="dubTlTool_audio" type="button" title="အသံ" aria-label="အသံ" aria-pressed="false" data-dub-tool="audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path></svg></button><button class="ct" id="dubTlTool_preview" type="button" title="နားထောင်" aria-label="နားထောင်" aria-pressed="false" data-dub-tool="preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"></path></svg></button><span class="ctsp"></span><button type="button" id="dubTlZoomOut" class="ct" title="Zoom ထွက်" aria-label="Zoom ထွက်"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4M8 11h6"></path></svg></button><button type="button" id="dubTlFit" class="ct" title="အပြည့်မြင်မယ်" aria-label="အပြည့်မြင်မယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path></svg></button><button type="button" id="dubTlZoomIn" class="ct" title="Zoom ဝင်" aria-label="Zoom ဝင်"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4M8 11h6M11 8v6"></path></svg></button><input type="range" id="dubTlZoom" min="4" max="200" step="1" value="40" aria-label="Timeline zoom" class="hidden"></div><div class="ctsheet hidden" id="dubToolSheet"><div class="hidden" id="dubToolPanel-ratio" data-dub-tool-panel="ratio"></div><div class="hidden" id="dubToolPanel-font" data-dub-tool-panel="font"></div><div class="hidden" id="dubToolPanel-size" data-dub-tool-panel="size"></div><div class="hidden" id="dubToolPanel-style" data-dub-tool-panel="style"></div><div class="hidden" id="dubToolPanel-pos" data-dub-tool-panel="pos"></div><div class="hidden" id="dubToolPanel-audio" data-dub-tool-panel="audio"></div><div class="hidden" id="dubToolPanel-preview" data-dub-tool-panel="preview"></div></div><div id="dubTlScroll">
+    <div id="dubTlInner">
+      <div id="dubTlRuler"></div>
+      <div class="tlTrack"><div class="tlTag">🎬 ဗီဒီယို</div><div class="tlLane" id="dubTlVideoLane"></div></div>
+      <div class="tlTrack"><div class="tlTag">💬 စာတန်း</div><div class="tlLane" id="dubTlSubLane"></div></div>
+      <div class="tlTrack"><div class="tlTag">🎙️ Dub အသံ</div><div class="tlLane" id="dubTlDubLane"></div></div>
+      <div id="dubTlPlayhead"></div>
     </div>
-    <a id="dubDownload" class="btn primary hidden" download style="text-align:center;text-decoration:none">⬇️ Dubbing ဗီဒီယို ဒေါင်းလုဒ်</a>
-    <div class="hint" style="margin-top:8px">သတိ — Export က ဗီဒီယိုကြာချိန်အတိုင်း အချိန်ယူတယ် (၁ မိနစ် video = ၁ မိနစ်ခန့်)။ ပြီးတဲ့အထိ ဒီ tab ကို ဖွင့်ထားပါ။</div>
-  </div>
-  <div id="dubSplitDlg" class="hidden" role="dialog" aria-modal="true" aria-labelledby="dubSplitTitle">
+  </div><div class="hint" id="dubTlStatus" style="margin-top:8px">video တင်ပြီး အဆင့် ၁ လုပ်ပြီးရင် စာတန်း clip တွေ ဒီမှာ ပေါ်လာမယ်</div><div class="hidden" id="dubTitleEdit"><label class="f">ရွေးထားတဲ့ စာသား</label></div></section></div><div class="xpop hidden" id="dubExportPop"><button class="xgo" id="dubExportGo" type="button" title="Export" aria-label="Export"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"></path></svg></button></div><div id="dubSplitDlg" class="hidden" role="dialog" aria-modal="true" aria-labelledby="dubSplitTitle">
     <div class="dubSplitSheet">
       <h3 id="dubSplitTitle">✂️ စာကြောင်း ခွဲမယ်</h3>
       <div class="hint">ခွဲချင်တဲ့နေရာကို စာသားပေါ်မှာ တိုက်ရိုက် နှိပ်ပါ — ✂ အမှတ်က ခွဲမယ့်နေရာပါ။ ◀ ▶ ခလုတ်နဲ့ တစ်လုံးချင်း ရွှေ့လို့လည်း ရတယ်။</div>
@@ -1495,15 +1467,13 @@
         <div class="dubSplitHalfTxt" id="dubSplitHalfB"></div>
       </div>
       <label class="f" for="dubSplitTime" style="margin-top:14px">အချိန် ခွဲမယ့်နေရာ</label>
-      <input type="range" id="dubSplitTime" step="0.05" />
+      <input type="range" id="dubSplitTime" step="0.05">
       <div class="dubSplitRow">
         <button type="button" class="btn ghost" id="dubSplitCancel">မခွဲတော့ဘူး</button>
         <button type="button" class="btn primary" id="dubSplitConfirm">✂️ ဒီနေရာက ခွဲမယ်</button>
       </div>
     </div>
-  </div>
-</section>
-</div>
+  </div></div>
 
 <div id="panelTranscribe" class="hidden">
 <section class="card" id="cardTranscribe">
@@ -2796,6 +2766,10 @@ pp.appendChild(about)})();</script><script>
 <script>(function(){var e=document.getElementById("geminiKeysExtra");if(!e)return;try{var v=localStorage.getItem("mt_gkeys_extra");v&&(e.value=v)}catch(_){}e.addEventListener("input",function(){try{localStorage.setItem("mt_gkeys_extra",e.value)}catch(_){}})})();</script><style>
 /* Dubbing tab (added 2026-12-21) */
 .dubGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dubBuildTag{display:inline-block;vertical-align:middle;margin-left:6px;padding:2px 7px;border:1px solid var(--line);border-radius:99px;color:var(--mut);font-size:11px;font-weight:600;letter-spacing:.02em}
+.dubAspectBar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.dubAspectBar select{width:100%;min-width:0}
+#dubFillMode:disabled{opacity:.45;cursor:not-allowed}
 @media(max-width:640px){.dubGrid{grid-template-columns:1fr}}
 .dubBarWrap{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
 .dubBar{height:100%;width:0%;border-radius:99px;background:var(--acc);transition:width .25s}
@@ -2809,13 +2783,13 @@ pp.appendChild(about)})();</script><script>
 .dubStat{font-size:13px;color:var(--mut)}
 #dubVideoWrap{position:sticky;top:8px;z-index:30;margin-top:12px;background:var(--surface);padding:6px 0 10px;border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
 #dubVideo{max-height:44vh!important}
-#dubStage{position:relative}
+#dubStage{position:relative;width:100%;overflow:hidden;border-radius:10px;background:#000}
 #dubVideoBg{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(18px) brightness(.72);transform:scale(1.16);pointer-events:none;background:#000}
 #dubStage.dubFramed{margin:0 auto;background:#000;overflow:hidden;border-radius:10px}
 #dubStage.dubFramed #dubVideo{position:absolute;inset:0;width:100%;height:100%;max-height:none!important;object-fit:contain;background:transparent}
 #dubStage.dubFramed.dubFillCrop #dubVideo{object-fit:cover}
 #dubStage.dubFramed.dubFillBlur #dubVideoBg{display:block}
-#dubSubOverlay{position:absolute;left:50%;top:84%;transform:translate(-50%,-50%);max-width:92%;width:max-content;min-width:min(240px,92%);min-height:48px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.35;word-break:break-word;overflow-wrap:anywhere;white-space:pre-wrap;z-index:5;pointer-events:auto;cursor:move;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;padding:.35em .6em;border-radius:10px;background:rgba(0,0,0,.35);outline:2px dashed rgba(255,255,255,.65);outline-offset:2px}
+#dubSubOverlay{position:absolute;left:50%;top:84%;transform:translate(-50%,-50%);max-width:calc(100% - 8px);width:max-content;min-width:min(240px,calc(100% - 8px));min-height:48px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.35;word-break:break-word;overflow-wrap:anywhere;white-space:pre-wrap;z-index:5;pointer-events:auto;cursor:move;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;padding:.35em .6em;border-radius:10px;background:rgba(0,0,0,.35);outline:2px dashed rgba(255,255,255,.65);outline-offset:2px}
 #dubSubOverlay:hover,#dubSubOverlay:focus-visible{outline-color:rgba(255,255,255,.95);background:rgba(0,0,0,.5)}
 #dubSubOverlay.dubDragging{outline-color:var(--acc);cursor:grabbing}
 #dubSubOverlay.dubSubSample{opacity:.85}
@@ -2844,6 +2818,145 @@ pp.appendChild(about)})();</script><script>
 }
 .dubSegBtns select{max-width:100%}
 #dubFontColor,#dubOutlineColor{height:44px!important}
+/* ===== Style unification (2026-12-21): Studio tab pattern across all tabs =====
+   Tokens copied from Studio: card surface/line/10px/16px, h2 17px, label.f 13px,
+   controls 46px/radius 8px, buttons radius 10px, segmented bars surface2/radius 12px,
+   stage radius 14px. Existing light/dark theme variables only; no palette change. */
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .card,
+.settingsBox .keysSection{box-sizing:border-box}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:14px;box-shadow:none;color:var(--ink)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) h2{font-size:17px;line-height:1.5;font-weight:700;margin:0 0 12px;color:var(--ink)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) h3{font-size:15.5px;line-height:1.5;font-weight:700;margin:0 0 8px;color:var(--ink)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) label.f,
+.settingsBox label.f{display:block;font-size:13px;line-height:1.6;color:var(--mut);margin-bottom:6px;font-weight:600}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(select,input[type=text],input[type=password],input[type=number],input[type=email],input[type=url],input[type=search],input[type=tel],input[type=date],input[type=time]),
+.settingsBox :is(select,input[type=text],input[type=password],input[type=number],input[type=email],input[type=url],input[type=search],input[type=tel]){width:100%;max-width:100%;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px;font-size:15px;font-family:inherit;line-height:1.45;min-height:46px}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) textarea,
+.settingsBox textarea{width:100%;max-width:100%;min-height:58px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:15.5px;font-family:inherit;line-height:1.75;resize:vertical}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(select,input,textarea):focus,
+.settingsBox :is(select,input,textarea):focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 22%,transparent)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) input[type=range],
+.settingsBox input[type=range]{width:100%;accent-color:var(--acc);min-height:44px;padding:0}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) input[type=color],
+.settingsBox input[type=color]{width:100%;height:46px;min-height:44px;padding:4px;background:var(--surface);border:1px solid var(--line);border-radius:8px;cursor:pointer}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(input[type=checkbox],input[type=radio]),
+.settingsBox :is(input[type=checkbox],input[type=radio]){width:18px;height:18px;flex:none;accent-color:var(--acc)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn,
+.settingsBox .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:10px;padding:12px 20px;font-family:inherit;font-size:16px;font-weight:700;line-height:1.4;text-align:center;cursor:pointer;color:var(--acc-ink);background:var(--acc);min-height:48px;max-width:100%}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn:hover,
+.settingsBox .btn:hover{background:var(--acc-dark)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn.ghost,
+.settingsBox .btn.ghost{background:var(--surface2);color:var(--ink);border-color:var(--line)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn.ghost:hover,
+.settingsBox .btn.ghost:hover{background:var(--surface)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn.danger-ghost,
+.settingsBox .btn.danger-ghost{background:transparent;color:var(--err);border-color:var(--line)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn.small,
+.settingsBox .btn.small{padding:9px 14px;font-size:14px;min-height:44px}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn.primary{width:100%;margin-top:14px}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn:disabled,
+.settingsBox .btn:disabled{opacity:.5;cursor:not-allowed}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(.modebar,.enginebar,.subseg,.studioSteps,.wf),
+.settingsBox .enginebar{display:flex;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px;margin-top:14px}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(.modebar,.enginebar,.subseg,.studioSteps,.wf)>button,
+.settingsBox .enginebar>button{flex:1;min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px;border:0;background:transparent;color:var(--mut);padding:9px 8px;border-radius:9px;font-family:inherit;font-size:14px;font-weight:700;line-height:1.4;cursor:pointer}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(.modebar,.enginebar,.subseg)>button[aria-pressed=true],
+.settingsBox .enginebar>button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+:is(#panelTranslate,#panelRecap) :is(.studioSteps,.wf)>button[aria-pressed=true]{background:var(--acc);color:var(--acc-ink);box-shadow:var(--shadow)}
+:is(#panelTranslate,#panelRecap) .enginebar.ctab>button{flex:none;min-width:58px;flex-direction:column;gap:3px;padding:8px 6px;font-size:11px}
+:is(#panelTranslate,#panelRecap) .enginebar.ctab>button[aria-pressed=true]{background:var(--acc-soft);color:var(--acc);box-shadow:none}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(.grid2,.burngrid,.dubGrid,.dubAspectBar){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(details.adv,details.burnbox,.burnbox,.shiftbox,.ctsheet),
+.settingsBox .keysSection{border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:14px;background:var(--surface2);color:var(--ink)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(details.adv,details.burnbox)>summary,
+#panelProjects details>summary{min-height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;font-size:14.5px;font-weight:700;line-height:1.6;color:var(--ink)}
+:is(#panelTranslate,#panelTranscribe,#panelDubbing,#panelRecap) .drop{border:2px dashed var(--line);border-radius:12px;padding:30px 16px;text-align:center;cursor:pointer;background:transparent;color:var(--ink)}
+:is(#panelTranslate,#panelTranscribe,#panelDubbing,#panelRecap) .drop:hover,
+:is(#panelTranslate,#panelTranscribe,#panelDubbing,#panelRecap) .drop.over{border-color:var(--acc);background:var(--acc-soft)}
+:is(#panelTranslate,#panelTranscribe,#panelDubbing,#panelRecap) .drop .t{font-weight:700;margin-top:8px;line-height:1.6}
+:is(#panelTranslate,#panelTranscribe,#panelDubbing,#panelRecap) .drop .s{color:var(--mut);font-size:13px;margin-top:4px;line-height:1.7}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(.seg,.dubSeg,.qitem){border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px;background:var(--surface);color:var(--ink)}
+:is(#panelTranslate,#panelRecap) .seg.active{border-color:var(--acc);background:var(--acc-soft)}
+#panelDubbing .dubSegTop,#panelDubbing .dubSegBtns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#panelDubbing .dubSegBtns{margin-top:10px}
+#panelDubbing .dubSegBtns select{width:auto;max-width:100%;flex:0 1 auto}
+#panelDubbing .dubTime{font-variant-numeric:tabular-nums;font-weight:800;color:var(--blue);font-size:14px}
+#panelDubbing .dubOrig{color:var(--mut);font-size:13.5px;line-height:1.7;margin-top:6px;word-break:break-word}
+#panelDubbing .dubMy{margin-top:10px;min-height:58px}
+#panelDubbing .dubStat{font-size:13.5px;line-height:1.7;color:var(--mut)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .stats{color:var(--mut);font-size:13.5px;line-height:1.8}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .hint{font-size:12.5px;color:var(--mut);margin-top:10px;line-height:1.8}
+#panelDubbing :is(#dubStatus1,#dubStatus2,#dubStatus3,#dubSyncReport,#dubCreditInfo,#dubFmtInfo){font-size:13.5px;line-height:1.7;color:var(--mut)}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelRecap) :is(.prog,.dubBarWrap),
+#panelDubbing .dubBarWrap{height:10px;background:var(--surface2);border-radius:6px;overflow:hidden}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelRecap) .prog>div,
+#panelDubbing .dubBar{height:100%;background:var(--grad);border-radius:6px}
+:is(#panelTranslate,#panelRecap) :is(#videoStage,#recapStage),
+#panelDubbing #dubStage{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000;box-shadow:0 12px 28px rgba(0,0,0,.5)}
+#panelDubbing #dubVideoWrap{border-radius:14px;background:var(--surface);padding:0 0 10px;box-shadow:0 12px 28px rgba(0,0,0,.5)}
+#panelDubbing #dubVideo{border-radius:14px}
+:is(#panelTranslate,#panelRecap) .vwrap{border-radius:14px;overflow:hidden;background:#000}
+:is(#panelTranslate,#panelRecap) :is(.ctools,.ctabdock){background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:6px;gap:4px}
+:is(#panelTranslate,#panelRecap) .ct{width:44px;height:44px;border-radius:9px}
+:is(#panelTranslate,#panelRecap) .xpop{border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);box-shadow:0 12px 28px rgba(0,0,0,.35)}
+#panelDubbing .dubSplitSheet{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--surface);color:var(--ink);box-shadow:0 12px 28px rgba(0,0,0,.35)}
+#panelDubbing :is(#dubSplitText,.dubSplitHalf){border:1px solid var(--line);border-radius:10px;background:var(--surface2);color:var(--ink)}
+#panelDubbing .dubSplitRow{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+#panelDubbing .dubSplitRow .btn{min-height:48px;flex:1}
+#panelCreate :is(#aiImgOut,#aiVidOut){max-width:100%;height:auto;border:1px solid var(--line);border-radius:14px;background:#000}
+#panelProjects .rulesbox{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:12.5px;line-height:1.7;color:var(--ink)}
+#panelProjects .phead{gap:14px;margin-bottom:12px}
+.settingsBox h3{font-size:15.5px;line-height:1.5;font-weight:700;color:var(--ink)}
+/* Context exceptions: preserve Studio dock/grid layouts while keeping the same visual tokens. */
+:is(#panelTranslate,#panelRecap) .ctabdock>.enginebar{margin-top:0;border:0;background:transparent}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) details.adv.full{margin-top:0}
+:is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .enginebar.wrap>button{flex:1 1 30%}
+#panelTranslate .modebar>button{font-size:15px}
+@media(max-width:640px){
+  :is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .card{padding:16px;margin-top:12px;border-radius:10px}
+  :is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) h2{font-size:16px}
+  :is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn{padding:10px 16px;font-size:15px;min-height:44px}
+  :is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn.small{padding:9px 14px;font-size:14px;min-height:44px}
+  :is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) .btn.primary{margin-top:12px}
+  :is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(.grid2,.burngrid,.dubGrid){grid-template-columns:minmax(0,1fr)}
+  #panelDubbing .dubAspectBar{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+  :is(#panelTranslate,#panelTranscribe,#panelDubbing,#panelRecap) .drop{padding:18px 14px}
+  :is(#panelTranslate,#panelTranscribe,#panelDubbing,#panelRecap) .drop svg{width:30px;height:30px}
+  :is(#panelTranslate,#panelTranscribe,#panelTts,#panelDubbing,#panelRecap,#panelCreate,#panelProjects) :is(.modebar,.enginebar,.subseg,.studioSteps)>button{padding:9px 6px;font-size:14px}
+  :is(#panelTranslate,#panelRecap) .wf>button{flex-direction:column;gap:3px;padding:7px 4px;font-size:11.5px}
+  #panelTranslate .modebar>button{font-size:14px}
+}
+
+/* ===== Dubbing CapCut editor workspace (2026-12-21) =====
+   One integrated editor like Studio: stage -> timeline -> tool sheet -> tool bar.
+   All subtitle/aspect/audio/split/preview/export controls live inside the editor. */
+#panelDubbing .dubEditor{padding:12px;overflow:visible}
+#panelDubbing .dubEditorHead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 2px 10px}
+#panelDubbing .dubEditorHead h2{margin:0}
+#panelDubbing #dubVideoWrap{margin-top:0}
+#panelDubbing #dubSubPosToggleTop{margin-top:10px}
+#panelDubbing .dubTimelinePane{margin-top:10px;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface2);color:var(--ink)}
+#panelDubbing .dubTimelinePane .ctools{margin-top:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px;gap:4px}
+#panelDubbing .dubToolSheet{margin-top:8px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+#panelDubbing .dubToolHead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+#panelDubbing .dubToolHead b{font-size:16px;line-height:1.5}
+#panelDubbing .dubToolClose{flex:none;width:44px;height:44px;border:0;border-radius:11px;background:var(--surface2);color:var(--ink);cursor:pointer;font-size:17px}
+#panelDubbing .dubToolBar{margin-top:8px;padding:4px;background:var(--surface2);border:1px solid var(--line);border-radius:14px;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+#panelDubbing .dubToolBar>button{flex:1 0 64px;min-width:64px;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;border-radius:12px;background:transparent;color:var(--mut);padding:8px 6px;font-family:inherit;font-size:11px;font-weight:700;line-height:1.25;cursor:pointer}
+#panelDubbing .dubToolBar>button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#panelDubbing .dubToolBar>button small{font-size:11px;line-height:1.2;white-space:nowrap}
+#panelDubbing .dubToolBar>button[aria-pressed=true]{background:var(--acc-soft);color:var(--acc);box-shadow:none}
+#panelDubbing .dubToolPanel .dubAspectBar{margin-top:0}
+#panelDubbing .dubToolPanel #dubTlSplit{width:100%;min-height:48px}
+#panelDubbing .dubToolPanel #dubPrevBtn{width:100%}
+#panelDubbing .dubSegPane{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+@media(max-width:640px){
+  #panelDubbing .dubEditor{padding:10px}
+  #panelDubbing .dubToolSheet{max-height:52vh;overflow-y:auto;overscroll-behavior:contain}
+  #panelDubbing .dubToolBar{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom));z-index:35;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+  #panelDubbing .dubToolBar>button{flex-basis:60px;min-width:60px}
+}
 </style>
 <script>
 /* ===== Dubbing tab (added 2026-12-21) =====
@@ -2916,8 +3029,18 @@ function dubCheckKey(){
 
 function dubEsc(t){return String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 function dubFmt(t){t=Math.max(0,t||0);var m=Math.floor(t/60),s=t-m*60;return m+":"+(s<10?"0":"")+s.toFixed(1)}
-function dubShow(id,on){$(id).classList.toggle("hidden",!on)}
-function dubProg(n,pct,msg){dubShow("dubProg"+n,true);$("dubBar"+n).style.width=Math.max(0,Math.min(100,pct))+"%";if(msg!=null)$("dubStatus"+n).textContent=msg}
+function dubShow(id,on){var el=$(id);if(el)el.classList.toggle("hidden",!on)}
+var dubExporting=false;
+function dubExportRefresh(){
+  var btn=$("dubExportBtn"); if(btn)btn.disabled=!!dubExporting;
+  var st=$("dubExportState"); if(!st)return;
+  var ready=(typeof dubSegs!=="undefined"?dubSegs:[]).filter(function(x){return x.pcm}).length;
+  if(typeof dubFile==="undefined"||!dubFile)st.textContent="Export လုပ်ဖို့ အရင် video တင်ပါ — စာတန်း font/နေရာ ကိုတော့ အခုကတည်းက ညှိထားလို့ ရတယ်။";
+  else if(!dubSegs.length)st.textContent="Export လုပ်ဖို့ အဆင့် ၁ (နားထောင် + ဘာသာပြန်) အရင် လုပ်ပါ။";
+  else if(!ready)st.textContent="Export လုပ်ဖို့ အဆင့် ၂ မှာ မြန်မာအသံ အရင် ထုတ်ပါ။";
+  else st.textContent="✅ Export လုပ်လို့ ရပြီ — အသံရပြီး "+ready+" ကြောင်း။";
+}
+function dubProg(n,pct,msg){dubShow("dubProg"+n,true);if(n===1)dubShow("dubCardProg",true);$("dubBar"+n).style.width=Math.max(0,Math.min(100,pct))+"%";if(msg!=null)$("dubStatus"+n).textContent=msg}
 function dubErrText(e){var m=(e&&e.message)?e.message:String(e||"အမှားတစ်ခု ဖြစ်သွားပါတယ်");if(m==="DECODE")return "အသံ decode မရပါဘူး — ဒီ browser မှာ အသံဖိုင် ဖတ်မရတာ ဖြစ်နိုင်ပါတယ်";if(m==="CANCELLED")return "ရပ်လိုက်ပါပြီ";return m}
 
 /* ---- voice speed / subtitle font settings / export format ---- */
@@ -3116,6 +3239,7 @@ function dubSubPosApply(){
 var dubPosAdjust=false;
 function dubPosAdjustSet(on){
   dubPosAdjust=!!on;
+  if(dubPosAdjust){var v=$("dubVideo");if(!v||!v.getAttribute("src"))toast("video တင်ပြီးရင် စာတန်း နမူနာ ပေါ်လာမယ် — အဲဒီအခါ ဖိဆွဲပြီး နေရာညှိပါ")}
   ["dubSubPosToggle","dubSubPosToggleTop"].forEach(function(id){
     var b=$(id); if(!b)return;
     b.setAttribute("aria-pressed",dubPosAdjust?"true":"false");
@@ -3154,11 +3278,16 @@ function dubSubPreview(){
   }else ov.style.textShadow="none";
   /* Keep a multi-line block inside the frame vertically, matching
      the burn-in clamp; the saved position itself is unchanged. */
+  var stageW2=(stage&&stage.clientWidth)||v.clientWidth||0;
   var stageH=(stage&&stage.clientHeight)||v.clientHeight||0;
+  var pos=dubSubPos();
+  if(stageW2>0&&ov.offsetWidth>0){
+    var halfW=Math.min(50,(ov.offsetWidth/2)/stageW2*100);
+    ov.style.left=Math.max(halfW,Math.min(100-halfW,pos.x))+"%";
+  }
   if(stageH>0&&ov.offsetHeight>0){
     var halfH=Math.min(50,(ov.offsetHeight/2)/stageH*100);
-    var posY=dubSubPos().y;
-    ov.style.top=Math.max(halfH,Math.min(100-halfH,posY))+"%";
+    ov.style.top=Math.max(halfH,Math.min(100-halfH,pos.y))+"%";
   }
 }
 function dubUpdateSyncReport(firstErr){
@@ -3172,6 +3301,7 @@ function dubUpdateSyncReport(firstErr){
     +(bad?" — ❌ ကြောင်းတွေမှာ လိုတဲ့ Dub Speed ကို ပြထားတယ်၊ Speed ပြောင်းလိုက်တာနဲ့ ဒီစာရင်း တန်းပြန်တွက်ပေးတယ် (အသံ ပြန်ထုတ်စရာ မလိုဘူး)။ စာတိုအောင် ပြင်တာ/ခွဲတာလည်း ရတယ်":"")
     +(firstErr?" · ပထမအမှား: "+dubErrText(firstErr):"");
   dubShow("dubSyncReport",true);
+  dubTlRender();
 }
 /* ---- split dialog: split exactly where the user taps ---- */
 var dubSplitState=null;
@@ -3329,11 +3459,12 @@ function dubSetFile(f){
   if(f.type&&f.type.indexOf("video")!==0&&!/\.(mp4|webm|mov|mkv|m4v)$/i.test(f.name||"")){toast("ဗီဒီယိုဖိုင် ရွေးပေးပါ");return}
   dubPrevStop(false);
   dubPosAdjustSet(false);
-  dubFile=f; dubSegs=[];
+  dubFile=f; dubSegs=[]; dubTl.sel=-1; dubTl.peaks=null; dubTl.waveFor=null;
+  dubShow("dubCardTimeline",true); dubTlRender();
   dubShow("dubSubPosToggleTop",true);
   $("dubFileName").textContent=f.name+" ("+(f.size/1048576).toFixed(1)+" MB)";
   var v=$("dubVideo"); v.src=URL.createObjectURL(f); dubShow("dubVideoWrap",true); dubAspectUI();
-  dubShow("dubSegWrap",false); dubShow("dubGenBtn",false); dubShow("dubExportWrap",false);
+  dubShow("dubSegWrap",false); dubShow("dubGenBtn",false); dubExportRefresh();
   dubShow("dubSyncReport",false); dubShow("dubDownload",false);
   $("dubSegList").innerHTML="";
 }
@@ -3393,7 +3524,7 @@ async function dubStep1(){
     var failed=dubSegs.filter(function(s){return!s.my}).length;
     dubProg(1,100,"ပြီးပါပြီ — စာကြောင်း "+dubSegs.length+" ကြောင်း"+(failed?" (ဘာသာပြန် မရတာ "+failed+" ကြောင်း — အောက်မှာ ကိုယ်တိုင် ရေးထည့်လို့ ရတယ်)":"")+"။ စာသားနဲ့ အသံ စစ်ပြီး အဆင့် ၂ ကို နှိပ်ပါ။");
     dubRenderSegs(); dubCreditUpdate();
-    dubShow("dubSegWrap",true); dubShow("dubGenBtn",true);
+    dubShow("dubSegWrap",true); dubShow("dubGenBtn",true); dubExportRefresh(); dubSetStep("edit");
   }catch(e){
     console.error(e);
     dubProg(1,0,"❌ "+dubErrText(e)+" — ပြန်စမ်းဖို့ အဆင့် ၁ ခလုတ်ကို ထပ်နှိပ်ပါ။");
@@ -3408,10 +3539,11 @@ function dubVoiceLabel(v){
   return v==="nilar"?"Nilar (မ)":"Thiha (ကျား)";
 }
 function dubRenderSegs(){
+  dubExportRefresh();
   $("dubSegCount").textContent="စာကြောင်း "+dubSegs.length+" ကြောင်း";
   var html="";
   dubSegs.forEach(function(s,i){
-    html+='<div class="dubSeg" id="dubSeg'+i+'">'
+    html+='<div class="seg dubSeg" id="dubSeg'+i+'">'
       +'<div class="dubSegTop"><span class="dubTime">'+dubFmt(s.start)+" – "+dubFmt(s.end)+'</span>'
       +'<span class="dubStat" id="dubStat'+i+'">'+dubEsc(s.status)+'</span></div>'
       +'<div class="dubOrig">'+dubEsc(s.text)+'</div>'
@@ -3428,13 +3560,13 @@ function dubRenderSegs(){
   $("dubSegList").innerHTML=html;
   dubSegs.forEach(function(s,i){
     var taEl=$("dubMy"+i);
-    taEl.addEventListener("input",function(){dubPrevStop(false);s.my=this.value;s._cursor=this.selectionStart;s.pcm=null;s.status="";$("dubStat"+i).textContent="";dubCreditUpdate();dubSubPreview()});
+    taEl.addEventListener("input",function(){dubPrevStop(false);s.my=this.value;s._cursor=this.selectionStart;s.pcm=null;s.status="";$("dubStat"+i).textContent="";dubCreditUpdate();dubSubPreview();dubTlRender()});
     ["click","keyup","select","focus"].forEach(function(ev){
       taEl.addEventListener(ev,function(){if(typeof this.selectionStart==="number")s._cursor=this.selectionStart});
     });
-    $("dubVoice"+i).addEventListener("change",function(){dubPrevStop(false);s.voice=this.value;s.pcm=null;s.status="";$("dubStat"+i).textContent=""});
+    $("dubVoice"+i).addEventListener("change",function(){dubPrevStop(false);s.voice=this.value;s.pcm=null;s.status="";$("dubStat"+i).textContent="";dubTlRender()});
   });
-  dubSubPreview(); dubPrevRefresh();
+  dubSubPreview(); dubPrevRefresh(); dubTlRender();
 }
 $("dubSegList").addEventListener("click",function(e){
   var b=e.target.closest?e.target.closest("[data-dub-act]"):null; if(!b)return;
@@ -3559,13 +3691,13 @@ async function dubGenerate(){
       }
       var fit=dubFit(o.i);
       o.s.status=o.s.pcm?(fit?fit.label:""):"❌ အသံ ထုတ်မရဘူး";
-      var st=$("dubStat"+o.i); if(st)st.textContent=o.s.status;
+      var st=$("dubStat"+o.i); if(st)st.textContent=o.s.status; dubTlRender();
       if(o.s.pcm)done++;
       if(k<todo.length-1&&!o.s.pcm)await sleepSec(.3);
     }
     dubProg(2,100,"ပြီးပါပြီ — အသံရတာ "+done+"/"+todo.length+" ကြောင်း"+(failed?" (မရတာ "+failed+" ကြောင်း)":"")+"။");
     dubUpdateSyncReport(firstErr);
-    if(done>0)dubShow("dubExportWrap",true);
+    dubExportRefresh();
     dubCreditUpdate();
   }catch(e){
     console.error(e);
@@ -3632,14 +3764,15 @@ function dubDrawSub(cx,W,H,t){
   });
 }
 async function dubExport(){
-  if(dubBusy)return;
-  if(!dubFile){toast("ဗီဒီယို မရှိသေးပါဘူး");return}
+  if(dubBusy){toast("ခဏစောင့်ပါ — အလုပ်လုပ်နေပါတယ်");return}
+  if(!dubFile){toast("အရင် video တင်ပါ");dubExportRefresh();return}
+  if(!dubSegs.length){toast("အရင် အဆင့် ၁ လုပ်ပါ (နားထောင် + ဘာသာပြန်)");dubExportRefresh();return}
   var ready=dubSegs.filter(function(s){return s.pcm});
-  if(!ready.length){toast("အရင် အဆင့် ၂ နဲ့ မြန်မာအသံ ထုတ်ပေးပါ");return}
+  if(!ready.length){toast("အရင် အဆင့် ၂ မှာ မြန်မာအသံ ထုတ်ပါ");dubExportRefresh();return}
   if(!window.MediaRecorder||!HTMLCanvasElement.prototype.captureStream){
     dubProg(3,0,"❌ ဒီ browser မှာ ဗီဒီယို ပြန်ထုတ်တာ မရပါဘူး — Chrome / Edge နောက်ဆုံးဗားရှင်းနဲ့ စမ်းကြည့်ပါ");return}
   dubPrevStop(true);
-  dubBusy=true; dubExportCancel=false;
+  dubBusy=true; dubExporting=true; dubExportCancel=false;
   $("dubExportBtn").disabled=true; dubShow("dubExportCancel",true); dubShow("dubDownload",false);
   var url=URL.createObjectURL(dubFile), vid=document.createElement("video");
   vid.src=url; vid.playsInline=true; vid.preload="auto";
@@ -3726,7 +3859,7 @@ async function dubExport(){
     if(actx)try{actx.close()}catch(e){}
     URL.revokeObjectURL(url);
     if(typeof keepAwake==="function")keepAwake(false);
-    dubBusy=false; $("dubExportBtn").disabled=false; dubShow("dubExportCancel",false);
+    dubBusy=false; dubExporting=false; $("dubExportBtn").disabled=false; dubShow("dubExportCancel",false); dubExportRefresh();
   }
 }
 $("dubExportBtn").addEventListener("click",dubExport);
@@ -3876,6 +4009,436 @@ $("dubPrevBtn").addEventListener("click",dubPrevToggle);
 })();
 
 
+/* ---- CapCut-style edit timeline (added 2026-12-21) ----
+   Mirrors Studio timeline tokens (.tlTrack/.tlTag/.tlLane/.tlTick,
+   gold playhead, 0.15s snap). Lanes: video/waveform, subtitle clips
+   (voice-coloured, drag move / edge trim), dub-audio blocks. */
+var dubTl={pps:40,sel:-1,peaks:null,waveFor:null,follow:true,raf:0,progScroll:false};
+function dubTlDur(){
+  var v=$("dubVideo");
+  if(v&&isFinite(v.duration)&&v.duration>0)return v.duration;
+  var m=0; dubSegs.forEach(function(s){if(s.end>m)m=s.end});
+  return m;
+}
+function dubTlFmt(t){t=Math.max(0,t||0);var m=Math.floor(t/60),s=Math.floor(t-m*60);
+  return m+":"+(s<10?"0":"")+s}
+function dubTlTickStep(){
+  var steps=[.5,1,2,5,10,15,30,60,120,300,600];
+  for(var i=0;i<steps.length;i++)if(steps[i]*dubTl.pps>=64)return steps[i];
+  return 600;
+}
+function dubTlClipHtml(cls,i,start,dur,txt,handles){
+  var w=Math.max(8,dur*dubTl.pps);
+  return '<div class="dubTlClip '+cls+(i===dubTl.sel?" sel":"")+'" data-dub-tl="'+i+'"'
+    +' style="left:'+(start*dubTl.pps)+'px;width:'+w+'px" title="'+dubEsc(txt)+'">'
+    +(handles?'<span class="tlHandle l" data-dub-tl-h="l"></span>':'')
+    +'<span class="dubTlTxt">'+dubEsc(txt)+'</span>'
+    +(handles?'<span class="tlHandle r" data-dub-tl-h="r"></span>':'')
+    +'</div>';
+}
+function dubTlRender(){
+  var card=$("dubCardTimeline"); if(!card)return;
+  var dur=dubTlDur(), pps=dubTl.pps;
+  var inner=$("dubTlInner");
+  inner.style.width=Math.max(320,64+dur*pps)+"px";
+  /* ruler */
+  var step=dubTlTickStep(), rh="";
+  for(var t=0;t<=dur+.001;t+=step)
+    rh+='<span class="tlTick" style="left:'+(t*pps)+'px">'+dubTlFmt(t)+'</span>';
+  $("dubTlRuler").innerHTML=rh;
+  /* video / waveform lane */
+  var vhtml="";
+  if(dur>0){
+    vhtml='<div class="dubTlClip dubTlVideo" style="left:0;width:'+Math.max(8,dur*pps)+'px">'
+      +(dubTl.peaks?'<canvas id="dubTlWave"></canvas>':'')
+      +'<span class="dubTlTxt">'+dubEsc(dubFile?dubFile.name:"")+'</span></div>';
+  }
+  $("dubTlVideoLane").innerHTML=vhtml;
+  if(dubTl.peaks)dubTlDrawWave(dur);
+  /* subtitle + dub lanes */
+  var sh="", dh="";
+  dubSegs.forEach(function(s,i){
+    var cls=s.voice==="nilar"?"dubTlNilar":"dubTlThiha";
+    sh+=dubTlClipHtml(cls,i,s.start,Math.max(.1,s.end-s.start),
+      (s.my||s.text||"").trim()||("စာကြောင်း "+(i+1)),true);
+    if(s.pcm){
+      var fit=dubFit(i);
+      var fdur=fit?fit.dur/fit.speed:(s.pcm.length/16e3)/dubSpeedVal();
+      var st=fit?(fit.icon==="✅"?"dubTlDubOk":fit.icon==="⚠️"?"dubTlDubWarn":"dubTlDubBad"):"";
+      dh+=dubTlClipHtml(cls+" "+st,i,s.start,Math.max(.1,fdur),
+        (fit?fit.icon+" ":"")+(s.my||"").trim(),false);
+    }else{
+      dh+=dubTlClipHtml("dubTlEmpty",i,s.start,Math.max(.1,s.end-s.start),
+        s.my&&s.my.trim()?"အသံ မရှိသေး":"",false);
+    }
+  });
+  $("dubTlSubLane").innerHTML=sh;
+  $("dubTlDubLane").innerHTML=dh;
+  var st=$("dubTlStatus");
+  if(st){
+    if(!dubSegs.length)st.textContent="အဆင့် ၁ လုပ်ပြီးရင် စာတန်း clip တွေ ဒီမှာ ပေါ်လာမယ်";
+    else if(dubTl.sel>=0&&dubSegs[dubTl.sel]){
+      var ss=dubSegs[dubTl.sel];
+      st.textContent="ရွေးထားတာ: စာကြောင်း "+(dubTl.sel+1)+" · "
+        +dubFmt(ss.start)+" – "+dubFmt(ss.end)
+        +(ss._edited?" · အချိန် ပြင်ထားတယ်":"");
+    }else st.textContent="စာကြောင်း "+dubSegs.length+" ကြောင်း";
+  }
+  var z=$("dubTlZoom"); if(z&&+z.value!==Math.round(pps))z.value=Math.round(pps);
+  dubTlPlayhead();
+}
+function dubTlDrawWave(dur){
+  var cv=$("dubTlWave"); if(!cv||!dubTl.peaks)return;
+  var w=Math.min(4000,Math.max(50,Math.round(dur*dubTl.pps))), h=36;
+  cv.width=w; cv.height=h;
+  var cx=cv.getContext&&cv.getContext("2d"); if(!cx)return;
+  cx.clearRect(0,0,w,h);
+  cx.fillStyle="rgba(233,180,76,.75)";
+  var peaks=dubTl.peaks, bw=Math.max(1,w/peaks.length);
+  for(var i=0;i<peaks.length;i++){
+    var ph=Math.max(1,peaks[i]*(h-4));
+    cx.fillRect(i*bw,(h-ph)/2,Math.max(1,bw-.5),ph);
+  }
+}
+async function dubTlLoadWave(){
+  var f=dubFile; if(!f)return;
+  var v=$("dubVideo");
+  if(v&&isFinite(v.duration)&&v.duration>3600){dubTl.peaks=null;return}
+  if(dubTl.waveFor===f)return;
+  dubTl.waveFor=f;
+  try{
+    var pcm=await extractAudio(f);
+    if(dubFile!==f||!pcm||!pcm.length)return;
+    if(pcm.length/16e3>3600){dubTl.peaks=null;dubTlRender();return}
+    var N=2400, peaks=new Float32Array(N), per=Math.max(1,Math.floor(pcm.length/N));
+    for(var i=0;i<N;i++){
+      var m=0, base=i*per;
+      for(var j=0;j<per;j+=16){var a=Math.abs(pcm[base+j]||0);if(a>m)m=a}
+      peaks[i]=Math.min(1,m);
+    }
+    dubTl.peaks=peaks;
+  }catch(e){dubTl.peaks=null}
+  if(dubFile===f)dubTlRender();
+}
+function dubTlPlayhead(){
+  var v=$("dubVideo"), ph=$("dubTlPlayhead"); if(!ph)return;
+  var t=v?(v.currentTime||0):0;
+  ph.style.left=(64+t*dubTl.pps)+"px";
+  var pb=$("dubTlPlay");
+  if(pb)pb.textContent=(v&&!v.paused&&!v.ended)?"⏸":"▶";
+  if(v&&!v.paused&&dubTl.follow){
+    var sc=$("dubTlScroll"); if(!sc)return;
+    var x=64+t*dubTl.pps;
+    if(x<sc.scrollLeft+70||x>sc.scrollLeft+sc.clientWidth-50){
+      dubTl.progScroll=true;
+      sc.scrollLeft=Math.max(0,x-90);
+      setTimeout(function(){dubTl.progScroll=false},60);
+    }
+  }
+}
+function dubTlLoop(){
+  dubTlPlayhead();
+  var v=$("dubVideo");
+  dubTl.raf=(v&&!v.paused&&!v.ended)?requestAnimationFrame(dubTlLoop):0;
+}
+function dubTlSelect(i,seek,scrollRow){
+  dubTl.sel=i;
+  dubSegs.forEach(function(s,j){
+    var row=$("dubSeg"+j);
+    if(row)row.classList.toggle("dubTlSel",j===i);
+  });
+  if(seek&&dubSegs[i]){
+    var v=$("dubVideo"); if(v&&v.getAttribute("src"))v.currentTime=dubSegs[i].start;
+  }
+  if(scrollRow&&i>=0){
+    var r=$("dubSeg"+i);
+    if(r&&r.scrollIntoView)r.scrollIntoView({block:"nearest",behavior:"smooth"});
+  }
+  dubTlRender();
+}
+function dubTlSnap(t,i,excludeSelf){
+  var cands=[0,dubTlDur()];
+  var v=$("dubVideo"); if(v)cands.push(v.currentTime||0);
+  dubSegs.forEach(function(s,j){
+    if(excludeSelf&&j===i)return;
+    cands.push(s.start); cands.push(s.end);
+  });
+  var best=t,bd=.15;
+  cands.forEach(function(c){
+    var d=Math.abs(c-t);
+    if(d<=bd){bd=d;best=c}
+  });
+  return best;
+}
+function dubTlSetZoom(pps,anchorTime){
+  var sc=$("dubTlScroll");
+  var leftT=anchorTime!=null?anchorTime
+    :(sc?Math.max(0,(sc.scrollLeft-64)/dubTl.pps):0);
+  dubTl.pps=Math.max(4,Math.min(200,pps));
+  dubTlRender();
+  if(sc){
+    dubTl.progScroll=true;
+    sc.scrollLeft=Math.max(0,64+leftT*dubTl.pps-64);
+    setTimeout(function(){dubTl.progScroll=false},60);
+  }
+}
+function dubTlFit(){
+  var sc=$("dubTlScroll"), dur=dubTlDur();
+  if(!sc||dur<=0)return;
+  dubTlSetZoom(Math.max(4,(sc.clientWidth-72)/dur),0);
+  if(sc)sc.scrollLeft=0;
+}
+function dubTlSplitAtPlayhead(){
+  var v=$("dubVideo"), t=v?(v.currentTime||0):0, idx=-1;
+  if(dubTl.sel>=0&&dubSegs[dubTl.sel]
+     &&t>dubSegs[dubTl.sel].start+.1&&t<dubSegs[dubTl.sel].end-.1)idx=dubTl.sel;
+  else for(var i=0;i<dubSegs.length;i++)
+    if(t>dubSegs[i].start+.1&&t<dubSegs[i].end-.1){idx=i;break}
+  if(idx<0){toast("playhead က စာကြောင်းအလယ်မှာ မရှိပါဘူး — စာကြောင်းထဲကို playhead ရွှေ့ပြီးမှ ခွဲပါ");return}
+  dubSplitSeg(idx);
+  if(dubSplitState){
+    dubSplitState.time=dubSplitClampTime(dubSplitState,t);
+    dubSplitState.timeTouched=true;
+    var s=dubSegs[idx], ratio=(t-s.start)/Math.max(.1,s.end-s.start);
+    dubSplitState.pos=dubSplitSnap(dubSplitState,
+      Math.round(dubSplitState.text.length*ratio));
+    dubSplitRender();
+  }
+}
+(function dubTlInit(){
+  var card=$("dubCardTimeline"); if(!card)return;
+  var sc=$("dubTlScroll"), ruler=$("dubTlRuler"), v=$("dubVideo");
+  /* toolbar */
+  $("dubTlHome").addEventListener("click",function(){if(v)v.currentTime=0});
+  $("dubTlEnd").addEventListener("click",function(){
+    if(v&&isFinite(v.duration))v.currentTime=Math.max(0,v.duration-.05)});
+  $("dubTlPlay").addEventListener("click",function(){
+    if(!v||!v.getAttribute("src"))return;
+    dubTl.follow=true;
+    if(v.paused)v.play(); else v.pause();
+  });
+  $("dubTlSplit").addEventListener("click",dubTlSplitAtPlayhead);
+  $("dubTlZoomIn").addEventListener("click",function(){dubTlSetZoom(dubTl.pps*1.4)});
+  $("dubTlZoomOut").addEventListener("click",function(){dubTlSetZoom(dubTl.pps/1.4)});
+  $("dubTlFit").addEventListener("click",dubTlFit);
+  $("dubTlZoom").addEventListener("input",function(){dubTlSetZoom(+this.value)});
+  /* manual scroll pauses playhead-follow until next play/fit */
+  sc.addEventListener("scroll",function(){
+    if(!dubTl.progScroll&&v&&!v.paused)dubTl.follow=false;
+  });
+  /* ruler seek (click + drag) */
+  var seekDrag=null;
+  function rulerSeek(e){
+    var r=ruler.getBoundingClientRect();
+    var t=(e.clientX-r.left)/dubTl.pps;
+    t=Math.max(0,Math.min(dubTlDur()||t,t));
+    if(v&&v.getAttribute("src"))v.currentTime=t;
+    dubTlPlayhead();
+  }
+  ruler.addEventListener("pointerdown",function(e){
+    seekDrag=e.pointerId;
+    try{ruler.setPointerCapture(e.pointerId)}catch(_){}
+    rulerSeek(e); e.preventDefault();
+  });
+  ruler.addEventListener("pointermove",function(e){
+    if(seekDrag===e.pointerId)rulerSeek(e);
+  });
+  ["pointerup","pointercancel"].forEach(function(ev){
+    ruler.addEventListener(ev,function(){seekDrag=null});
+  });
+  /* clip select / drag move / edge trim.
+     Clips have touch-action:none so clip drag never scrolls the page;
+     dragging empty lane/ruler background scrolls the container. */
+  var drag=null;
+  function clipEl(e){
+    return e.target.closest?e.target.closest("[data-dub-tl]"):null;
+  }
+  [$("dubTlSubLane"),$("dubTlDubLane")].forEach(function(lane){
+    if(!lane)return;
+    lane.addEventListener("pointerdown",function(e){
+      var el=clipEl(e); if(!el)return;
+      var i=+el.getAttribute("data-dub-tl"), s=dubSegs[i]; if(!s)return;
+      var h=e.target.closest?e.target.closest("[data-dub-tl-h]"):null;
+      drag={id:e.pointerId,i:i,mode:h?h.getAttribute("data-dub-tl-h"):"move",
+        sx:e.clientX,oStart:s.start,oEnd:s.end,moved:false,el:el};
+      try{el.setPointerCapture(e.pointerId)}catch(_){}
+      e.preventDefault();
+    });
+    lane.addEventListener("pointermove",function(e){
+      if(!drag||e.pointerId!==drag.id)return;
+      var s=dubSegs[drag.i]; if(!s)return;
+      var dt=(e.clientX-drag.sx)/dubTl.pps;
+      if(Math.abs(e.clientX-drag.sx)>3)drag.moved=true;
+      if(!drag.moved)return;
+      var prev=dubSegs[drag.i-1], next=dubSegs[drag.i+1];
+      var lo=prev?prev.end:0, hi=next?next.start:(dubTlDur()||drag.oEnd+60);
+      var ns=drag.oStart, ne=drag.oEnd, len=drag.oEnd-drag.oStart;
+      if(drag.mode==="move"){
+        ns=drag.oStart+dt;
+        var snapped=dubTlSnap(ns,drag.i,true);
+        if(snapped!==ns)ns=snapped;
+        else{
+          var se=dubTlSnap(ns+len,drag.i,true);
+          if(se!==ns+len)ns=se-len;
+        }
+        ns=Math.max(lo,Math.min(Math.max(lo,hi-len),ns));
+        ne=ns+len;
+      }else if(drag.mode==="l"){
+        ns=dubTlSnap(drag.oStart+dt,drag.i,true);
+        ns=Math.max(lo,Math.min(drag.oEnd-.1,ns));
+      }else{
+        ne=dubTlSnap(drag.oEnd+dt,drag.i,true);
+        ne=Math.max(drag.oStart+.1,Math.min(hi,ne));
+      }
+      s.start=Math.round(ns*100)/100;
+      s.end=Math.round(ne*100)/100;
+      s._edited=true;
+      drag.el.style.left=(s.start*dubTl.pps)+"px";
+      drag.el.style.width=Math.max(8,(s.end-s.start)*dubTl.pps)+"px";
+      var st=$("dubTlStatus");
+      if(st)st.textContent="စာကြောင်း "+(drag.i+1)+" · "+dubFmt(s.start)+" – "+dubFmt(s.end);
+      dubSubPreview();
+    });
+    function endDrag(e){
+      if(!drag||e.pointerId!==drag.id)return;
+      var d=drag; drag=null;
+      if(d.moved){
+        dubPrevStop(false);
+        dubRenderSegs(); dubUpdateSyncReport(); dubSubPreview();
+        dubTlSelect(d.i,false,false);
+      }else{
+        dubTlSelect(d.i,true,true);
+      }
+    }
+    lane.addEventListener("pointerup",endDrag);
+    lane.addEventListener("pointercancel",endDrag);
+  });
+  /* keyboard (timeline focused) — mirrors Studio shortcuts */
+  card.addEventListener("keydown",function(e){
+    if(e.target.closest&&e.target.closest("input,textarea,select"))return;
+    if(e.key===" "){
+      if(e.target.closest&&e.target.closest("button"))return;
+      e.preventDefault();
+      if(v&&v.getAttribute("src")){dubTl.follow=true;v.paused?v.play():v.pause()}
+    }else if(e.key==="ArrowLeft"||e.key==="ArrowRight"){
+      e.preventDefault();
+      var d=(e.shiftKey?5:1)*(e.key==="ArrowLeft"?-1:1);
+      if(v)v.currentTime=Math.max(0,Math.min(dubTlDur()||1e9,(v.currentTime||0)+d));
+    }else if(e.key==="ArrowUp"||e.key==="ArrowDown"){
+      e.preventDefault();
+      if(!dubSegs.length)return;
+      var n=dubTl.sel+(e.key==="ArrowDown"?1:-1);
+      n=Math.max(0,Math.min(dubSegs.length-1,n));
+      dubTlSelect(n,true,true);
+    }
+  });
+  /* playhead follow */
+  if(v){
+    ["timeupdate","seeked","pause","ended","loadedmetadata"].forEach(function(ev){
+      v.addEventListener(ev,function(){dubTlPlayhead()});
+    });
+    v.addEventListener("play",function(){dubTl.follow=true;dubTlLoop()});
+    v.addEventListener("loadedmetadata",function(){
+      dubTlFit(); dubTlRender(); dubTlLoadWave();
+    });
+  }
+  window.addEventListener("resize",function(){dubTlRender()});
+})();
+
+
+/* ---- CapCut editor tool bar / sheets (2026-12-21) ---- */
+var dubToolCur=null;
+function dubToolOpen(name){
+  if(name==="export"){dubSetStep("vid");var pop=$("dubExportPop");if(pop)pop.classList.remove("hidden");dubExportRefresh();return true}
+  if(name==="aspect")name="ratio";
+  if(name==="subtitle")name="font";
+  var sheet=$("dubToolSheet"); if(!sheet)return false;
+  var panels=sheet.querySelectorAll("[data-dub-tool-panel]");
+  var btns=document.querySelectorAll("#dubCardTimeline [data-dub-tool]");
+  var target=null;
+  Array.prototype.forEach.call(panels,function(p){
+    if(p.getAttribute("data-dub-tool-panel")===name)target=p;
+  });
+  if(!target)return false;
+  var closing=dubToolCur===name&&!target.classList.contains("hidden");
+  Array.prototype.forEach.call(panels,function(p){p.classList.add("hidden")});
+  Array.prototype.forEach.call(btns,function(b){b.setAttribute("aria-pressed","false")});
+  if(closing){
+    dubToolCur=null; sheet.classList.add("hidden"); return true;
+  }
+  dubToolCur=name;
+  target.classList.remove("hidden");
+  sheet.classList.remove("hidden");
+  Array.prototype.forEach.call(btns,function(b){
+    if(b.getAttribute("data-dub-tool")===name)b.setAttribute("aria-pressed","true");
+  });
+  if(name==="ratio")dubAspectUI();
+  if(name==="font"||name==="size"||name==="style"||name==="pos")dubSubPreview();
+  return true;
+}
+function dubToolClose(){
+  var sheet=$("dubToolSheet"); if(!sheet)return;
+  dubToolCur=null;
+  Array.prototype.forEach.call(sheet.querySelectorAll("[data-dub-tool-panel]"),function(p){p.classList.add("hidden")});
+  Array.prototype.forEach.call(document.querySelectorAll("#dubCardTimeline [data-dub-tool]"),function(b){b.setAttribute("aria-pressed","false")});
+  sheet.classList.add("hidden");
+}
+window.__dubToolOpen=dubToolOpen;
+/* ---- Studio-clone step / tool sheet / export popover ---- */
+var dubStep="tr";
+function dubSetStep(st){
+  dubStep=st;
+  var tr=$("dubStudioTr"),ed=$("dubPanelEdit"),vd=$("dubPanelVideo");
+  if(tr)tr.classList.toggle("hidden",st!=="tr");
+  if(ed)ed.classList.toggle("hidden",st!=="edit");
+  if(vd)vd.classList.toggle("hidden",st!=="vid");
+  [["dubWf1","tr"],["dubWf2","edit"],["dubWf3","vid"]].forEach(function(p){
+    var b=$(p[0]); if(b)b.setAttribute("aria-pressed",st===p[1]?"true":"false");
+  });
+  var mv=$("dubModeVideo"),me=$("dubModeEdit");
+  if(mv)mv.setAttribute("aria-pressed",st==="tr"?"true":"false");
+  if(me)me.setAttribute("aria-pressed",st==="edit"?"true":"false");
+  var pc=$("dubPreviewCol"),slot=$("dubVideoSlot"),rg=pc&&pc.parentElement;
+  if(pc&&slot&&st==="vid")slot.appendChild(pc);
+  if(pc&&st==="edit"){var grid=document.querySelector("#dubSegWrap .resultgrid");if(grid&&pc.parentElement!==grid)grid.insertBefore(pc,grid.firstChild)}
+  var ee=$("dubEditEmpty"),sr=$("dubSegWrap");
+  if(ee&&sr)ee.classList.toggle("hidden",!sr.classList.contains("hidden"));
+  var ve=$("dubVideoEmpty");
+  if(ve)ve.classList.toggle("hidden",!!dubFile);
+  if(st==="vid"){dubTlRender();dubAspectUI()}
+  var panel=$("panelDubbing");
+  if(panel&&!panel.classList.contains("hidden"))panel.scrollIntoView({behavior:"smooth",block:"start"});
+}
+window.__dubSetStep=dubSetStep;
+(function dubToolInit(){
+  /* move burnbox blocks into ctsheet panels, exactly like Studio setup() */
+  function blk(id){var n=$(id);if(!n)return null;while(n.parentElement&&!n.parentElement.classList.contains("burngrid"))n=n.parentElement;return n.parentElement?n:null}
+  function move(panel,ids){var host=$("dubToolPanel-"+panel);if(!host)return;ids.forEach(function(id){var b=blk(id);if(b)host.appendChild(b)})}
+  move("ratio",["dubAspect","dubFillMode"]);
+  move("font",["dubFontFamily"]);
+  move("size",["dubFontSize"]);
+  move("style",["dubFontColor","dubFontBold","dubOutlineWidth","dubOutlineColor","dubOutlineOn"]);
+  move("pos",["dubSubPosToggle"]);
+  move("audio",["dubProv","dubSlotA","dubSlotB","dubVoiceSpeed","dubRate","dubDuck"]);
+  move("preview",["dubPrevBtn"]);
+  var pop=$("dubExportPop");
+  if(pop){["dubBurnSub"].forEach(function(id){var b=blk(id);if(b)pop.insertBefore(b,pop.firstChild)});
+    var fi=$("dubFmtInfo"),es=$("dubExportState"),go=$("dubExportGo");
+    if(fi)pop.insertBefore(fi,go); if(es)pop.insertBefore(es,go);}
+  Array.prototype.forEach.call(document.querySelectorAll("#dubCardTimeline [data-dub-tool]"),function(b){
+    b.addEventListener("click",function(){dubToolOpen(b.getAttribute("data-dub-tool"))});
+  });
+  var xb=$("dubExportXBtn");
+  if(xb)xb.addEventListener("click",function(ev){ev.stopPropagation();dubSetStep("vid");var p=$("dubExportPop");if(p)p.classList.toggle("hidden");dubExportRefresh()});
+  var go=$("dubExportGo");
+  if(go)go.addEventListener("click",function(){var p=$("dubExportPop");if(p)p.classList.add("hidden");var b=$("dubExportBtn");if(b)b.click()});
+  document.addEventListener("click",function(e){
+    var p=$("dubExportPop");
+    if(p&&!p.classList.contains("hidden")&&!p.contains(e.target)&&e.target!==xb&&!(xb&&xb.contains(e.target)))p.classList.add("hidden");
+  });
+  var od=$("dubOpenDrawer");
+  if(od)od.addEventListener("click",function(){var b=$("openDrawer")||$("gearBtn");if(b)b.click()});
+})();
 /* ---- tab registration ---- */
 /* ---- provider / voice slot init ---- */
 (function(){
@@ -3900,7 +4463,7 @@ $("dubPrevBtn").addEventListener("click",dubPrevToggle);
     $("dubVoiceSpeed").value=savedSpeed;
   $("dubVoiceSpeed").addEventListener("change",function(){
     dubLsSet("mt_dub_speed",String(dubSpeedVal()));
-    dubUpdateSyncReport(); dubPrevReschedule();
+    dubUpdateSyncReport(); dubPrevReschedule(); dubTlRender();
     toast("Dub Speed "+dubSpeedVal()+"x — preview နဲ့ export မှာ သုံးမယ် (အသံ ပြန်ထုတ်စရာ မလိုဘူး)");
   });
   dubFontUI();
@@ -3916,7 +4479,7 @@ $("dubPrevBtn").addEventListener("click",dubPrevToggle);
   $("dubFillMode").addEventListener("change",function(){
     dubLsSet("mt_dub_fill",dubFillVal()); dubAspectUI();
   });
-  dubAspectUI();
+  dubAspectUI(); dubExportRefresh();
   ["dubFontFamily","dubFontSize","dubFontColor","dubFontBold","dubOutlineOn","dubOutlineColor","dubOutlineWidth"]
     .forEach(function(id){$(id).addEventListener("input",dubFontSave);$(id).addEventListener("change",dubFontSave)});
   $("dubFontFamily").addEventListener("focus",function(){var v=this.value;dubFillFonts();this.value=v});
@@ -3929,10 +4492,9 @@ $("dubPrevBtn").addEventListener("click",dubPrevToggle);
     function clampToWrap(pos){
       var r=wrap.getBoundingClientRect();
       if(r.width>0&&r.height>0){
-        var hw=Math.min(30,(ov.offsetWidth/2)/r.width*100);
-        /* Vertical clamp uses the real multi-line block height so the
-           whole subtitle stays inside the frame; horizontal stays
-           relaxed so wide lines can still be moved sideways. */
+        var hw=Math.min(50,(ov.offsetWidth/2)/r.width*100);
+        /* Clamp with the real overlay size on both axes so the whole
+           subtitle block stays inside the chosen ratio frame. */
         var hh=Math.min(50,(ov.offsetHeight/2)/r.height*100);
         pos.x=Math.max(hw,Math.min(100-hw,pos.x));
         pos.y=Math.max(hh,Math.min(100-hh,pos.y));
@@ -3992,10 +4554,10 @@ $("dubPrevBtn").addEventListener("click",dubPrevToggle);
   })();
   ["timeupdate","seeked","play","pause","loadedmetadata","ratechange","ended"].forEach(function(ev){
     $("dubVideo").addEventListener(ev,function(){dubBgSync();dubSubPreview()})});
-  $("dubVideo").addEventListener("loadedmetadata",dubFmtUI);
+  $("dubVideo").addEventListener("loadedmetadata",dubAspectUI);
   window.addEventListener("resize",dubSubPreview);
 })();
-$("tabDubbing").addEventListener("click",function(){switchTab("dubbing")});
+$("tabDubbing").addEventListener("click",function(){switchTab("dubbing");requestAnimationFrame(dubAspectUI)});
 })();
 </script>
 </body>
