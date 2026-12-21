@@ -1302,10 +1302,13 @@
     <div class="hint" id="dubFileName">ဖိုင် မရွေးရသေးပါဘူး</div>
   </div>
   <input type="file" id="dubFile" accept="video/*" class="hidden" />
-  <div id="dubVideoWrap" class="hidden" style="position:relative;margin-top:12px">
+  <div id="dubVideoWrap" class="hidden">
+    <div id="dubStage">
     <video id="dubVideo" controls playsinline style="width:100%;max-height:52vh;border-radius:10px;background:#000;display:block"></video>
-    <div id="dubSubOverlay" aria-hidden="true"></div>
+    <div id="dubSubOverlay" tabindex="0" role="button" aria-label="စာတန်း နေရာ — ဖိဆွဲပြီး ရွှေ့ပါ" title="ဖိဆွဲပြီး စာတန်း နေရာရွှေ့ပါ"></div>
+    </div>
   </div>
+  <div class="hint" id="dubSubPosHint">✋ Video ပေါ်က အကွက်အစင်းလေးနဲ့ စာတန်းကို ဖိဆွဲပြီး ကြိုက်တဲ့နေရာ ရွှေ့လို့ရတယ် — Export မှာလည်း အဲဒီနေရာအတိုင်း ထွက်မယ်။ Video က scroll လုပ်ရင်လည်း အပေါ်မှာ ကပ်နေမယ်။</div>
 
   <div class="dubGrid" style="margin-top:14px">
     <div>
@@ -1398,6 +1401,9 @@
   </div>
   <div class="hint hidden" id="dubSyncReport" style="margin-top:10px"></div>
 
+  <button type="button" class="btn primary" id="dubPrevBtn" aria-pressed="false" disabled>▶ Dub အသံနဲ့ နားထောင်မယ်</button>
+  <div class="hint" id="dubPrevHint">အဆင့် ၂ မှာ အသံ အရင်ထုတ်ပါ — ပြီးရင် Export မလုပ်ခင် video နဲ့ Dub အသံ တွဲနားထောင်လို့ရမယ်။</div>
+
   <div id="dubExportWrap" class="hidden" style="margin-top:16px">
     <div class="dubGrid">
       <div>
@@ -1446,6 +1452,10 @@
       <div>
         <label class="f" for="dubOutlineWidth">အနားသတ် အထူ (<span id="dubOutlineWidthVal">4</span>)</label>
         <input type="range" id="dubOutlineWidth" min="1" max="12" step="1" value="4" style="width:100%" />
+      </div>
+      <div>
+        <label class="f">စာတန်း နေရာ</label>
+        <button type="button" class="btn small ghost" id="dubSubPosReset" style="width:100%">နေရာ ပြန်ထားမယ် (အောက်ခြေ အလယ်)</button>
       </div>
     </div>
     <div class="hint" id="dubFmtInfo" style="margin-top:10px"></div>
@@ -2790,7 +2800,13 @@ pp.appendChild(about)})();</script><script>
 .dubSegBtns{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
 .dubSegBtns select{width:auto}
 .dubStat{font-size:13px;color:var(--mut)}
-#dubSubOverlay{position:absolute;left:4%;right:4%;bottom:4%;text-align:center;pointer-events:none;line-height:1.35;word-break:break-word;white-space:pre-wrap;z-index:2}
+#dubVideoWrap{position:sticky;top:8px;z-index:30;margin-top:12px;background:var(--surface);padding:6px 0 10px;border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+#dubVideo{max-height:44vh!important}
+#dubStage{position:relative}
+#dubSubOverlay{position:absolute;left:50%;top:84%;transform:translate(-50%,-50%);max-width:94%;width:max-content;min-width:min(240px,84%);min-height:48px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.35;word-break:break-word;white-space:pre-wrap;z-index:5;pointer-events:auto;cursor:move;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;padding:12px 18px;border-radius:10px;background:rgba(0,0,0,.35);outline:2px dashed rgba(255,255,255,.65);outline-offset:2px}
+#dubSubOverlay:hover,#dubSubOverlay:focus-visible{outline-color:rgba(255,255,255,.95);background:rgba(0,0,0,.5)}
+#dubSubOverlay.dubDragging{outline-color:var(--acc);cursor:grabbing}
+#dubSubOverlay.dubSubSample{opacity:.85}
 /* Dubbing split dialog (added 2026-12-21) */
 #dubSplitDlg{position:fixed;inset:0;z-index:999;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:14px}
 #dubSplitDlg.hidden{display:none}
@@ -2806,7 +2822,15 @@ pp.appendChild(about)})();</script><script>
 .dubSplitHalfTxt{margin-top:4px;font-size:16px;line-height:1.7;word-break:break-word;min-height:27px}
 .dubSplitRow{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}
 .dubSplitRow .btn{min-height:44px;flex:1}
-#dubSplitTime{width:100%;height:36px}
+#dubSplitTime{width:100%;height:44px}
+/* Mobile fixes (2026-12-21 audit): 6-tab bar fit at 360px, tap targets, no overflow */
+@media(max-width:400px){
+  .tabbar{gap:2px;padding:5px}
+  .tabbar button{padding:7px 1px 6px}
+  .tabbar .tabLabel{font-size:9px;letter-spacing:-.2px;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+}
+.dubSegBtns select{max-width:100%}
+#dubFontColor,#dubOutlineColor{height:44px!important}
 </style>
 <script>
 /* ===== Dubbing tab (added 2026-12-21) =====
@@ -2845,6 +2869,7 @@ function dubFillSlots(){
 }
 function dubSlotVoice(s){return $(s.voice==="nilar"?"dubSlotB":"dubSlotA").value}
 function dubCreditUpdate(){
+  dubPrevRefresh();
   var el=$("dubCreditInfo"); if(!el)return;
   var show=dubProvVal()==="eleven"&&dubSegs.length>0;
   el.classList.toggle("hidden",!show);
@@ -2863,6 +2888,7 @@ function dubProvUI(){
   dubCreditUpdate();
 }
 function dubInvalidate(slotVoice){
+  dubPrevStop(false);
   dubSegs.forEach(function(s){if(!slotVoice||s.voice===slotVoice){s.pcm=null;s.status=""}});
   if(dubSegs.length)dubRenderSegs();
   dubCreditUpdate();
@@ -2945,15 +2971,38 @@ function dubActiveSeg(t){
     if(t>=s.start&&t<s.end&&s.my.trim())act=s}
   return act;
 }
+/* ---- draggable subtitle position (percent of video box, anchor = block center) ---- */
+var DUB_SUBPOS_DEF={x:50,y:84};
+function dubSubPos(){
+  var pos={x:DUB_SUBPOS_DEF.x,y:DUB_SUBPOS_DEF.y};
+  try{var raw=JSON.parse(dubLsGet("mt_dub_subpos")||"null");
+    if(raw&&isFinite(raw.x)&&isFinite(raw.y)){pos.x=+raw.x;pos.y=+raw.y}}catch(e){}
+  pos.x=Math.max(0,Math.min(100,pos.x));
+  pos.y=Math.max(0,Math.min(100,pos.y));
+  return pos;
+}
+function dubSubPosSave(pos){
+  pos.x=Math.max(0,Math.min(100,pos.x));
+  pos.y=Math.max(0,Math.min(100,pos.y));
+  dubLsSet("mt_dub_subpos",JSON.stringify({x:Math.round(pos.x*10)/10,y:Math.round(pos.y*10)/10}));
+  return pos;
+}
+function dubSubPosApply(){
+  var ov=$("dubSubOverlay"); if(!ov||ov.classList.contains("dubDragging"))return;
+  var pos=dubSubPos();
+  ov.style.left=pos.x+"%"; ov.style.top=pos.y+"%";
+}
 function dubSubPreview(){
   var ov=$("dubSubOverlay"), v=$("dubVideo"); if(!ov||!v)return;
   var burn=$("dubBurnSub")&&$("dubBurnSub").value==="1";
+  if(!v.getAttribute("src")){ov.textContent="";ov.style.display="none";return}
   var act=burn?dubActiveSeg(v.currentTime||0):null;
-  if(!act){ov.textContent="";ov.style.display="none";return}
   var c=dubFontCfg();
   var scale=(v.clientHeight||360)/720;
-  ov.textContent=act.my.trim();
-  ov.style.display="block";
+  ov.textContent=act?act.my.trim():"စာတန်း နမူနာ";
+  ov.classList.toggle("dubSubSample",!act);
+  ov.style.display="flex";
+  dubSubPosApply();
   ov.style.fontFamily=dubFontFamilyCss(c.family);
   ov.style.fontSize=Math.max(12,Math.round(c.size*scale))+"px";
   ov.style.fontWeight=c.bold?"700":"400";
@@ -2972,8 +3021,8 @@ function dubUpdateSyncReport(firstErr){
     if(f.icon==="✅")ok++;else if(f.icon==="⚠️")warn++;else bad++});
   var rep=$("dubSyncReport");
   if(!any){dubShow("dubSyncReport",false);return}
-  rep.textContent="အချိန်ကိုက် ✅ "+ok+" ကြောင်း · မြန်ထားရ ⚠️ "+warn+" ကြောင်း · စာရှည်လွန်း ❌ "+bad+" ကြောင်း"
-    +(bad?" — ❌ စာကြောင်းတွေရဲ့ မြန်မာစာကို တိုအောင် ပြင်ပါ (သို့) ခွဲပါ (သို့) Dub Speed တင်ပြီး အဆင့် ၂ ပြန်နှိပ်ပါ":"")
+  rep.textContent="အချိန်ကိုက် ✅ "+ok+" ကြောင်း · မြန်ထားရ ⚠️ "+warn+" ကြောင်း · နေရာမဆန့် ❌ "+bad+" ကြောင်း"
+    +(bad?" — ❌ ကြောင်းတွေမှာ လိုတဲ့ Dub Speed ကို ပြထားတယ်၊ Speed ပြောင်းလိုက်တာနဲ့ ဒီစာရင်း တန်းပြန်တွက်ပေးတယ် (အသံ ပြန်ထုတ်စရာ မလိုဘူး)။ စာတိုအောင် ပြင်တာ/ခွဲတာလည်း ရတယ်":"")
     +(firstErr?" · ပထမအမှား: "+dubErrText(firstErr):"");
   dubShow("dubSyncReport",true);
 }
@@ -3089,6 +3138,7 @@ function dubSplitConfirm(){
   var s=dubSegs[st.i]; if(!s){dubSplitClose();return}
   var h=dubSplitHalves(st);
   if(!h.left||!h.right){toast("တစ်ဖက်ဖက် ဗလာ ဖြစ်နေတယ် — ခွဲမယ့်နေရာ ရွှေ့ပေးပါ");return}
+  dubPrevStop(false);
   var midT=dubSplitClampTime(st,st.time);
   var ratio=h.left.length/(h.left.length+h.right.length);
   var oLeft=s.text||"",oRight="";
@@ -3130,6 +3180,7 @@ document.addEventListener("keydown",function(e){
 function dubSetFile(f){
   if(!f)return;
   if(f.type&&f.type.indexOf("video")!==0&&!/\.(mp4|webm|mov|mkv|m4v)$/i.test(f.name||"")){toast("ဗီဒီယိုဖိုင် ရွေးပေးပါ");return}
+  dubPrevStop(false);
   dubFile=f; dubSegs=[];
   $("dubFileName").textContent=f.name+" ("+(f.size/1048576).toFixed(1)+" MB)";
   var v=$("dubVideo"); v.src=URL.createObjectURL(f); dubShow("dubVideoWrap",true); dubSubPreview();
@@ -3155,6 +3206,7 @@ async function dubStep1(){
   var tr=$("dubEngine").value, src=$("dubSrcLang").value, key=dubEngineKey(tr);
   if(!key){openSettings();toast(tr==="g35"?"အရင် ဆက်တင်ထဲမှာ Gemini API Key ထည့်ပေးပါ":"အရင် ဆက်တင်ထဲမှာ အဲဒီ Engine ရဲ့ API Key ထည့်ပေးပါ");return}
   if(!($("geminiKey").value||"").trim()){openSettings();toast("ဘာသာပြန်ဖို့ ဆက်တင်ထဲမှာ Gemini API Key ထည့်ပေးပါ");return}
+  dubPrevStop(true);
   dubBusy=true; $("dubStep1Btn").disabled=true;
   try{
     dubProg(1,5,"အသံထုတ်ယူနေပါတယ်…");
@@ -3227,13 +3279,13 @@ function dubRenderSegs(){
   $("dubSegList").innerHTML=html;
   dubSegs.forEach(function(s,i){
     var taEl=$("dubMy"+i);
-    taEl.addEventListener("input",function(){s.my=this.value;s._cursor=this.selectionStart;s.pcm=null;s.status="";$("dubStat"+i).textContent="";dubCreditUpdate();dubSubPreview()});
+    taEl.addEventListener("input",function(){dubPrevStop(false);s.my=this.value;s._cursor=this.selectionStart;s.pcm=null;s.status="";$("dubStat"+i).textContent="";dubCreditUpdate();dubSubPreview()});
     ["click","keyup","select","focus"].forEach(function(ev){
       taEl.addEventListener(ev,function(){if(typeof this.selectionStart==="number")s._cursor=this.selectionStart});
     });
-    $("dubVoice"+i).addEventListener("change",function(){s.voice=this.value;s.pcm=null;s.status="";$("dubStat"+i).textContent=""});
+    $("dubVoice"+i).addEventListener("change",function(){dubPrevStop(false);s.voice=this.value;s.pcm=null;s.status="";$("dubStat"+i).textContent=""});
   });
-  dubSubPreview();
+  dubSubPreview(); dubPrevRefresh();
 }
 $("dubSegList").addEventListener("click",function(e){
   var b=e.target.closest?e.target.closest("[data-dub-act]"):null; if(!b)return;
@@ -3242,6 +3294,7 @@ $("dubSegList").addEventListener("click",function(e){
   if(act==="orig")dubPlayOrig(s); else if(act==="split")dubSplitSeg(i); else dubPlayTts(s,i,b);
 });
 function dubPlayOrig(s){
+  dubPrevStop(false);
   var v=$("dubVideo"); if(!v.src)return;
   v.currentTime=s.start; v.play();
   var stop=function(){if(v.currentTime>=s.end){v.pause();v.removeEventListener("timeupdate",stop)}};
@@ -3258,25 +3311,29 @@ function dubCfg(s){
 }
 async function dubSynthSeg(s){
   var bytes=await ttsSynth(s.my.trim(),dubCfg(s));
-  s.pcm=await decodeTo16k(bytes);
+  s.pcm=dubTrimSilence(await decodeTo16k(bytes));
+  s._dubTrimmed=true;
   return s.pcm;
 }
 async function dubPlayTts(s,i,btn){
   if(!s.my.trim()){toast("မြန်မာစာသား အရင် ရေးထည့်ပါ");return}
   if(!dubCheckKey())return;
+  dubPrevStop(true);
   btn.disabled=true;
   toast("အသံ ထုတ်နေပါတယ်… ခဏစောင့်ပါ");
   try{
     if(!s.pcm)await dubSynthSeg(s);
     var ctx=decodeCtxGet(); if(ctx.state==="suspended")await ctx.resume();
+    var fit=dubFit(i);
     var buf=ctx.createBuffer(1,s.pcm.length,16e3); buf.copyToChannel(s.pcm,0);
     var src=ctx.createBufferSource(); src.buffer=buf;
-    var fit=dubFit(i); src.playbackRate.value=fit?fit.speed:dubSpeedVal();
+    src.playbackRate.value=fit?fit.speed:dubSpeedVal();
     src.connect(ctx.destination); src.start();
   }catch(e){console.error(e);toast("အသံ ထုတ်မရပါဘူး — "+dubErrText(e))}
-  finally{btn.disabled=false}
+  finally{btn.disabled=false;dubPrevRefresh()}
 }
 function dubBulkVoice(mode){
+  dubPrevStop(false);
   dubSegs.forEach(function(s,i){
     var v=mode==="alt"?(i%2?"nilar":"thiha"):mode;
     if(s.voice!==v){s.voice=v;s.pcm=null;s.status=""}
@@ -3288,27 +3345,58 @@ $("dubAllNilar").addEventListener("click",function(){dubBulkVoice("nilar")});
 $("dubAlternate").addEventListener("click",function(){dubBulkVoice("alt")});
 
 /* ---- step 2: generate dub audio + timing fit ---- */
+/* TTS engines (Edge especially) pad short lines with head/tail silence
+   (measured Thiha MP3: 0.22s head + 0.82s tail). Counting that padding
+   made short lines look "too long", so trim it before timing/export. */
+function dubTrimSilence(pcm){
+  if(!pcm||!pcm.length)return pcm;
+  var th=.01,n=pcm.length,st=0,en=n,pad=Math.round(.03*16e3);
+  while(st<n&&Math.abs(pcm[st])<th)st++;
+  while(en>st&&Math.abs(pcm[en-1])<th)en--;
+  if(st>=en||en-st<Math.floor(.1*16e3))return pcm;
+  st=Math.max(0,st-pad); en=Math.min(n,en+pad);
+  return (st===0&&en===n)?pcm:pcm.subarray(st,en);
+}
+/* Effective room for a line's voice: from its start until the next line
+   that actually has Burmese text starts (silence gaps count, empty lines
+   are skipped). Last voiced line gets a generous tail. No artificial cap:
+   if the voice ends before the next line starts, it fits. */
 function dubAvail(i){
   var s=dubSegs[i], win=Math.max(.2,s.end-s.start);
-  var next=dubSegs[i+1];
-  var avail=next?Math.min(next.start-s.start,win+2):win+1;
-  return Math.max(.2,avail);
+  for(var j=i+1;j<dubSegs.length;j++){
+    if(dubSegs[j].my&&dubSegs[j].my.trim())
+      return Math.max(.2,dubSegs[j].start-s.start);
+  }
+  var v=$("dubVideo"), tail=win+2.5;
+  if(v&&isFinite(v.duration)&&v.duration>s.start)
+    tail=Math.max(win,Math.min(v.duration-s.start,win+4));
+  return Math.max(.2,tail);
 }
 function dubFit(i){
   var s=dubSegs[i]; if(!s.pcm)return null;
-  var dur=s.pcm.length/16e3, avail=dubAvail(i), need=dur/avail, user=dubSpeedVal();
-  if(need<=user)return{icon:"✅",speed:user,
-    label:"✅ အချိန်ကိုက် ("+dur.toFixed(1)+"s"+(user>1?", "+user+"x":"")+")"};
-  if(need<=user*1.35)return{icon:"⚠️",speed:need,
-    label:"⚠️ "+need.toFixed(2)+"x မြန်ထားတယ် ("+dur.toFixed(1)+"s → "+avail.toFixed(1)+"s)"};
-  return{icon:"❌",speed:user*1.35,
-    label:"❌ စာရှည်လွန်းတယ် — တိုအောင် ပြင်ပါ (သို့) ခွဲပါ (သို့) Speed တင်ပါ ("+dur.toFixed(1)+"s, နေရာ "+avail.toFixed(1)+"s)"};
+  if(!s._dubTrimmed){s.pcm=dubTrimSilence(s.pcm);s._dubTrimmed=true}
+  var dur=s.pcm.length/16e3, avail=dubAvail(i), win=Math.max(.2,s.end-s.start),
+      need=dur/avail, user=dubSpeedVal();
+  var room=avail>win+.05
+    ?"အသံ "+dur.toFixed(1)+"s / စာတန်း "+win.toFixed(1)+"s / နောက်ကြောင်းအထိ "+avail.toFixed(1)+"s"
+    :"အသံ "+dur.toFixed(1)+"s / နေရာ "+avail.toFixed(1)+"s";
+  if(need<=user)return{icon:"✅",speed:user,dur:dur,avail:avail,need:need,
+    label:"✅ အချိန်ကိုက် ("+room+(user>1?", "+user+"x":"")+")"};
+  if(need<=user*1.35)return{icon:"⚠️",speed:need,dur:dur,avail:avail,need:need,
+    label:"⚠️ "+need.toFixed(2)+"x မြန်ထားတယ် ("+room+")"};
+  var opts=[1,1.25,1.5,2,3,4,5], sug=null;
+  for(var k=0;k<opts.length;k++)if(opts[k]>=need/1.35){sug=opts[k];break}
+  return{icon:"❌",speed:user*1.35,dur:dur,avail:avail,need:need,
+    label:"❌ နေရာ မဆန့်ဘူး ("+room+") — "
+      +(sug?"Dub Speed "+sug+"x တင်ပါ (သို့) ":"")
+      +"စာတိုအောင် ပြင်ပါ (သို့) ခွဲပါ"};
 }
 async function dubGenerate(){
   if(dubBusy)return;
   var todo=dubSegs.map(function(s,i){return{s:s,i:i}}).filter(function(o){return o.s.my.trim()});
   if(!todo.length){toast("မြန်မာစာသား ရှိတဲ့ စာကြောင်း မရှိသေးပါဘူး");return}
   if(!dubCheckKey())return;
+  dubPrevStop(true);
   dubBusy=true; dubGenCancel=false;
   $("dubGenBtn").disabled=true; dubShow("dubGenCancel",true);
   var done=0,failed=0,firstErr=null;
@@ -3333,11 +3421,13 @@ async function dubGenerate(){
   }catch(e){
     console.error(e);
     dubProg(2,0,"❌ "+dubErrText(e));
-  }finally{dubBusy=false;$("dubGenBtn").disabled=false;dubShow("dubGenCancel",false)}
+  }finally{dubBusy=false;$("dubGenBtn").disabled=false;dubShow("dubGenCancel",false);dubPrevRefresh()}
 }
 $("dubGenBtn").addEventListener("click",dubGenerate);
 $("dubGenCancel").addEventListener("click",function(){dubGenCancel=true});
-$("dubDuck").addEventListener("input",function(){$("dubDuckVal").textContent=this.value+"%"});
+$("dubDuck").addEventListener("input",function(){$("dubDuckVal").textContent=this.value+"%";
+  if(dubPrev.on){try{$("dubVideo").volume=(+this.value||0)/100}catch(e){}}
+  dubPrevRefresh()});
 
 /* ---- step 3: mix + export (MP4 if supported, else WebM) ---- */
 function dubDrawSub(cx,W,H,t){
@@ -3365,10 +3455,18 @@ function dubDrawSub(cx,W,H,t){
   lines=lines.slice(-3);
   cx.lineWidth=Math.max(1,Math.round(c.outlineWidth/720*H));
   cx.strokeStyle=c.outlineColor; cx.fillStyle=c.color; cx.lineJoin="round";
+  cx.textBaseline="middle";
+  var pos=dubSubPos(), lineH=fs*1.35, blockH=lines.length*lineH;
+  var widest=0;
+  lines.forEach(function(ln){widest=Math.max(widest,cx.measureText(ln).width)});
+  var halfW=Math.min(widest,maxW)/2;
+  var cxPos=pos.x/100*W, cyPos=pos.y/100*H;
+  cxPos=(W>2*halfW+8)?Math.max(halfW+4,Math.min(W-halfW-4,cxPos)):W/2;
+  cyPos=(H>blockH+4)?Math.max(blockH/2+2,Math.min(H-blockH/2-2,cyPos)):H/2;
   lines.forEach(function(ln,li){
-    var y=H-Math.round(H*.035)-(lines.length-1-li)*(fs*1.35);
-    if(c.outline)cx.strokeText(ln,W/2,y);
-    cx.fillText(ln,W/2,y);
+    var y=cyPos-blockH/2+(li+.5)*lineH;
+    if(c.outline)cx.strokeText(ln,cxPos,y);
+    cx.fillText(ln,cxPos,y);
   });
 }
 async function dubExport(){
@@ -3378,6 +3476,7 @@ async function dubExport(){
   if(!ready.length){toast("အရင် အဆင့် ၂ နဲ့ မြန်မာအသံ ထုတ်ပေးပါ");return}
   if(!window.MediaRecorder||!HTMLCanvasElement.prototype.captureStream){
     dubProg(3,0,"❌ ဒီ browser မှာ ဗီဒီယို ပြန်ထုတ်တာ မရပါဘူး — Chrome / Edge နောက်ဆုံးဗားရှင်းနဲ့ စမ်းကြည့်ပါ");return}
+  dubPrevStop(true);
   dubBusy=true; dubExportCancel=false;
   $("dubExportBtn").disabled=true; dubShow("dubExportCancel",true); dubShow("dubDownload",false);
   var url=URL.createObjectURL(dubFile), vid=document.createElement("video");
@@ -3422,7 +3521,14 @@ async function dubExport(){
       buf.copyToChannel(s.pcm,0);
       var src=actx.createBufferSource(); src.buffer=buf;
       src.playbackRate.value=fit?fit.speed:1;
-      src.connect(dest); src.start(t0+s.start);
+      var g=actx.createGain(); src.connect(g); g.connect(dest);
+      src.start(t0+s.start);
+      if(fit&&fit.dur/fit.speed>fit.avail+.02){
+        var endAt=t0+s.start+fit.avail;
+        g.gain.setValueAtTime(1,Math.max(t0+s.start,endAt-.08));
+        g.gain.linearRampToValueAtTime(0,endAt);
+        try{src.stop(endAt+.02)}catch(e){}
+      }
     });
     vid.currentTime=0;
     await vid.play();
@@ -3464,6 +3570,150 @@ async function dubExport(){
 }
 $("dubExportBtn").addEventListener("click",dubExport);
 $("dubExportCancel").addEventListener("click",function(){dubExportCancel=true});
+/* ---- dub preview: video + dubbed voice together, before export ----
+   Segment PCM is scheduled with WebAudio in a short lookahead window
+   against video.currentTime, at the same fitted rate export uses
+   (Dub Speed, up-to-1.35x extra, fade/trim at next line if over).
+   Original audio is ducked via video.volume (no MediaElementSource
+   rerouting) and restored when preview stops. Pause keeps preview
+   armed: native play resumes the dub; seek/ratechange reschedule. */
+var dubPrev={on:false,ctx:null,sources:{},timer:0,prevVol:null,gen:0};
+function dubPrevCounts(){
+  var ready=0,missing=0;
+  dubSegs.forEach(function(s){
+    if(s.pcm)ready++;
+    else if(s.my&&s.my.trim())missing++;
+  });
+  return{ready:ready,missing:missing};
+}
+function dubPrevRefresh(){
+  var btn=$("dubPrevBtn"),hint=$("dubPrevHint"); if(!btn||!hint)return;
+  var c=dubPrevCounts(), v=$("dubVideo");
+  var hasVideo=!!(v&&(v.getAttribute("src")||dubFile));
+  var duck=(+$("dubDuck").value||0);
+  btn.disabled=!dubPrev.on&&(!hasVideo||!c.ready);
+  btn.setAttribute("aria-pressed",dubPrev.on?"true":"false");
+  btn.textContent=dubPrev.on?"⏹ Dub အသံ ရပ်မယ်":"▶ Dub အသံနဲ့ နားထောင်မယ်";
+  if(dubPrev.on){
+    hint.textContent="Dub အသံနဲ့ ဖွင့်နေပါတယ် — မူလအသံ "+duck+"% ပဲ ကြားရမယ်။"
+      +(c.missing?" အသံ မထုတ်ရသေးတဲ့ စာကြောင်း "+c.missing+" ကြောင်း ကျော်သွားမယ်။":"")
+      +" Video ကို pause / seek လုပ်ရင် Dub အသံလည်း လိုက်ညှိပေးမယ်။";
+  }else if(!hasVideo){
+    hint.textContent="အရင် video ရွေးပြီး အဆင့် ၂ မှာ အသံ ထုတ်ပါ — ပြီးရင် Export မလုပ်ခင် video နဲ့ Dub အသံ တွဲနားထောင်လို့ရမယ်။";
+  }else if(!c.ready){
+    hint.textContent="အဆင့် ၂ မှာ အသံ အရင်ထုတ်ပါ — ပြီးရင် Export မလုပ်ခင် video နဲ့ Dub အသံ တွဲနားထောင်လို့ရမယ်။";
+  }else{
+    hint.textContent="အသံ "+c.ready+" ကြောင်း အသင့်ဖြစ်ပြီ — မူလအသံကို "+duck+"% အထိ လျှော့ပြီး Dub အသံနဲ့ တွဲနားထောင်ရမယ်။"
+      +(c.missing?" အသံ မထုတ်ရသေးတဲ့ စာကြောင်း "+c.missing+" ကြောင်း ကျော်သွားမယ်။":"");
+  }
+}
+function dubPrevStopSources(){
+  Object.keys(dubPrev.sources).forEach(function(k){
+    var rec=dubPrev.sources[k];
+    try{rec.src.onended=null;rec.src.stop()}catch(e){}
+    try{rec.src.disconnect()}catch(e){}
+    try{rec.gain.disconnect()}catch(e){}
+  });
+  dubPrev.sources={};
+}
+function dubPrevStop(pauseVideo){
+  dubPrev.gen++;
+  if(dubPrev.timer){clearInterval(dubPrev.timer);dubPrev.timer=0}
+  dubPrevStopSources();
+  var was=dubPrev.on;
+  dubPrev.on=false;
+  var v=$("dubVideo");
+  if(v&&dubPrev.prevVol!=null){try{v.volume=dubPrev.prevVol}catch(e){}}
+  dubPrev.prevVol=null;
+  if(pauseVideo&&v&&was){try{v.pause()}catch(e){}}
+  dubPrevRefresh();
+}
+function dubPrevSchedule(){
+  if(!dubPrev.on)return;
+  var v=$("dubVideo"),ctx=dubPrev.ctx;
+  if(!v||!ctx||v.paused||v.ended)return;
+  var ct=v.currentTime||0, vrate=v.playbackRate||1;
+  if(!(vrate>0))vrate=1;
+  var horizon=ct+1.2; /* lookahead, in video seconds */
+  dubSegs.forEach(function(s,i){
+    if(!s.pcm||dubPrev.sources[i])return;
+    if(s.start>horizon)return;
+    if(ct>=s.start+s.pcm.length/16e3+.01)return; /* fitted rate >=1x: already past */
+    var fit=dubFit(i); if(!fit)return;
+    var playDur=fit.dur/fit.speed;
+    var over=playDur>fit.avail+.02;
+    var effEnd=s.start+(over?fit.avail:playDur);
+    if(effEnd<=ct+.01)return;
+    var offset=Math.max(0,ct-s.start)*fit.speed; /* buffer seconds */
+    if(offset>=fit.dur)return;
+    var buf=ctx.createBuffer(1,s.pcm.length,16e3);
+    buf.copyToChannel(s.pcm,0);
+    var src=ctx.createBufferSource(); src.buffer=buf;
+    src.playbackRate.value=fit.speed*vrate;
+    var g=ctx.createGain(); src.connect(g); g.connect(ctx.destination);
+    var startAt=ctx.currentTime+Math.max(0,(s.start-ct)/vrate);
+    var endAt=startAt+Math.max(.01,(effEnd-Math.max(ct,s.start))/vrate);
+    if(over){
+      g.gain.setValueAtTime(1,Math.max(startAt,endAt-.08/vrate));
+      g.gain.linearRampToValueAtTime(0,endAt);
+    }
+    var rec={src:src,gain:g};
+    dubPrev.sources[i]=rec;
+    src.onended=function(){
+      if(dubPrev.sources[i]===rec)delete dubPrev.sources[i];
+      try{src.disconnect()}catch(e){}
+      try{g.disconnect()}catch(e){}
+    };
+    try{src.start(startAt,offset)}catch(e){delete dubPrev.sources[i];return}
+    if(over){try{src.stop(endAt+.02)}catch(e){}}
+  });
+}
+function dubPrevReschedule(){
+  if(!dubPrev.on)return;
+  dubPrevStopSources();
+  dubPrevSchedule();
+}
+async function dubPrevToggle(){
+  if(dubPrev.on){dubPrevStop(true);return}
+  var v=$("dubVideo"),c=dubPrevCounts();
+  if(!v||!(v.getAttribute("src")||dubFile)){toast("အရင် video ရွေးပေးပါ");return}
+  if(!c.ready){toast("အဆင့် ၂ မှာ အသံ အရင်ထုတ်ပါ");dubPrevRefresh();return}
+  var gen=++dubPrev.gen;
+  try{
+    var ctx=decodeCtxGet();
+    if(ctx.state==="suspended")await ctx.resume();
+    if(gen!==dubPrev.gen)return;
+    dubPrev.ctx=ctx;
+    dubPrev.prevVol=v.volume;
+    v.volume=(+$("dubDuck").value||0)/100;
+    dubPrev.on=true;
+    if(v.ended||(isFinite(v.duration)&&v.duration>0&&v.currentTime>=v.duration-.05))v.currentTime=0;
+    dubPrevRefresh();
+    await v.play();
+    if(gen!==dubPrev.gen||!dubPrev.on)return;
+    dubPrevSchedule();
+    if(dubPrev.timer)clearInterval(dubPrev.timer);
+    dubPrev.timer=setInterval(dubPrevSchedule,200);
+  }catch(e){
+    if(gen!==dubPrev.gen)return; /* superseded by a stop/toggle */
+    console.error(e);
+    dubPrevStop(false);
+    toast("Dub အသံနဲ့ ဖွင့်မရပါဘူး — "+dubErrText(e));
+  }
+}
+$("dubPrevBtn").addEventListener("click",dubPrevToggle);
+(function(){
+  var v=$("dubVideo"); if(!v)return;
+  v.addEventListener("pause",function(){if(dubPrev.on&&!v.ended)dubPrevStopSources()});
+  v.addEventListener("waiting",function(){if(dubPrev.on)dubPrevStopSources()});
+  v.addEventListener("play",function(){if(dubPrev.on)dubPrevSchedule()});
+  v.addEventListener("playing",function(){if(dubPrev.on)dubPrevSchedule()});
+  v.addEventListener("seeked",function(){if(dubPrev.on)dubPrevReschedule()});
+  v.addEventListener("ratechange",function(){if(dubPrev.on)dubPrevReschedule()});
+  v.addEventListener("ended",function(){if(dubPrev.on)dubPrevStop(false)});
+  dubPrevRefresh();
+})();
+
 
 /* ---- tab registration ---- */
 /* ---- provider / voice slot init ---- */
@@ -3489,7 +3739,7 @@ $("dubExportCancel").addEventListener("click",function(){dubExportCancel=true});
     $("dubVoiceSpeed").value=savedSpeed;
   $("dubVoiceSpeed").addEventListener("change",function(){
     dubLsSet("mt_dub_speed",String(dubSpeedVal()));
-    dubUpdateSyncReport();
+    dubUpdateSyncReport(); dubPrevReschedule();
     toast("Dub Speed "+dubSpeedVal()+"x — preview နဲ့ export မှာ သုံးမယ် (အသံ ပြန်ထုတ်စရာ မလိုဘူး)");
   });
   dubFontUI(); dubFmtUI();
@@ -3497,6 +3747,65 @@ $("dubExportCancel").addEventListener("click",function(){dubExportCancel=true});
     .forEach(function(id){$(id).addEventListener("input",dubFontSave);$(id).addEventListener("change",dubFontSave)});
   $("dubFontFamily").addEventListener("focus",function(){var v=this.value;dubFillFonts();this.value=v});
   $("dubBurnSub").addEventListener("change",dubSubPreview);
+  /* draggable subtitle position: pointer drag + arrow-key nudge + reset */
+  (function(){
+    var ov=$("dubSubOverlay"), wrap=$("dubStage")||$("dubVideoWrap");
+    if(!ov||!wrap)return;
+    var drag=null;
+    function clampToWrap(pos){
+      var r=wrap.getBoundingClientRect();
+      if(r.width>0&&r.height>0){
+        var hw=Math.min(30,(ov.offsetWidth/2)/r.width*100);
+        var hh=Math.min(30,(ov.offsetHeight/2)/r.height*100);
+        pos.x=Math.max(hw,Math.min(100-hw,pos.x));
+        pos.y=Math.max(hh,Math.min(100-hh,pos.y));
+      }
+      return pos;
+    }
+    ov.addEventListener("pointerdown",function(e){
+      var pos=dubSubPos();
+      drag={id:e.pointerId,sx:e.clientX,sy:e.clientY,ox:pos.x,oy:pos.y};
+      try{ov.setPointerCapture(e.pointerId)}catch(_){}
+      ov.classList.add("dubDragging");
+      e.preventDefault(); e.stopPropagation();
+    });
+    ov.addEventListener("pointermove",function(e){
+      if(!drag||e.pointerId!==drag.id)return;
+      var r=wrap.getBoundingClientRect();
+      if(!(r.width>0&&r.height>0))return;
+      var pos=clampToWrap({
+        x:drag.ox+(e.clientX-drag.sx)/r.width*100,
+        y:drag.oy+(e.clientY-drag.sy)/r.height*100
+      });
+      ov.style.left=pos.x+"%"; ov.style.top=pos.y+"%";
+      drag.pos=pos; dubSubPosSave(pos);
+    });
+    function endDrag(e){
+      if(!drag||e.pointerId!==drag.id)return;
+      if(drag.pos)dubSubPosSave(drag.pos);
+      drag=null;
+      ov.classList.remove("dubDragging");
+      dubSubPreview();
+    }
+    ov.addEventListener("pointerup",endDrag);
+    ov.addEventListener("pointercancel",endDrag);
+    ov.addEventListener("keydown",function(e){
+      var step=e.shiftKey?5:1, pos=dubSubPos(), used=true;
+      if(e.key==="ArrowLeft")pos.x-=step;
+      else if(e.key==="ArrowRight")pos.x+=step;
+      else if(e.key==="ArrowUp")pos.y-=step;
+      else if(e.key==="ArrowDown")pos.y+=step;
+      else used=false;
+      if(used){e.preventDefault();dubSubPosSave(clampToWrap(pos));dubSubPreview()}
+    });
+    var rst=$("dubSubPosReset");
+    if(rst)rst.addEventListener("click",function(){
+      dubSubPosSave({x:DUB_SUBPOS_DEF.x,y:DUB_SUBPOS_DEF.y});
+      dubSubPreview();
+      toast("စာတန်း နေရာ အောက်ခြေ အလယ်ကို ပြန်ထားပြီးပါပြီ");
+    });
+    dubSubPosApply();
+  })();
   ["timeupdate","seeked","play","pause","loadedmetadata"].forEach(function(ev){
     $("dubVideo").addEventListener(ev,dubSubPreview)});
   window.addEventListener("resize",dubSubPreview);
