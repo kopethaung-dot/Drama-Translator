@@ -189,7 +189,6 @@
     <div id="linkStatus" style="font-size:13px;margin-top:6px;line-height:1.6"></div>
     <details style="margin-top:6px">
       <summary style="font-size:13px;color:var(--mut);cursor:pointer">Cobalt instance / PC bridge သတ်မှတ်မယ်</summary>
-      <div style="color:var(--mut);font-size:13px;margin-top:6px;line-height:1.6">YouTube / TikTok link တွေ ရပါတယ် — TikTok က watermark မပါဘူး။ Red Note (小红书) က Cobalt မထောက်ပံ့သေးလို့ မရသေးဘူး။</div>
       <div class="row" style="gap:8px;margin-top:6px">
         <input type="text" id="cobaltInstance" placeholder="Cobalt instance — https://… (ဥပမာ https://rue-cobalt.xenon.zone)" autocomplete="off" spellcheck="false" inputmode="url" style="flex:1" />
       </div>
@@ -202,25 +201,23 @@
         <span id="cobaltHealthNote" style="font-size:13px;color:var(--mut);align-self:center"></span>
       </div>
       <div id="cobaltHealth" style="font-size:13px;margin-top:6px;line-height:1.8"></div>
-      <div style="color:var(--mut);font-size:13px;margin-top:4px;line-height:1.6">အလုပ်ဖြစ်တဲ့ Cobalt instance တွေကို <a href="https://cobalt.directory/" target="_blank" rel="noopener">cobalt.directory</a> မှာ ကြည့်လို့ရတယ် (Turnstile မပါတဲ့ instance ကို ရွေးပါ)။ PC bridge (bridge.py) ကနေ tool ကို ဖွင့်ထားရင် bridge ကို အလိုအလျောက် သုံးမယ် — URL ရိုက်စရာမလိုဘူး။</div>
     </details>
   </div>
 
   <div class="settingsBox" id="settingsBox" role="dialog" aria-label="ဆက်တင်များ"><div class="drawerHead"><b><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M12 2.9v2.8M12 18.3v2.8M2.9 12h2.8M18.3 12h2.8M5.4 5.4l2 2M16.6 16.6l2 2M18.6 5.4l-2 2M7.4 16.6l-2 2"/></svg> ဆက်တင်များ — Key၊ Engine</b><button type="button" id="drawerClose" aria-label="ပိတ်ရန်">✕</button></div>
 <div id="keysSection" class="keysSection">
   <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="vertical-align:-3px"><circle cx="7.5" cy="7.5" r="4"/><path d="M10.5 10.5L20 20M16 16l2.2-2.2M13.4 13.4l2-2"/></svg> API Keys</h3>
-  <div class="hint">Key အားလုံးကို ဒီမှာပဲ ထည့်ပါ — Studio၊ Transcribe၊ TTS tab တွေက ဒီကနေပဲ ယူသုံးမယ်။ ဒီ browser မှာပဲ သိမ်းတယ်။</div>
-  <div><label class="f" for="geminiKey">Gemini API Key <small>(ဘာသာပြန် · စာသားထုတ် · Gemini TTS)</small></label>
+  <div><label class="f" for="geminiKey">Gemini API Key</label>
         <input data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" type="text" data-secret="1" id="geminiKey" placeholder="AIza…" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="geminiKeysExtra">Gemini Key အပို — quota ပြည့်ရင် အလိုအလျောက် ပြောင်းမယ် (တစ်ကြောင်းကို key တစ်ခု၊ project မတူတာ ပိုကောင်း)</label><textarea id="geminiKeysExtra" rows="3" spellcheck="false" autocomplete="off" placeholder="AIza…&#10;AIza…" style="width:100%"></textarea></div><div><label class="f" for="groqKey">Groq API Key</label>
           <input data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" type="text" data-secret="1" id="groqKey" placeholder="gsk_…" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="deepgramKey">Deepgram API Key</label>
           <input data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" type="text" data-secret="1" id="deepgramKey" placeholder="Deepgram API Key" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="assemblyKey">AssemblyAI API Key</label>
           <input data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" type="text" data-secret="1" id="assemblyKey" placeholder="AssemblyAI API Key" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="gladiaKey">Gladia API Key</label>
           <input data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" type="text" data-secret="1" id="gladiaKey" placeholder="Gladia API Key" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="hfKey">Hugging Face Token</label>
-          <input data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" type="text" data-secret="1" id="hfKey" placeholder="hf_…" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="elKey">ElevenLabs API Key <small>(TTS · Scribe)</small></label>
+          <input data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" type="text" data-secret="1" id="hfKey" placeholder="hf_…" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="elKey">ElevenLabs API Key</label>
         <input data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" type="text" data-secret="1" id="elKey" placeholder="sk_…" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="azureKey">Azure Speech API Key</label>
         <input data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" type="text" data-secret="1" id="azureKey" placeholder="Azure Portal → Keys and Endpoint" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="azureRegion">Region</label>
-        <input type="text" id="azureRegion" placeholder="e.g. southeastasia" value="southeastasia" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="edgeProxyUrl">Edge TTS Proxy URL <small>(Thiha/Nilar အခမဲ့ — Cloudflare Worker)</small></label>
-        <input type="text" id="edgeProxyUrl" placeholder="https://edge-tts-proxy.xxxx.workers.dev" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="edgeProxySecret">Proxy Secret <small>(Worker မှာ PROXY_SECRET ထားမှသာ လိုတယ်)</small></label>
+        <input type="text" id="azureRegion" placeholder="e.g. southeastasia" value="southeastasia" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="edgeProxyUrl">Edge TTS Proxy URL</label>
+        <input type="text" id="edgeProxyUrl" placeholder="https://edge-tts-proxy.xxxx.workers.dev" autocomplete="off" spellcheck="false" /></div><div><label class="f" for="edgeProxySecret">Proxy Secret</label>
         <input type="password" id="edgeProxySecret" placeholder="Worker PROXY_SECRET နဲ့ တူရမယ်" autocomplete="off" spellcheck="false" /></div>
   <div id="keysHidden" hidden><div>
         <label class="f" for="ttsKey">Gemini API Key</label>
@@ -272,12 +269,6 @@
       
       <details style="margin-top:8px">
         <summary style="font-size:13px;color:var(--mut);cursor:pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="vertical-align:-3px"><circle cx="7.5" cy="7.5" r="4"/><path d="M10.5 10.5L20 20M16 16l2.2-2.2M13.4 13.4l2-2"/></svg> Key ဘယ်လိုထုတ်ရမလဲ</summary>
-        <div class="hint hidden" id="groqKeyHint">Key မရှိရင် <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Groq Console</a> မှာ အခမဲ့ ထုတ်ပါ (ကတ်မလို)။ Key ကို ဒီ browser မှာ မှတ်ထားမယ်။ Whisper large-v3 သုံးတယ် — တစ်နေ့ကို အသံ ၈ နာရီစာ အခမဲ့။</div>
-        <div class="hint hidden" id="scribeHint">Scribe က ဆက်တင်ထဲက ElevenLabs API Key ကို သုံးမယ် — key အသစ် မလိုဘူး။ တစ်လ ၂၇၀ မိနစ်စာ အခမဲ့၊ ပြီးရင် တစ်နာရီ $0.22။</div>
-        <div class="hint hidden" id="deepgramKeyHint">Key မရှိရင် <a href="https://console.deepgram.com/" target="_blank" rel="noopener">Deepgram Console</a> မှာ အကောင့်ဖွင့်ပြီး API Key ထုတ်ပါ — $200 credit အခမဲ့ (ကတ်မလို)၊ ကုန်သွားရင် တစ်မိနစ် $0.0043။ Key ကို ဒီ browser မှာ မှတ်ထားမယ်။</div>
-        <div class="hint hidden" id="assemblyKeyHint">Key မရှိရင် <a href="https://www.assemblyai.com/dashboard/signup" target="_blank" rel="noopener">AssemblyAI</a> မှာ အကောင့်ဖွင့်ပြီး API Key ထုတ်ပါ — $50 credit အခမဲ့ (ကတ်မလို)၊ ကုန်သွားရင် တစ်နာရီ $0.15။ Key ကို ဒီ browser မှာ မှတ်ထားမယ်။</div>
-        <div class="hint hidden" id="gladiaKeyHint">Key မရှိရင် <a href="https://app.gladia.io/signup" target="_blank" rel="noopener">Gladia</a> မှာ အကောင့်ဖွင့်ပြီး API Key ထုတ်ပါ — €50 credit အခမဲ့ (ကတ်မလို၊ အသံ နာရီ ၃၀၀ လောက်)၊ ကုန်သွားရင် တစ်နာရီ 0.16€။ ၁၀၀+ ဘာသာစကား၊ စာလုံးအချိန်မှတ် ပါတယ်။ Key ကို ဒီ browser မှာ မှတ်ထားမယ်။</div>
-        <div class="hint hidden" id="hfKeyHint">Token မရှိရင် <a href="https://huggingface.co/settings/tokens" target="_blank" rel="noopener">Hugging Face</a> မှာ အကောင့်ဖွင့်ပြီး token အခမဲ့ ဖန်တီးပါ (Inference Providers permission ပါအောင်) — တစ်နေ့ request ~၁,၀၀၀ အခမဲ့၊ ကတ်မလို။ Groq နဲ့ မော်ဒယ်အတူတူ (Whisper large-v3)။ လူများရင် နှေးတတ်တယ် / model loading စောင့်ရတတ်တယ်။</div>
       </details>
       </div>
     </div>
@@ -365,7 +356,6 @@
   <div class="drop" id="dropBatch" role="button" tabindex="0" aria-label="ဗီဒီယိုဖိုင်များ တန်းစီထဲ ထည့်ရန်">
     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V5m0 0L8 9m4-4 4 4"/><path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1"/></svg>
     <div class="t">အပိုင်းတွေ အများကြီး တစ်ခါတည်း ထည့်လို့ရပါတယ်</div>
-    <div class="s">တစ်ပိုင်းပြီးမှ နောက်တစ်ပိုင်း အလိုအလျောက် ဆက်လုပ်မယ်</div>
   </div>
   <input type="file" id="fileInputBatch" accept="video/*,audio/*,.mkv" multiple class="hidden" />
   <div id="batchList"></div>
@@ -768,7 +758,7 @@
     <input type="file" id="ttsTxtFile" accept=".txt,text/plain" class="hidden" />
   </div>
 
-  <div class="keyNote">API Key တွေအားလုံး ဆက်တင်ထဲမှာ ထည့်ထားတာကို သုံးမယ်။ <button type="button" class="btn small ghost" data-open-settings>ဆက်တင် ဖွင့်မယ်</button></div>
+  <div class="keyNote"><button type="button" class="btn small ghost" data-open-settings>ဆက်တင် ဖွင့်မယ်</button></div>
   <div id="ttsBoxG">
     <div class="grid2" style="margin-top:14px">
       <div>
@@ -951,9 +941,9 @@
     </div>
   </div>
   
-  <div class="keyNote">API Key တွေအားလုံး ဆက်တင်ထဲမှာ ထည့်ထားတာကို သုံးမယ်။ <button type="button" class="btn small ghost" data-open-settings>ဆက်တင် ဖွင့်မယ်</button></div>
+  <div class="keyNote"><button type="button" class="btn small ghost" data-open-settings>ဆက်တင် ဖွင့်မယ်</button></div>
   <div id="recapKeyBox" style="margin-top:12px">
-    <label class="f"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="vertical-align:-3px"><circle cx="7.5" cy="7.5" r="4"/><path d="M10.5 10.5L20 20M16 16l2.2-2.2M13.4 13.4l2-2"/></svg> API Key များ <span style="font-weight:400">(ရွေးထားတဲ့ Engine / အသံ အတွက်ပဲ ပြမယ် — ဒီမှာ ထည့်တဲ့ Key က တခြား tab တွေနဲ့ပါ အတူတူ သုံးမယ်)</span></label>
+    <label class="f"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="vertical-align:-3px"><circle cx="7.5" cy="7.5" r="4"/><path d="M10.5 10.5L20 20M16 16l2.2-2.2M13.4 13.4l2-2"/></svg> API Key များ</label>
     <div class="grid2" style="margin-top:6px">
       <div id="recapKeyRowGemini" class="hidden">
         <label class="f" for="recapGeminiKey">Gemini API Key</label>
@@ -1294,7 +1284,6 @@
 <div id="panelDubbing" class="hidden">
 <section class="card" id="cardDubbing">
   <h2>🎙️ Dubbing — မြန်မာအသံ ထပ်မယ်</h2>
-  <div class="hint">ရှိပြီးသား ဗီဒီယို (တရုတ် drama စသည်) ကို တင်ပါ — အသံခွဲထုတ်၊ မြန်မာဘာသာပြန်၊ Thiha / Nilar အသံနဲ့ dubbing လုပ်ပြီး ဗီဒီယို ပြန်ထုတ်ပေးမယ်။ API Key တွေက ဆက်တင်ထဲက ရှိပြီးသားတွေကိုပဲ သုံးတယ်။</div>
 
   <div class="drop" id="dubDrop" role="button" tabindex="0" aria-label="ဗီဒီယိုဖိုင် ရွေးရန်" style="margin-top:14px">
     <div style="font-size:30px;line-height:1">🎬</div>
@@ -1304,11 +1293,12 @@
   <input type="file" id="dubFile" accept="video/*" class="hidden" />
   <div id="dubVideoWrap" class="hidden">
     <div id="dubStage">
+    <video id="dubVideoBg" muted playsinline aria-hidden="true" tabindex="-1"></video>
     <video id="dubVideo" controls playsinline style="width:100%;max-height:52vh;border-radius:10px;background:#000;display:block"></video>
     <div id="dubSubOverlay" tabindex="0" role="button" aria-label="စာတန်း နေရာ — ဖိဆွဲပြီး ရွှေ့ပါ" title="ဖိဆွဲပြီး စာတန်း နေရာရွှေ့ပါ"></div>
     </div>
   </div>
-  <div class="hint" id="dubSubPosHint">✋ Video ပေါ်က အကွက်အစင်းလေးနဲ့ စာတန်းကို ဖိဆွဲပြီး ကြိုက်တဲ့နေရာ ရွှေ့လို့ရတယ် — Export မှာလည်း အဲဒီနေရာအတိုင်း ထွက်မယ်။ Video က scroll လုပ်ရင်လည်း အပေါ်မှာ ကပ်နေမယ်။</div>
+  <button type="button" class="btn small ghost hidden" id="dubSubPosToggleTop" aria-pressed="false" style="margin-top:8px">🎯 နေရာညှိမယ်</button>
 
   <div class="dubGrid" style="margin-top:14px">
     <div>
@@ -1411,6 +1401,24 @@
         <input type="range" id="dubDuck" min="0" max="100" value="15" style="width:100%" />
       </div>
       <div>
+        <label class="f" for="dubAspect">Video အချိုး (Aspect Ratio)</label>
+        <select id="dubAspect">
+          <option value="original" selected>မူရင်း (Original)</option>
+          <option value="16:9">16:9 (YouTube)</option>
+          <option value="9:16">9:16 (TikTok / Reels)</option>
+          <option value="1:1">1:1 (စတုရန်း)</option>
+          <option value="4:5">4:5 (Facebook / Instagram)</option>
+        </select>
+      </div>
+      <div id="dubFillWrap">
+        <label class="f" for="dubFillMode">နေရာလွတ် ဖြည့်ပုံ</label>
+        <select id="dubFillMode">
+          <option value="blur" selected>မှုန်ဝါး နောက်ခံ</option>
+          <option value="bars">အမည်းဘောင်</option>
+          <option value="crop">ဖြတ်ယူ (အပြည့်ဖြည့်)</option>
+        </select>
+      </div>
+      <div>
         <label class="f" for="dubBurnSub">မြန်မာစာတန်း ထည့်မယ်</label>
         <select id="dubBurnSub">
           <option value="1" selected>ထည့်မယ်</option>
@@ -1455,6 +1463,7 @@
       </div>
       <div>
         <label class="f">စာတန်း နေရာ</label>
+        <button type="button" class="btn small ghost" id="dubSubPosToggle" aria-pressed="false" style="width:100%;margin-bottom:8px">🎯 နေရာညှိမယ်</button>
         <button type="button" class="btn small ghost" id="dubSubPosReset" style="width:100%">နေရာ ပြန်ထားမယ် (အောက်ခြေ အလယ်)</button>
       </div>
     </div>
@@ -1499,7 +1508,6 @@
 <div id="panelTranscribe" class="hidden">
 <section class="card" id="cardTranscribe">
   <h2>📝 Transcribe — မြန်မာစာ သီးသန့်ထုတ်မယ်</h2>
-  <div class="hint">ဗီဒီယို / အသံဖိုင် တင်ပါ — မူရင်းဘာသာစကားကို နားထောင်ပြီး <b>မြန်မာစာ စာသားသက်သက်</b> ထုတ်ပေးမယ်။ SRT မဟုတ်ဘူး၊ အချိန်မှတ် မပါဘူး။ Studio နဲ့ လုံးဝ သီးသန့်ပါ။</div>
 
   <div class="drop" id="trDrop" role="button" tabindex="0" aria-label="ဗီဒီယို သို့မဟုတ် အသံဖိုင် ရွေးရန်" style="margin-top:14px">
     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V5m0 0L8 9m4-4 4 4"/><path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1"/></svg>
@@ -1574,7 +1582,6 @@
       </optgroup>
     </select>
     <input type="text" id="trModelCustom" placeholder="ဒါမှမဟုတ် မော်ဒယ်အမည် ကိုယ်တိုင်ရိုက်ပါ — ဥပမာ gemini-3.6-flash" autocomplete="off" spellcheck="false" style="margin-top:8px" />
-    <div class="hint">ရွေးထားတဲ့ မော်ဒယ် မရရင် (404 / quota ပြည့်) အလိုအလျောက် တခြား မော်ဒယ်ကို ပြောင်းပြီး ဆက်လုပ်ပေးပါမယ်။</div>
   </div>
   <div class="hint" id="trKeyHint"></div>
   <div class="row"><button type="button" class="btn small ghost" id="trOpenKeys">⚙️ API Key ထည့်မယ်</button></div>
@@ -2803,10 +2810,16 @@ pp.appendChild(about)})();</script><script>
 #dubVideoWrap{position:sticky;top:8px;z-index:30;margin-top:12px;background:var(--surface);padding:6px 0 10px;border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
 #dubVideo{max-height:44vh!important}
 #dubStage{position:relative}
-#dubSubOverlay{position:absolute;left:50%;top:84%;transform:translate(-50%,-50%);max-width:94%;width:max-content;min-width:min(240px,84%);min-height:48px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.35;word-break:break-word;white-space:pre-wrap;z-index:5;pointer-events:auto;cursor:move;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;padding:12px 18px;border-radius:10px;background:rgba(0,0,0,.35);outline:2px dashed rgba(255,255,255,.65);outline-offset:2px}
+#dubVideoBg{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(18px) brightness(.72);transform:scale(1.16);pointer-events:none;background:#000}
+#dubStage.dubFramed{margin:0 auto;background:#000;overflow:hidden;border-radius:10px}
+#dubStage.dubFramed #dubVideo{position:absolute;inset:0;width:100%;height:100%;max-height:none!important;object-fit:contain;background:transparent}
+#dubStage.dubFramed.dubFillCrop #dubVideo{object-fit:cover}
+#dubStage.dubFramed.dubFillBlur #dubVideoBg{display:block}
+#dubSubOverlay{position:absolute;left:50%;top:84%;transform:translate(-50%,-50%);max-width:92%;width:max-content;min-width:min(240px,92%);min-height:48px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.35;word-break:break-word;overflow-wrap:anywhere;white-space:pre-wrap;z-index:5;pointer-events:auto;cursor:move;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;padding:.35em .6em;border-radius:10px;background:rgba(0,0,0,.35);outline:2px dashed rgba(255,255,255,.65);outline-offset:2px}
 #dubSubOverlay:hover,#dubSubOverlay:focus-visible{outline-color:rgba(255,255,255,.95);background:rgba(0,0,0,.5)}
 #dubSubOverlay.dubDragging{outline-color:var(--acc);cursor:grabbing}
 #dubSubOverlay.dubSubSample{opacity:.85}
+#dubSubPosToggle[aria-pressed="true"],#dubSubPosToggleTop[aria-pressed="true"]{outline:2px solid var(--acc);outline-offset:1px;font-weight:700}
 /* Dubbing split dialog (added 2026-12-21) */
 #dubSplitDlg{position:fixed;inset:0;z-index:999;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:14px}
 #dubSplitDlg.hidden{display:none}
@@ -2918,6 +2931,17 @@ function dubFontCfg(){
   return c;
 }
 function dubFontFamilyCss(fam){return '"'+String(fam||"Noto Sans Myanmar").replace(/"/g,"")+'","A Test","Pyidaungsu","Noto Sans Myanmar",sans-serif'}
+/* Slider values are px on a 1280px-wide reference frame. Scaling by
+   frame WIDTH (not height) keeps the same relative subtitle size in
+   16:9, 9:16, 1:1 and 4:5, and preserves the old landscape look:
+   30 at 1280x720 and 45 at 1920x1080, exactly as before. */
+var DUB_FONT_REF_W=1280;
+function dubFontPx(size,frameW){
+  return Math.max(1,(+size||30)*((+frameW||DUB_FONT_REF_W)/DUB_FONT_REF_W));
+}
+function dubOutlinePx(width,frameW){
+  return Math.max(.25,(+width||4)*((+frameW||DUB_FONT_REF_W)/DUB_FONT_REF_W));
+}
 function dubFontSave(){
   var c={family:$("dubFontFamily").value,size:+$("dubFontSize").value,color:$("dubFontColor").value,
     bold:$("dubFontBold").value==="1",outline:$("dubOutlineOn").value==="1",
@@ -2957,11 +2981,108 @@ function dubPickMime(){
     return{mime:cands[i][0],ext:cands[i][1],mp4:cands[i][1]==="mp4"};
   return{mime:"",ext:"webm",mp4:false};
 }
+var DUB_ASPECTS={"16:9":[16,9],"9:16":[9,16],"1:1":[1,1],"4:5":[4,5]};
+var DUB_ASPECT_BASE={"16:9":[1920,1080],"9:16":[1080,1920],"1:1":[1080,1080],"4:5":[1080,1350]};
+function dubAspectVal(){
+  var v=($("dubAspect")||{}).value;
+  return DUB_ASPECTS[v]?v:"original";
+}
+function dubFillVal(){
+  var v=($("dubFillMode")||{}).value;
+  return ["blur","bars","crop"].indexOf(v)>=0?v:"blur";
+}
+function dubEven(n){return Math.max(2,Math.round(n/2)*2)}
+function dubOutputSize(srcW,srcH){
+  srcW=+srcW||1280; srcH=+srcH||720;
+  var aspect=dubAspectVal();
+  if(aspect==="original"){
+    var scale=Math.min(1,1920/Math.max(srcW,srcH));
+    return{W:dubEven(srcW*scale),H:dubEven(srcH*scale),aspect:aspect};
+  }
+  var base=DUB_ASPECT_BASE[aspect];
+  /* Cap at the standard size, but do not upscale a small source's
+     long edge (e.g. 1280x720 -> 9:16 exports 720x1280, not 1080x1920). */
+  var k=Math.min(1,Math.max(srcW,srcH)/Math.max(base[0],base[1]));
+  return{W:dubEven(base[0]*k),H:dubEven(base[1]*k),aspect:aspect};
+}
+function dubFitRect(srcW,srcH,W,H,cover){
+  var k=(cover?Math.max:Math.min)(W/srcW,H/srcH);
+  var dw=srcW*k,dh=srcH*k;
+  return{x:(W-dw)/2,y:(H-dh)/2,w:dw,h:dh};
+}
+function dubDrawFrame(cx,vid,W,H){
+  var srcW=vid.videoWidth||W,srcH=vid.videoHeight||H;
+  if(dubAspectVal()==="original"){cx.drawImage(vid,0,0,W,H);return}
+  var mode=dubFillVal(),r;
+  cx.save();
+  cx.fillStyle="#000"; cx.fillRect(0,0,W,H);
+  if(mode==="crop"){
+    r=dubFitRect(srcW,srcH,W,H,true);
+    cx.drawImage(vid,r.x,r.y,r.w,r.h);
+  }else{
+    if(mode==="blur"){
+      r=dubFitRect(srcW,srcH,W,H,true);
+      var blurPx=Math.max(12,Math.round(Math.min(W,H)*.035));
+      var filter="blur("+blurPx+"px) brightness(0.72)",filterOk=false;
+      try{cx.filter=filter;filterOk=(cx.filter===filter)}catch(e){}
+      /* Draw slightly oversized so blurred edges do not show a pale rim. */
+      cx.drawImage(vid,r.x-r.w*.06,r.y-r.h*.06,r.w*1.12,r.h*1.12);
+      try{cx.filter="none"}catch(e){}
+      if(!filterOk){cx.fillStyle="rgba(0,0,0,.48)";cx.fillRect(0,0,W,H)}
+    }
+    r=dubFitRect(srcW,srcH,W,H,false);
+    cx.drawImage(vid,r.x,r.y,r.w,r.h);
+  }
+  cx.restore();
+}
+function dubBgSync(){
+  var v=$("dubVideo"),bg=$("dubVideoBg"); if(!v||!bg)return;
+  var show=dubAspectVal()!=="original"&&dubFillVal()==="blur"&&!!v.getAttribute("src");
+  if(!show){try{bg.pause()}catch(e){}return}
+  var src=v.currentSrc||v.getAttribute("src");
+  if(src&&bg.getAttribute("src")!==src){bg.src=src;try{bg.load()}catch(e){}}
+  try{
+    bg.muted=true; bg.playbackRate=v.playbackRate||1;
+    if(Math.abs((bg.currentTime||0)-(v.currentTime||0))>.35)bg.currentTime=v.currentTime||0;
+    if(v.paused||v.ended)bg.pause();
+    else{var pr=bg.play();if(pr&&pr.catch)pr.catch(function(){})}
+  }catch(e){}
+}
+function dubAspectUI(){
+  var stage=$("dubStage"),v=$("dubVideo"),fill=$("dubFillMode");
+  if(!stage||!v)return;
+  var aspect=dubAspectVal(),mode=dubFillVal(),ratio=DUB_ASPECTS[aspect];
+  if(fill)fill.disabled=!ratio;
+  stage.classList.toggle("dubFramed",!!ratio);
+  stage.classList.toggle("dubFillBlur",!!ratio&&mode==="blur");
+  stage.classList.toggle("dubFillCrop",!!ratio&&mode==="crop");
+  if(ratio){
+    stage.style.aspectRatio=ratio[0]+" / "+ratio[1];
+    /* Height cap keeps sticky preview usable on phones; width follows
+       the same ratio so subtitle % maps to the output frame. */
+    stage.style.width="min(100%, calc(56vh * "+(ratio[0]/ratio[1])+"))";
+    stage.style.maxHeight="56vh";
+  }else{
+    stage.style.aspectRatio="";stage.style.width="";stage.style.maxHeight="";
+  }
+  dubBgSync();
+  dubFmtUI();
+  dubSubPreview();
+}
 function dubFmtUI(){
   var f=dubPickMime(), el=$("dubFmtInfo");
-  if(el)el.textContent=f.mp4
-    ?"Export format: MP4 (.mp4) — ဒီ browser က MP4 ထုတ်လို့ ရတယ်။"
-    :"Export format: WebM (.webm) — ဒီ browser က MP4 record မရလို့ WebM နဲ့ ထုတ်မယ်။ MP4 လိုချင်ရင် Chrome / Edge နောက်ဆုံးဗားရှင်း သုံးပါ။";
+  var v=$("dubVideo"),aspect=dubAspectVal(),sizeTxt="";
+  if(v&&v.videoWidth&&v.videoHeight){
+    var sz=dubOutputSize(v.videoWidth,v.videoHeight);
+    sizeTxt=" "+sz.W+"×"+sz.H;
+  }else if(aspect!=="original"){
+    var base=DUB_ASPECT_BASE[aspect];
+    sizeTxt=" အများဆုံး "+base[0]+"×"+base[1];
+  }else sizeTxt=" မူရင်းအရွယ်";
+  if(el)el.textContent="Export: "+(f.mp4?"MP4":"WebM")+sizeTxt
+    +(aspect==="original"?" (မူရင်း အချိုး)":" ("+aspect+")")
+    +(f.mp4?" — ဒီ browser က MP4 ထုတ်လို့ ရတယ်။"
+      :" — ဒီ browser က MP4 record မရလို့ WebM နဲ့ ထုတ်မယ်။ MP4 လိုချင်ရင် Chrome / Edge နောက်ဆုံးဗားရှင်း သုံးပါ။");
   var b=$("dubExportBtn"); if(b)b.textContent="၃။ ဗီဒီယို ထုတ်မယ် (."+f.ext+")";
   return f;
 }
@@ -2992,27 +3113,53 @@ function dubSubPosApply(){
   var pos=dubSubPos();
   ov.style.left=pos.x+"%"; ov.style.top=pos.y+"%";
 }
+var dubPosAdjust=false;
+function dubPosAdjustSet(on){
+  dubPosAdjust=!!on;
+  ["dubSubPosToggle","dubSubPosToggleTop"].forEach(function(id){
+    var b=$(id); if(!b)return;
+    b.setAttribute("aria-pressed",dubPosAdjust?"true":"false");
+    b.textContent=dubPosAdjust?"🎯 နေရာညှိတာ ပိတ်မယ်":"🎯 နေရာညှိမယ်";
+  });
+  dubSubPreview();
+}
 function dubSubPreview(){
   var ov=$("dubSubOverlay"), v=$("dubVideo"); if(!ov||!v)return;
   var burn=$("dubBurnSub")&&$("dubBurnSub").value==="1";
   if(!v.getAttribute("src")){ov.textContent="";ov.style.display="none";return}
   var act=burn?dubActiveSeg(v.currentTime||0):null;
+  if(!act&&!dubPosAdjust){
+    if(ov.classList.contains("dubDragging")){ov.style.display="flex";return}
+    ov.textContent="";ov.classList.remove("dubSubSample");ov.style.display="none";return;
+  }
   var c=dubFontCfg();
-  var scale=(v.clientHeight||360)/720;
+  var stage=$("dubStage");
+  /* Preview stage width stands in for output frame width, so the
+     subtitle occupies the same fraction of the frame as in export
+     at every aspect ratio and screen size. */
+  var stageW=(stage&&stage.clientWidth)||v.clientWidth||DUB_FONT_REF_W;
   ov.textContent=act?act.my.trim():"စာတန်း နမူနာ";
   ov.classList.toggle("dubSubSample",!act);
   ov.style.display="flex";
   dubSubPosApply();
   ov.style.fontFamily=dubFontFamilyCss(c.family);
-  ov.style.fontSize=Math.max(12,Math.round(c.size*scale))+"px";
+  ov.style.fontSize=dubFontPx(c.size,stageW).toFixed(2)+"px";
   ov.style.fontWeight=c.bold?"700":"400";
   ov.style.color=c.color;
   if(c.outline){
-    var w=Math.max(1,Math.round(c.outlineWidth*scale)), oc=c.outlineColor, sh=[];
+    var w=dubOutlinePx(c.outlineWidth,stageW), oc=c.outlineColor, sh=[];
     [[-w,0],[w,0],[0,-w],[0,w],[-w,-w],[w,-w],[-w,w],[w,w]].forEach(function(o){
-      sh.push(o[0]+"px "+o[1]+"px 0 "+oc)});
+      sh.push(o[0].toFixed(2)+"px "+o[1].toFixed(2)+"px 0 "+oc)});
     ov.style.textShadow=sh.join(",");
   }else ov.style.textShadow="none";
+  /* Keep a multi-line block inside the frame vertically, matching
+     the burn-in clamp; the saved position itself is unchanged. */
+  var stageH=(stage&&stage.clientHeight)||v.clientHeight||0;
+  if(stageH>0&&ov.offsetHeight>0){
+    var halfH=Math.min(50,(ov.offsetHeight/2)/stageH*100);
+    var posY=dubSubPos().y;
+    ov.style.top=Math.max(halfH,Math.min(100-halfH,posY))+"%";
+  }
 }
 function dubUpdateSyncReport(firstErr){
   var ok=0,warn=0,bad=0,any=false;
@@ -3181,9 +3328,11 @@ function dubSetFile(f){
   if(!f)return;
   if(f.type&&f.type.indexOf("video")!==0&&!/\.(mp4|webm|mov|mkv|m4v)$/i.test(f.name||"")){toast("ဗီဒီယိုဖိုင် ရွေးပေးပါ");return}
   dubPrevStop(false);
+  dubPosAdjustSet(false);
   dubFile=f; dubSegs=[];
+  dubShow("dubSubPosToggleTop",true);
   $("dubFileName").textContent=f.name+" ("+(f.size/1048576).toFixed(1)+" MB)";
-  var v=$("dubVideo"); v.src=URL.createObjectURL(f); dubShow("dubVideoWrap",true); dubSubPreview();
+  var v=$("dubVideo"); v.src=URL.createObjectURL(f); dubShow("dubVideoWrap",true); dubAspectUI();
   dubShow("dubSegWrap",false); dubShow("dubGenBtn",false); dubShow("dubExportWrap",false);
   dubShow("dubSyncReport",false); dubShow("dubDownload",false);
   $("dubSegList").innerHTML="";
@@ -3430,30 +3579,43 @@ $("dubDuck").addEventListener("input",function(){$("dubDuckVal").textContent=thi
   dubPrevRefresh()});
 
 /* ---- step 3: mix + export (MP4 if supported, else WebM) ---- */
+function dubWrapSubLines(cx,text,maxW){
+  var lines=[];
+  String(text||"").trim().split(/\n/).forEach(function(para){
+    var words=para.split(/\s+/).filter(Boolean), cur="";
+    function flush(){if(cur){lines.push(cur);cur=""}}
+    words.forEach(function(word){
+      if(cx.measureText(word).width<=maxW){
+        var test=cur?cur+" "+word:word;
+        if(cx.measureText(test).width>maxW&&cur){flush();cur=word}
+        else cur=test;
+        return;
+      }
+      /* One long word/phrase with no spaces: break only at grapheme
+         boundaries so Burmese clusters are never split apart. */
+      flush();
+      var chunk="";
+      dubGraphemes(word).forEach(function(g){
+        if(chunk&&cx.measureText(chunk+g.s).width>maxW){
+          lines.push(chunk); chunk=g.s;
+        }else chunk+=g.s;
+      });
+      cur=chunk;
+    });
+    flush();
+  });
+  return lines;
+}
 function dubDrawSub(cx,W,H,t){
   var act=dubActiveSeg(t);
   if(!act)return;
   var c=dubFontCfg();
-  var fs=Math.max(12,Math.round(c.size/720*H));
+  var fs=dubFontPx(c.size,W);
   cx.font=(c.bold?"700 ":"400 ")+fs+"px "+dubFontFamilyCss(c.family);
   cx.textAlign="center"; cx.textBaseline="bottom";
-  var maxW=W*.92, lines=[];
-  act.my.trim().split(/\n/).forEach(function(para){
-    var words=para.split(/\s+/).filter(Boolean), cur="";
-    words.forEach(function(w){
-      var test=cur?cur+" "+w:w;
-      if(cx.measureText(test).width>maxW&&cur){lines.push(cur);cur=w}
-      else cur=test;
-      while(cx.measureText(cur).width>maxW&&cur.length>1){
-        var cut=cur.length-1;
-        while(cut>1&&cx.measureText(cur.slice(0,cut)).width>maxW)cut--;
-        lines.push(cur.slice(0,cut)); cur=cur.slice(cut);
-      }
-    });
-    if(cur)lines.push(cur);
-  });
-  lines=lines.slice(-3);
-  cx.lineWidth=Math.max(1,Math.round(c.outlineWidth/720*H));
+  var maxW=W*.92;
+  var lines=dubWrapSubLines(cx,act.my,maxW);
+  cx.lineWidth=dubOutlinePx(c.outlineWidth,W);
   cx.strokeStyle=c.outlineColor; cx.fillStyle=c.color; cx.lineJoin="round";
   cx.textBaseline="middle";
   var pos=dubSubPos(), lineH=fs*1.35, blockH=lines.length*lineH;
@@ -3487,9 +3649,8 @@ async function dubExport(){
     await new Promise(function(res,rej){
       vid.onloadedmetadata=res; vid.onerror=function(){rej(new Error("ဗီဒီယို ဖတ်မရပါဘူး"))};
     });
-    var W=vid.videoWidth||1280, H=vid.videoHeight||720;
-    var scale=Math.min(1,1920/Math.max(W,H));
-    W=Math.round(W*scale/2)*2; H=Math.round(H*scale/2)*2;
+    var outSize=dubOutputSize(vid.videoWidth||1280,vid.videoHeight||720);
+    var W=outSize.W, H=outSize.H;
     var canvas=document.createElement("canvas"); canvas.width=W; canvas.height=H;
     var cx=canvas.getContext("2d");
     var AC=window.AudioContext||window.webkitAudioContext;
@@ -3510,7 +3671,7 @@ async function dubExport(){
     var burn=$("dubBurnSub").value==="1";
     if(burn&&document.fonts&&document.fonts.load){
       var fc=dubFontCfg();
-      try{await document.fonts.load((fc.bold?"700 ":"400 ")+fc.size+"px "+dubFontFamilyCss(fc.family))}catch(e){}
+      try{await document.fonts.load((fc.bold?"700 ":"400 ")+dubFontPx(fc.size,W)+"px "+dubFontFamilyCss(fc.family))}catch(e){}
     }
     var dur=vid.duration||0;
     rec.start(500);
@@ -3536,7 +3697,7 @@ async function dubExport(){
     await new Promise(function(res){
       var draw=function(){
         if(dubExportCancel||vid.ended){res();return}
-        cx.drawImage(vid,0,0,W,H);
+        dubDrawFrame(cx,vid,W,H);
         if(burn)dubDrawSub(cx,W,H,vid.currentTime);
         if(dur)dubProg(3,2+(vid.currentTime/dur)*96,
           "ဗီဒီယို ထုတ်နေပါတယ်… "+dubFmt(vid.currentTime)+" / "+dubFmt(dur)+" (ဒီ tab ကို ဖွင့်ထားပါ)");
@@ -3742,7 +3903,20 @@ $("dubPrevBtn").addEventListener("click",dubPrevToggle);
     dubUpdateSyncReport(); dubPrevReschedule();
     toast("Dub Speed "+dubSpeedVal()+"x — preview နဲ့ export မှာ သုံးမယ် (အသံ ပြန်ထုတ်စရာ မလိုဘူး)");
   });
-  dubFontUI(); dubFmtUI();
+  dubFontUI();
+  var savedAspect=dubLsGet("mt_dub_aspect");
+  if(savedAspect&&$("dubAspect").querySelector('option[value="'+savedAspect+'"]'))
+    $("dubAspect").value=savedAspect;
+  var savedFill=dubLsGet("mt_dub_fill");
+  if(savedFill&&$("dubFillMode").querySelector('option[value="'+savedFill+'"]'))
+    $("dubFillMode").value=savedFill;
+  $("dubAspect").addEventListener("change",function(){
+    dubLsSet("mt_dub_aspect",dubAspectVal()); dubAspectUI();
+  });
+  $("dubFillMode").addEventListener("change",function(){
+    dubLsSet("mt_dub_fill",dubFillVal()); dubAspectUI();
+  });
+  dubAspectUI();
   ["dubFontFamily","dubFontSize","dubFontColor","dubFontBold","dubOutlineOn","dubOutlineColor","dubOutlineWidth"]
     .forEach(function(id){$(id).addEventListener("input",dubFontSave);$(id).addEventListener("change",dubFontSave)});
   $("dubFontFamily").addEventListener("focus",function(){var v=this.value;dubFillFonts();this.value=v});
@@ -3756,7 +3930,10 @@ $("dubPrevBtn").addEventListener("click",dubPrevToggle);
       var r=wrap.getBoundingClientRect();
       if(r.width>0&&r.height>0){
         var hw=Math.min(30,(ov.offsetWidth/2)/r.width*100);
-        var hh=Math.min(30,(ov.offsetHeight/2)/r.height*100);
+        /* Vertical clamp uses the real multi-line block height so the
+           whole subtitle stays inside the frame; horizontal stays
+           relaxed so wide lines can still be moved sideways. */
+        var hh=Math.min(50,(ov.offsetHeight/2)/r.height*100);
         pos.x=Math.max(hw,Math.min(100-hw,pos.x));
         pos.y=Math.max(hh,Math.min(100-hh,pos.y));
       }
@@ -3804,10 +3981,18 @@ $("dubPrevBtn").addEventListener("click",dubPrevToggle);
       dubSubPreview();
       toast("စာတန်း နေရာ အောက်ခြေ အလယ်ကို ပြန်ထားပြီးပါပြီ");
     });
+    ["dubSubPosToggle","dubSubPosToggleTop"].forEach(function(id){
+      var b=$(id); if(b)b.addEventListener("click",function(){dubPosAdjustSet(!dubPosAdjust)});
+    });
+    ["dubStep1Btn","dubGenBtn","dubExportBtn","dubPrevBtn"].forEach(function(id){
+      var el=$(id); if(el)el.addEventListener("click",function(){if(dubPosAdjust)dubPosAdjustSet(false)});
+    });
+    $("dubVideo").addEventListener("play",function(){if(dubPosAdjust)dubPosAdjustSet(false)});
     dubSubPosApply();
   })();
-  ["timeupdate","seeked","play","pause","loadedmetadata"].forEach(function(ev){
-    $("dubVideo").addEventListener(ev,dubSubPreview)});
+  ["timeupdate","seeked","play","pause","loadedmetadata","ratechange","ended"].forEach(function(ev){
+    $("dubVideo").addEventListener(ev,function(){dubBgSync();dubSubPreview()})});
+  $("dubVideo").addEventListener("loadedmetadata",dubFmtUI);
   window.addEventListener("resize",dubSubPreview);
 })();
 $("tabDubbing").addEventListener("click",function(){switchTab("dubbing")});
