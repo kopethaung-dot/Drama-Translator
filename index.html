@@ -1489,6 +1489,13 @@
         <option value="1:1">1:1 (စတုရန်း)</option>
         <option value="4:5">4:5 (Facebook / Instagram)</option>
       </select>
+    </div><div class="full">
+      <label class="f" for="dubQuality">Export အရည်အသွေး (Quality)</label>
+      <select id="dubQuality">
+        <option value="original" selected="">မူရင်းအရွယ် (အများဆုံး 1080p)</option>
+        <option value="720p">720p — ဖိုင်သေး၊ အရှည်ဗီဒီယိုအတွက်</option>
+        <option value="480p">480p — အသေးဆုံး</option>
+      </select>
     </div><div id="dubFillWrap" class="full">
       <label class="f" for="dubFillMode">နေရာလွတ် ဖြည့်နည်း</label>
       <select id="dubFillMode">
@@ -3576,6 +3583,8 @@ function dubAspectVal(){
   var v=($("dubAspect")||{}).value;
   return DUB_ASPECTS[v]?v:"original";
 }
+function dubQualityVal(){var v=($("dubQuality")||{}).value;return (v==="720p"||v==="480p")?v:"original"}
+function dubQualityCap(){var q=dubQualityVal();return q==="720p"?1280:q==="480p"?854:1920}
 function dubFillVal(){
   var v=($("dubFillMode")||{}).value;
   return ["blur","bars","crop"].indexOf(v)>=0?v:"blur";
@@ -3585,13 +3594,13 @@ function dubOutputSize(srcW,srcH){
   srcW=+srcW||1280; srcH=+srcH||720;
   var aspect=dubAspectVal();
   if(aspect==="original"){
-    var scale=Math.min(1,1920/Math.max(srcW,srcH));
+    var scale=Math.min(1,dubQualityCap()/Math.max(srcW,srcH));
     return{W:dubEven(srcW*scale),H:dubEven(srcH*scale),aspect:aspect};
   }
   var base=DUB_ASPECT_BASE[aspect];
   /* Cap at the standard size, but do not upscale a small source's
      long edge (e.g. 1280x720 -> 9:16 exports 720x1280, not 1080x1920). */
-  var k=Math.min(1,Math.max(srcW,srcH)/Math.max(base[0],base[1]));
+  var k=Math.min(1,Math.max(srcW,srcH)/Math.max(base[0],base[1]),dubQualityCap()/Math.max(base[0],base[1]));
   return{W:dubEven(base[0]*k),H:dubEven(base[1]*k),aspect:aspect};
 }
 function dubFitRect(srcW,srcH,W,H,cover){
@@ -3677,6 +3686,9 @@ function dubFmtUI(){
   if(v&&v.videoWidth&&v.videoHeight){
     var sz=dubOutputSize(v.videoWidth,v.videoHeight);
     sizeTxt=" "+sz.W+"×"+sz.H;
+    if(v.duration>0){var estDur=v.duration/((typeof dubFx!=="undefined"&&dubFx.speed)||1);
+      var estMB=(dubWcBitrate(sz.W,sz.H,estDur)+128000)*estDur/8/1048576;
+      sizeTxt+=" · ခန့်မှန်း ~"+Math.round(estMB)+" MB"}
   }else if(aspect!=="original"){
     var base=DUB_ASPECT_BASE[aspect];
     sizeTxt=" အများဆုံး "+base[0]+"×"+base[1];
@@ -5029,19 +5041,19 @@ window.__dubFx={state:function(){return dubFx},set:dubFxSet,filter:dubFxFilterSt
    available we encode avc1+mp4a ourselves and mux a plain MP4 with moov
    before mdat (faststart). Otherwise dubExport falls back to MediaRecorder. */
 var dubWcState="unknown", dubWcProbing=false, dubWcCache={};
-function dubWcBitrate(W,H){return Math.max(2500000,Math.min(12000000,Math.round(W*H*30*0.12)))}
-async function dubWcProbe(W,H,sampleRate){
+function dubWcBitrate(W,H,durSec){var base=Math.max(800000,Math.min(12000000,Math.round(W*H*30*0.12)));if(durSec>0){var cap=Math.floor(700*1048576*8/durSec)-128000;if(cap<base)return Math.max(800000,cap)}return base}
+async function dubWcProbe(W,H,sampleRate,durSec){
   if(!window.VideoEncoder||!window.AudioEncoder||!window.VideoFrame||!window.AudioData){
     dubWcState="no"; return null;
   }
-  var key=W+"x"+H+"@"+sampleRate;
+  var key=W+"x"+H+"@"+sampleRate+"@"+dubWcBitrate(W,H,durSec);
   if(dubWcCache[key]!==undefined)return dubWcCache[key];
   var codecs=["avc1.64002a","avc1.640028","avc1.64001f","avc1.4d4028","avc1.42001f"];
   var vcfg=null;
   for(var i=0;i<codecs.length&&!vcfg;i++){
-    var tries=[{codec:codecs[i],width:W,height:H,bitrate:dubWcBitrate(W,H),framerate:30,
+    var tries=[{codec:codecs[i],width:W,height:H,bitrate:dubWcBitrate(W,H,durSec),framerate:30,
       avc:{format:"avc"},hardwareAcceleration:"prefer-hardware",latencyMode:"quality"},
-      {codec:codecs[i],width:W,height:H,bitrate:dubWcBitrate(W,H),framerate:30,
+      {codec:codecs[i],width:W,height:H,bitrate:dubWcBitrate(W,H,durSec),framerate:30,
       avc:{format:"avc"},latencyMode:"quality"}];
     for(var j=0;j<tries.length;j++){
       try{
@@ -5228,7 +5240,7 @@ function dubMp4Mux(W,H,sampleRate,vSamples,aSamples,avcC,asc){
   parts.push(dubMp4U32(mdatLen)); parts.push(dubMp4Str("mdat"));
   for(i=0;i<vSamples.length;i++)parts.push(vSamples[i].data);
   for(i=0;i<aSamples.length;i++)parts.push(aSamples[i].data);
-  return new Blob([dubMp4Bytes(parts)],{type:"video/mp4"});
+  return new Blob(parts,{type:"video/mp4"});
 }
 function dubWcStart(cfg,W,H,actx,mixGain){
   var vSamples=[],aSamples=[],avcC=null,asc=null,err=null,closed=false;
@@ -5351,7 +5363,7 @@ async function dubExport(){
     origSrc.connect(eqHp); eqHp.connect(eqLp); eqLp.connect(eqBass);
     eqBass.connect(eqTreb); eqTreb.connect(duckGain); duckGain.connect(mixGain);
     var fmt=dubFmtUI(), mime=fmt.mime;
-    var wcCfg=await dubWcProbe(W,H,actx.sampleRate);
+    var wcCfg=await dubWcProbe(W,H,actx.sampleRate,(vid.duration||0)/((typeof dubFx!=="undefined"&&dubFx.speed)||1));
     var recMime, ext, parts=[], stopped=null;
     if(wcCfg){
       wc=dubWcStart(wcCfg,W,H,actx,mixGain);
@@ -5360,7 +5372,7 @@ async function dubExport(){
       var stream=new MediaStream();
       canvas.captureStream(30).getVideoTracks().forEach(function(t){stream.addTrack(t)});
       dest.stream.getAudioTracks().forEach(function(t){stream.addTrack(t)});
-      rec=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:6000000}:undefined);
+      rec=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:dubWcBitrate(W,H,(vid.duration||0)/((typeof dubFx!=="undefined"&&dubFx.speed)||1))}:undefined);
       recMime=(rec.mimeType||mime||"video/webm").split(";")[0];
       ext=recMime.indexOf("mp4")>=0?"mp4":"webm";
       rec.ondataavailable=function(e){if(e.data&&e.data.size)parts.push(e.data)};
@@ -6100,6 +6112,13 @@ window.__dubSetStep=dubSetStep;
   $("dubAspect").addEventListener("change",function(){
     dubLsSet("mt_dub_aspect",dubAspectVal()); dubAspectUI();
   });
+  var savedQuality=dubLsGet("mt_dub_quality");
+  if(savedQuality&&$("dubQuality").querySelector('option[value="'+savedQuality+'"]'))
+    $("dubQuality").value=savedQuality;
+  $("dubQuality").addEventListener("change",function(){
+    dubLsSet("mt_dub_quality",dubQualityVal()); dubAspectUI();
+    if(typeof dubSaveSoon==="function")dubSaveSoon();
+  });
   $("dubFillMode").addEventListener("change",function(){
     dubLsSet("mt_dub_fill",dubFillVal()); dubAspectUI();
   });
@@ -6184,7 +6203,7 @@ window.__dubSetStep=dubSetStep;
 
 /* ---- autosave project (IndexedDB): refresh must not lose work ---- */
 var dubSaveTimer=null,dubSaving=false,dubSaveQueued=false,dubRestoring=false,dubSaveWarned=false,dubHasProject=false;
-var DUB_SET_IDS=["dubEngine","dubSrcLang","dubAspect","dubFillMode","dubProv","dubSlotA","dubSlotB","dubVoiceSpeed","dubRate","dubDuck","dubBurnSub","dubFontFamily","dubFontSize","dubFontColor","dubFontBold","dubOutlineOn","dubOutlineColor","dubOutlineWidth"];
+var DUB_SET_IDS=["dubEngine","dubSrcLang","dubAspect","dubQuality","dubFillMode","dubProv","dubSlotA","dubSlotB","dubVoiceSpeed","dubRate","dubDuck","dubBurnSub","dubFontFamily","dubFontSize","dubFontColor","dubFontBold","dubOutlineOn","dubOutlineColor","dubOutlineWidth"];
 function dubSaveStatus(txt){var el=$("dubSaveStatus");if(el)el.textContent=txt||""}
 function dubProjNameUpdate(){
   var el=$("dubProjName"); if(!el)return;
