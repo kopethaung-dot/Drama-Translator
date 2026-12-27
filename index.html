@@ -38,6 +38,7 @@
   #recentProjectList .recentThumb,#recentProjectList .recentIcon{width:56px;height:38px}
   #recentProjectList .qitem .sp{flex-basis:150px}
 }
+.dubQBtns{display:flex;gap:8px}.dubQBtns button{flex:1;padding:10px 4px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:inherit;font:inherit;font-weight:700;cursor:pointer;line-height:1.25}.dubQBtns button small{font-weight:400;opacity:.65;font-size:11px}.dubQBtns button.on{background:#E9B44C;color:#111318;border-color:#E9B44C}.dubQBtns button.on small{opacity:.75}
 </style>
 <style>:root{color-scheme:light;--bg:#faf8f2;--bg-solid:#faf8f2;--surface:#ffffff;--surface2:#f0ebdd;--ink:#17191d;--mut:#6f6a5c;--line:rgba(23,25,29,.14);--acc:#e9b44c;--acc-dark:#d9a53b;--acc-soft:rgba(233,180,76,.22);--acc-ink:#17191d;--blue:#a96f0e;--ok:#12805c;--warn-bg:rgba(253,244,224,.85);--warn-line:#e3c078;--warn-ink:#7a5410;--err:#c81e1e;--shadow:0 1px 2px rgba(23,25,29,.08);--grad:linear-gradient(135deg,#c98a1b 0%,#e9b44c 100%);--grad-hover:linear-gradient(135deg,#a96f0e 0%,#d9a53b 100%);--brand:#a96f0e;--glass-brd:rgba(255,255,255,.6)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#111318;--bg-solid:#111318;--surface:#1a1d24;--surface2:#23262f;--ink:#f5f1e6;--mut:#b8b2a2;--line:rgba(255,255,255,.14);--acc:#e9b44c;--acc-dark:#d9a53b;--acc-soft:rgba(233,180,76,.18);--acc-ink:#17191d;--blue:#e9b44c;--ok:#3fd9a4;--warn-bg:rgba(44,33,16,.82);--warn-line:#6b4a1f;--warn-ink:#f0c674;--err:#ff8a8a;--shadow:0 1px 2px rgba(0,0,0,.4);--grad:linear-gradient(135deg,#c98a1b 0%,#e9b44c 100%);--grad-hover:linear-gradient(135deg,#a96f0e 0%,#d9a53b 100%);--brand:#e9b44c;--glass-brd:rgba(255,255,255,.16)}}:root[data-theme=dark]{color-scheme:dark;--bg:#111318;--bg-solid:#111318;--surface:#1a1d24;--surface2:#23262f;--ink:#f5f1e6;--mut:#b8b2a2;--line:rgba(255,255,255,.14);--acc:#e9b44c;--acc-dark:#d9a53b;--acc-soft:rgba(233,180,76,.18);--acc-ink:#17191d;--blue:#e9b44c;--ok:#3fd9a4;--warn-bg:rgba(44,33,16,.82);--warn-line:#6b4a1f;--warn-ink:#f0c674;--err:#ff8a8a;--shadow:0 1px 2px rgba(0,0,0,.4);--grad:linear-gradient(135deg,#c98a1b 0%,#e9b44c 100%);--grad-hover:linear-gradient(135deg,#a96f0e 0%,#d9a53b 100%);--brand:#e9b44c;--glass-brd:rgba(255,255,255,.16)}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font-family:A Test,Pyidaungsu,Noto Sans Myanmar,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;font-size:16px;line-height:1.6;font-variant-numeric:tabular-nums}.wrap{max-width:1020px;margin:0 auto;padding:22px 16px 72px}h1{font-size:clamp(22px,4.5vw,30px);line-height:1.35;margin:0;font-weight:800}h2{font-size:17px;margin:0 0 12px;font-weight:700;line-height:1.5}button{font-family:inherit}:focus-visible{outline:2px solid var(--blue);outline-offset:2px}.hidden{display:none!important}.modebar{display:flex;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px;margin-top:20px}.modebar button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border:0;background:transparent;color:var(--mut);padding:11px 8px;border-radius:9px;font-size:15px;font-weight:700;cursor:pointer;line-height:1.4}.modebar button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}.modebar svg{flex:none}.modeShort{display:none}.tabbar{display:flex;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:4px;gap:4px;margin-top:18px;flex-wrap:wrap}.tabbar button{flex:1 1 108px;border:0;background:transparent;color:var(--mut);padding:11px 6px;border-radius:9px;font-size:15px;font-weight:700;cursor:pointer;line-height:1.45;display:flex;align-items:center;justify-content:center;gap:7px}.tabbar button svg{flex:none;width:20px;height:20px}.tabbar button[aria-pressed=true]{background:var(--acc);color:var(--acc-ink);box-shadow:var(--shadow)}@keyframes tabPop{0%{transform:scale(.82)}55%{transform:scale(1.09)}to{transform:scale(1)}}.tabbar button[aria-pressed=true]{animation:tabPop .35s ease}.tabbar button:active{transform:scale(.93)}#tabMore{display:none}#moreSheet button{display:flex;align-items:center;gap:12px;width:100%;padding:13px 12px;border:0;background:transparent;color:var(--ink);font-size:15px;font-weight:700;border-radius:10px;text-align:left;cursor:pointer;line-height:1.4}#moreSheet button svg{flex:none;width:20px;height:20px}#moreSheet button[aria-pressed=true]{background:var(--acc);color:var(--acc-ink)}.settingsBox{margin-top:16px;border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:var(--surface2)}.settingsBox>summary{font-size:15px;font-weight:700;cursor:pointer;line-height:1.5}.settingsBox .adv{margin-top:12px}@media(prefers-reduced-motion:reduce){.tabbar button[aria-pressed=true]{animation:none}}@media(max-width:640px){.wrap{padding:14px 16px 112px}.tabbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;margin-top:0;flex-wrap:nowrap;border-radius:14px;padding:6px;box-shadow:0 4px 16px rgba(0,0,0,.28)}.tabbar button{flex:1 1 0;min-width:0;padding:8px 2px 7px;flex-direction:column;gap:3px}.tabbar button svg{width:20px;height:20px}#toast{bottom:calc(86px + env(safe-area-inset-bottom))}.tabbar .tabLabel{display:block;font-size:10px;font-weight:600;line-height:1.2;white-space:nowrap}body{background:var(--bg-solid)}h1{font-size:18px;line-height:1.35}h2{font-size:16px}.card{border-radius:10px;padding:16px;margin-top:12px}.modebar{margin-top:14px}.modebar .modeFull{display:none}.modebar .modeShort{display:inline}.modebar button{white-space:nowrap}.drop{padding:18px 14px}.drop svg{width:30px;height:30px}#srtAlreadyMyRow span{font-size:13px;line-height:1.6}.burngrid{grid-template-columns:1fr}#tabMore{display:flex}#moreSheet:not(.hidden){display:block;position:fixed;left:10px;right:10px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:61;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 10px 30px #00000073}#moreBackdrop:not(.hidden){display:block;position:fixed;inset:0;z-index:59;background:#0000004d}}.resultgrid.solo{grid-template-columns:1fr}.rulesbox{background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:12px;line-height:1.65;overflow:auto;white-space:pre-wrap;word-break:break-word;margin:10px 0 4px}#cardProjects summary{font-size:13.5px;color:var(--mut);cursor:pointer;line-height:1.6;font-weight:600}.enginebar{display:flex;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:3px;gap:3px}.enginebar button{flex:1;border:0;background:transparent;color:var(--mut);padding:9px 6px;border-radius:7px;font-size:13.5px;font-weight:700;cursor:pointer;line-height:1.45}.enginebar button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}.hint a{color:var(--blue)}.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:14px;box-shadow:none}.drop{border:2px dashed var(--line);border-radius:12px;padding:30px 16px;text-align:center;cursor:pointer;transition:border-color .15s,background .15s}.drop:hover,.drop.over{border-color:var(--acc);background:var(--acc-soft)}.drop svg{color:var(--mut)}.drop .t{font-weight:700;margin-top:8px;line-height:1.6}.drop .s{color:var(--mut);font-size:13px;margin-top:4px;line-height:1.7}.filemeta{margin-top:10px;color:var(--mut);font-size:13px;line-height:1.7;word-break:break-all}.filemeta b{color:var(--ink)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.grid2{grid-template-columns:1fr}}label.f{display:block;font-size:13px;color:var(--mut);margin-bottom:6px;font-weight:600}select,input[type=number],input[type=text],input[type=password]{width:100%;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px;font-size:15px;font-family:inherit;min-height:46px}
 .keyWrap{position:relative;display:block}
@@ -1491,7 +1492,12 @@
       </select>
     </div><div class="full">
       <label class="f" for="dubQuality">Export အရည်အသွေး (Quality)</label>
-      <select id="dubQuality">
+      <div class="dubQBtns" id="dubQBtns">
+        <button type="button" data-q="original">မူရင်းအရွယ်<br><small>အများဆုံး 1080p</small></button>
+        <button type="button" data-q="720p">720p<br><small>ဖိုင်သေး · အရှည်အတွက်</small></button>
+        <button type="button" data-q="480p">480p<br><small>အသေးဆုံး</small></button>
+      </div>
+      <select id="dubQuality" style="display:none" aria-hidden="true" tabindex="-1">
         <option value="original" selected="">မူရင်းအရွယ် (အများဆုံး 1080p)</option>
         <option value="720p">720p — ဖိုင်သေး၊ အရှည်ဗီဒီယိုအတွက်</option>
         <option value="480p">480p — အသေးဆုံး</option>
@@ -3608,12 +3614,12 @@ function dubFitRect(srcW,srcH,W,H,cover){
   var dw=srcW*k,dh=srcH*k;
   return{x:(W-dw)/2,y:(H-dh)/2,w:dw,h:dh};
 }
-function dubDrawFrame(cx,vid,W,H){
+function dubDrawFrame(cx,vid,W,H,srcCv){
   var fullW=vid.videoWidth||W,fullH=vid.videoHeight||H;
   var cr=(typeof dubFxCropRect==="function")?dubFxCropRect(fullW,fullH):{x:0,y:0,w:fullW,h:fullH};
   var srcW=cr.w,srcH=cr.h;
   var fxF=(typeof dubFxFilterStr==="function")?dubFxFilterStr():"none";
-  function drawVid(dx,dy,dw,dh){cx.drawImage(vid,cr.x,cr.y,cr.w,cr.h,dx,dy,dw,dh)}
+  function drawVid(dx,dy,dw,dh){cx.drawImage(srcCv||vid,cr.x,cr.y,cr.w,cr.h,dx,dy,dw,dh)}
   if(dubAspectVal()==="original"){
     cx.save(); try{cx.filter=fxF}catch(e){}
     drawVid(0,0,W,H);
@@ -3657,6 +3663,7 @@ function dubBgSync(){
   }catch(e){}
 }
 function dubAspectUI(){
+  if(window.dubQualityBtnSync)window.dubQualityBtnSync();
   var stage=$("dubStage"),v=$("dubVideo"),fill=$("dubFillMode");
   if(!stage||!v)return;
   var aspect=dubAspectVal(),mode=dubFillVal(),ratio=DUB_ASPECTS[aspect];
@@ -5326,6 +5333,313 @@ function dubWcStart(cfg,W,H,actx,mixGain){
 }
 
 window.__mtMp4={probe:dubWcProbe,start:dubWcStart,mux:dubMp4Mux};
+/* ---- Fast export: decode frames (Mediabunny CanvasSink) + offline audio
+   mix in 10s windows, encode with WebCodecs as fast as the hardware allows.
+   Constant 30fps grid with exact timestamps; encoder backpressure waits
+   instead of dropping frames, so output never judders. Any failure throws
+   and dubExport() falls back to the realtime path. ---- */
+function dubFastSleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+async function dubFastWaitQueue(enc,max){
+  while(enc.encodeQueueSize>max){
+    if(dubExportCancel)throw new Error("CANCELLED");
+    await dubFastSleep(4);
+  }
+}
+async function dubFastExport(){
+  if(!(window.VideoEncoder&&window.AudioEncoder&&window.VideoFrame&&window.AudioData))
+    throw new Error("NO_WEBCODECS");
+  if(typeof mtLoadMbCore!=="function")throw new Error("NO_MEDIABUNNY");
+  dubProg(3,1,"Fast export စမ်းနေပါတယ်…");
+  var MB=await mtLoadMbCore();
+  if(!MB||!MB.Input||!MB.BlobSource||!MB.CanvasSink||!MB.AudioBufferSink)
+    throw new Error("NO_MEDIABUNNY");
+  /* source metadata from a temp video element (same as realtime) */
+  var metaUrl=URL.createObjectURL(dubFile);
+  var metaVid=document.createElement("video");
+  metaVid.src=metaUrl; metaVid.playsInline=true; metaVid.preload="metadata";
+  var srcW,srcH,srcDur;
+  try{
+    await new Promise(function(res,rej){
+      metaVid.onloadedmetadata=res;
+      metaVid.onerror=function(){rej(new Error("ဗီဒီယို ဖတ်မရပါဘူး"))};
+    });
+    srcW=metaVid.videoWidth||1280; srcH=metaVid.videoHeight||720;
+    srcDur=metaVid.duration||0;
+  }finally{URL.revokeObjectURL(metaUrl)}
+  if(!srcDur||!isFinite(srcDur))throw new Error("NO_DURATION");
+  var outSize=dubOutputSize(srcW,srcH),W=outSize.W,H=outSize.H;
+  var speed=(typeof dubFx!=="undefined"&&dubFx.speed)||1;
+  var introDur=dubFxIntroDur(),outroDur=dubFxOutroDur();
+  var totalOut=introDur+srcDur/speed+outroDur;
+  var cfg=await dubWcProbe(W,H,48000,totalOut);
+  if(!cfg)throw new Error("NO_H264");
+  var input=new MB.Input({source:new MB.BlobSource(dubFile),formats:MB.ALL_FORMATS});
+  var vEnc=null,aEnc=null;
+  try{
+    var vTrack=await input.getPrimaryVideoTrack();
+    if(!vTrack||!(await vTrack.canDecode()))throw new Error("NO_VIDEO_DECODE");
+    var aTrack=null;
+    try{aTrack=await input.getPrimaryAudioTrack()}catch(e){aTrack=null}
+    if(aTrack&&!(await aTrack.canDecode()))aTrack=null;
+    /* decode size: source aspect, long edge capped at 1920 like realtime */
+    var dispW=vTrack.displayWidth||srcW,dispH=vTrack.displayHeight||srcH;
+    var sinkScale=Math.min(1,1920/Math.max(dispW,dispH));
+    var sinkW=Math.max(2,Math.round(dispW*sinkScale/2)*2);
+    var sinkH=Math.max(2,Math.round(dispH*sinkScale/2)*2);
+    var sink=new MB.CanvasSink(vTrack,{width:sinkW,height:sinkH,fit:"fill"});
+    var frameIter=sink.canvases();
+    var first=await frameIter.next();
+    if(first.done||!first.value||!first.value.canvas)throw new Error("NO_FRAMES");
+    var vTs0=first.value.timestamp||0;
+    var frameCv=document.createElement("canvas");
+    frameCv.width=sinkW; frameCv.height=sinkH;
+    var frameCx=frameCv.getContext("2d");
+    var curTs=0,pending=first.value,iterDone=false;
+    function copyPending(){
+      frameCx.drawImage(pending.canvas,0,0,sinkW,sinkH);
+      curTs=(pending.timestamp||0)-vTs0;
+    }
+    copyPending();
+    async function advanceFrame(srcT){
+      var EPS=0.001; /* 1ms tolerance so 30fps source maps 1:1 to the grid */
+      if(pending&&pending._rel!=null&&pending._rel<=srcT+EPS){copyPending();pending._rel=null}
+      while(!iterDone&&!(pending&&pending._rel!=null)){
+        var nxt=await frameIter.next();
+        if(nxt.done||!nxt.value){iterDone=true;break}
+        var rel=(nxt.value.timestamp||0)-vTs0;
+        if(rel>srcT+EPS){pending=nxt.value;pending._rel=rel;break}
+        pending=nxt.value;copyPending();
+        if(dubExportCancel)throw new Error("CANCELLED");
+      }
+    }
+    /* BGM decode up front (failure -> realtime fallback, like requirement) */
+    var bgmBuf=null;
+    if(typeof dubBgmFile!=="undefined"&&dubBgmFile){
+      var AC0=window.AudioContext||window.webkitAudioContext;
+      var tmpCtx=new AC0();
+      try{bgmBuf=await tmpCtx.decodeAudioData(await dubBgmFile.arrayBuffer())}
+      finally{try{tmpCtx.close()}catch(e){}}
+      if(!bgmBuf||!bgmBuf.duration)throw new Error("BGM_DECODE");
+    }
+    await dubOvEnsureImg();
+    try{await dubStickerEnsureImgs()}catch(e){}
+    var burn=$("dubBurnSub").value==="1";
+    if((burn||dubOv.texts.length)&&document.fonts&&document.fonts.load){
+      var fc=dubFontCfg();
+      try{await document.fonts.load((fc.bold?"700 ":"400 ")+dubFontPx(fc.size,W)+"px "+dubFontFamilyCss(fc.family))}catch(e){}
+    }
+    /* encoders + sample collection (same muxer as realtime) */
+    var vSamples=[],aSamples=[],avcC=null,asc=null,encErr=null;
+    vEnc=new VideoEncoder({
+      output:function(chunk,meta){
+        var buf=new Uint8Array(chunk.byteLength);chunk.copyTo(buf);
+        if(meta&&meta.decoderConfig&&meta.decoderConfig.description)
+          avcC=new Uint8Array(meta.decoderConfig.description);
+        vSamples.push({data:buf,ts:chunk.timestamp,dur:chunk.duration,key:chunk.type==="key"});
+      },
+      error:function(e){encErr=e}
+    });
+    vEnc.configure(cfg.v);
+    aEnc=new AudioEncoder({
+      output:function(chunk,meta){
+        var buf=new Uint8Array(chunk.byteLength);chunk.copyTo(buf);
+        if(meta&&meta.decoderConfig&&meta.decoderConfig.description)
+          asc=new Uint8Array(meta.decoderConfig.description);
+        aSamples.push({data:buf,ts:chunk.timestamp,dur:chunk.duration,key:true});
+      },
+      error:function(e){encErr=e}
+    });
+    aEnc.configure(cfg.a);
+    var startMs=Date.now();
+    if(typeof keepAwake==="function")keepAwake(true);
+    try{
+      /* ---------- audio: offline mix in 10s windows ---------- */
+      var duckGainVal=(($("dubDuck").value||0)/100)*(((typeof dubFx!=="undefined"&&dubFx.origVol)||100)/100);
+      var dubList=[];
+      dubSegs.forEach(function(s,i){
+        if(!s.pcm)return;
+        var fit=dubFit(i);if(!fit)return;
+        var rate=fit.speed*speed;
+        var startOut=introDur+s.start/speed;
+        var playDur=(s.pcm.length/16e3)/rate;
+        var fadeEnd=(fit.dur/fit.speed>fit.avail+.02)?introDur+(s.start+fit.avail)/speed:0;
+        dubList.push({pcm:s.pcm,rate:rate,startOut:startOut,
+          endOut:Math.min(startOut+playDur,fadeEnd||startOut+playDur),fadeEnd:fadeEnd});
+      });
+      /* BGM duck envelope events (mirrors realtime automation) */
+      var bgmVol=(dubFx.bgmVol||0)/100;
+      var bgmDuckVol=bgmVol*(1-(dubFx.bgmDuck||0)/100);
+      var bgmEvents=[{t:0,v:bgmVol,ramp:false}];
+      if(bgmBuf)dubSegs.forEach(function(sg){
+        if(!sg.pcm)return;
+        var a=introDur+sg.start/speed,b=introDur+sg.end/speed;
+        bgmEvents.push({t:Math.max(0,a-0.15),v:bgmDuckVol,ramp:true});
+        bgmEvents.push({t:Math.max(0,b-0.1),v:bgmDuckVol,ramp:false});
+        bgmEvents.push({t:b+0.25,v:bgmVol,ramp:true});
+      });
+      bgmEvents.sort(function(x,y){return x.t-y.t});
+      function bgmValueAt(t){
+        var v=bgmVol,prevT=0,prevV=bgmVol;
+        for(var i=0;i<bgmEvents.length;i++){
+          var ev=bgmEvents[i];
+          if(ev.t>t){
+            if(ev.ramp&&ev.t>prevT)v=prevV+(ev.v-prevV)*((t-prevT)/(ev.t-prevT));
+            break;
+          }
+          v=ev.v;prevT=ev.t;prevV=ev.v;
+        }
+        return v;
+      }
+      var aIter=aTrack?new MB.AudioBufferSink(aTrack).buffers():null;
+      var aQueue=[],aDone=!aTrack;
+      async function fillAudioQueue(srcEnd){
+        while(!aDone&&(!aQueue.length||aQueue[aQueue.length-1].end<=srcEnd)){
+          var nxt=await aIter.next();
+          if(nxt.done||!nxt.value){aDone=true;break}
+          var b=nxt.value.buffer,rel=(nxt.value.timestamp||0)-vTs0;
+          aQueue.push({buffer:b,start:rel,end:rel+b.duration});
+          if(dubExportCancel)throw new Error("CANCELLED");
+        }
+      }
+      var WIN=10;
+      for(var w0=0;w0<totalOut;w0+=WIN){
+        if(dubExportCancel)throw new Error("CANCELLED");
+        if(encErr)throw encErr;
+        var w1=Math.min(totalOut,w0+WIN),winDur=w1-w0;
+        var oc=new OfflineAudioContext(2,Math.max(1,Math.round(winDur*48000)),48000);
+        /* original audio through the same EQ + duck chain as realtime */
+        var srcStart=(w0-introDur)*speed,srcEnd=(w1-introDur)*speed;
+        if(aTrack&&srcEnd>0&&srcStart<srcDur){
+          await fillAudioQueue(srcEnd);
+          while(aQueue.length&&aQueue[0].end<=srcStart)aQueue.shift();
+          var eqHp=oc.createBiquadFilter();eqHp.type="highpass";eqHp.frequency.value=dubFx.noise?120:10;
+          var eqLp=oc.createBiquadFilter();eqLp.type="lowpass";eqLp.frequency.value=dubFx.noise?7500:20000;
+          var eqBass=oc.createBiquadFilter();eqBass.type="lowshelf";eqBass.frequency.value=200;eqBass.gain.value=dubFx.bass||0;
+          var eqTreb=oc.createBiquadFilter();eqTreb.type="highshelf";eqTreb.frequency.value=4000;eqTreb.gain.value=dubFx.treble||0;
+          var duck=oc.createGain();duck.gain.value=duckGainVal;
+          eqHp.connect(eqLp);eqLp.connect(eqBass);eqBass.connect(eqTreb);
+          eqTreb.connect(duck);duck.connect(oc.destination);
+          for(var qi=0;qi<aQueue.length;qi++){
+            var q=aQueue[qi];
+            if(q.start>=srcEnd)break;
+            var os=Math.max(q.start,srcStart,0),oe=Math.min(q.end,srcEnd,srcDur);
+            if(oe<=os)continue;
+            var osrc=oc.createBufferSource();osrc.buffer=q.buffer;
+            osrc.playbackRate.value=speed;
+            osrc.connect(eqHp);
+            var when=introDur+os/speed-w0;
+            osrc.start(Math.max(0,when),os-q.start);
+            osrc.stop(Math.max(0,introDur+oe/speed-w0));
+          }
+        }
+        /* dub voice segments overlapping this window */
+        for(var di=0;di<dubList.length;di++){
+          var d=dubList[di];
+          if(d.endOut<=w0||d.startOut>=w1)continue;
+          var dbuf=oc.createBuffer(1,d.pcm.length,16e3);
+          dbuf.copyToChannel(d.pcm,0);
+          var dsrc=oc.createBufferSource();dsrc.buffer=dbuf;
+          dsrc.playbackRate.value=d.rate;
+          var dg=oc.createGain();dsrc.connect(dg);dg.connect(oc.destination);
+          if(d.fadeEnd){
+            var fadeStart=Math.max(d.startOut,d.fadeEnd-0.08/speed);
+            dg.gain.setValueAtTime(d.fadeEnd<=w0?0:(w0<=fadeStart?1:Math.max(0,(d.fadeEnd-w0)/(d.fadeEnd-fadeStart))),0);
+            if(fadeStart>w0&&fadeStart<w1)dg.gain.setValueAtTime(1,fadeStart-w0);
+            if(d.fadeEnd>w0&&d.fadeEnd<w1)dg.gain.linearRampToValueAtTime(0,d.fadeEnd-w0);
+            else if(d.fadeEnd>=w1&&fadeStart<w1)dg.gain.linearRampToValueAtTime(Math.max(0,(d.fadeEnd-w1)/(d.fadeEnd-fadeStart)),winDur);
+          }
+          var dWhen=d.startOut-w0,dOff=0;
+          if(dWhen<0){dOff=-dWhen*d.rate;dWhen=0}
+          if(dOff>=d.pcm.length/16e3)continue;
+          dsrc.start(dWhen,dOff);
+          dsrc.stop(Math.min(w1,d.endOut)-w0);
+        }
+        /* BGM loop + duck envelope */
+        if(bgmBuf){
+          var bsrc=oc.createBufferSource();bsrc.buffer=bgmBuf;bsrc.loop=true;
+          var bg=oc.createGain();bsrc.connect(bg);bg.connect(oc.destination);
+          bg.gain.setValueAtTime(bgmValueAt(w0),0);
+          bgmEvents.forEach(function(ev){
+            if(ev.t>w0&&ev.t<w1){
+              if(ev.ramp)bg.gain.linearRampToValueAtTime(ev.v,ev.t-w0);
+              else bg.gain.setValueAtTime(ev.v,ev.t-w0);
+            }
+          });
+          bsrc.start(0,w0%bgmBuf.duration);
+          bsrc.stop(winDur);
+        }
+        var rendered=await oc.startRendering();
+        var chL=rendered.getChannelData(0);
+        var chR=rendered.numberOfChannels>1?rendered.getChannelData(1):chL;
+        for(var off=0;off<rendered.length;off+=8192){
+          if(encErr)throw encErr;
+          var n=Math.min(8192,rendered.length-off);
+          var data=new Float32Array(n*2);
+          data.set(chL.subarray(off,off+n),0);
+          data.set(chR.subarray(off,off+n),n);
+          var ad=new AudioData({format:"f32-planar",sampleRate:48000,
+            numberOfFrames:n,numberOfChannels:2,
+            timestamp:Math.round((w0+off/48000)*1000000),data:data});
+          aEnc.encode(ad);ad.close();
+          await dubFastWaitQueue(aEnc,24);
+        }
+        dubProg(3,2+(w1/totalOut)*13,
+          "Fast export — အသံ mix လုပ်နေပါတယ်… "+Math.round(w1/totalOut*100)+"%");
+      }
+      /* ---------- video: constant 30fps grid, backpressure, no drops ---------- */
+      var canvas=document.createElement("canvas");canvas.width=W;canvas.height=H;
+      var cx=canvas.getContext("2d");
+      var fakeVid={videoWidth:sinkW,videoHeight:sinkH};
+      var totalFrames=Math.max(1,Math.ceil(totalOut*30));
+      for(var fi=0;fi<totalFrames;fi++){
+        if(dubExportCancel)throw new Error("CANCELLED");
+        if(encErr)throw encErr;
+        var outT=fi/30;
+        if(outT<introDur){
+          dubFxDrawCard(cx,W,H,dubFx.introText);
+        }else if(outT<introDur+srcDur/speed){
+          var srcT=(outT-introDur)*speed;
+          await advanceFrame(srcT);
+          dubDrawFrame(cx,fakeVid,W,H,frameCv);
+          dubDrawBlurs(cx,W,H);
+          if(burn)dubDrawSub(cx,W,H,srcT);
+          dubDrawOverlays(cx,W,H);
+          var fa=dubFxFadeAlpha(srcT,srcDur);
+          if(fa>0){cx.save();cx.fillStyle="rgba(0,0,0,"+fa+")";cx.fillRect(0,0,W,H);cx.restore()}
+        }else{
+          dubFxDrawCard(cx,W,H,dubFx.outroText);
+        }
+        var vf=new VideoFrame(canvas,{timestamp:Math.round(outT*1000000),duration:33333});
+        vEnc.encode(vf,{keyFrame:(fi%60===0)});
+        vf.close();
+        await dubFastWaitQueue(vEnc,8);
+        if(fi%15===0||fi===totalFrames-1){
+          var el=(Date.now()-startMs)/1000;
+          var mult=el>0.5?(outT/el):0;
+          dubProg(3,15+(fi/totalFrames)*83,
+            "Fast export ထုတ်နေပါတယ်… "+Math.round(fi/totalFrames*100)+"% · "+
+            dubFmt(outT)+" / "+dubFmt(totalOut)+
+            (mult>0.2?" · "+mult.toFixed(1)+"x မြန်တယ်":"")+" (ဒီ tab ကို ဖွင့်ထားပါ)");
+          await dubFastSleep(0);
+        }
+      }
+      dubProg(3,98,"Fast export — ဖိုင် ပေါင်းနေပါတယ်…");
+      await Promise.race([Promise.all([vEnc.flush(),aEnc.flush()]),
+        dubFastSleep(60000).then(function(){throw new Error("FLUSH_TIMEOUT")})]);
+      if(encErr)throw encErr;
+      if(!vSamples.length||!avcC)throw new Error("MP4 encode မရပါဘူး");
+      aSamples.sort(function(a,b){return a.ts-b.ts});
+      if(!asc)asc=dubMp4Asc(48000,2);
+      return dubMp4Mux(W,H,48000,vSamples,aSamples,avcC,asc);
+    }finally{
+      if(typeof keepAwake==="function")keepAwake(false);
+      try{vEnc&&vEnc.close()}catch(e){}
+      try{aEnc&&aEnc.close()}catch(e){}
+    }
+  }finally{
+    try{if(input.dispose)input.dispose()}catch(e){}
+  }
+}
 async function dubExport(){
   if(dubBusy){toast("ခဏစောင့်ပါ — အလုပ်လုပ်နေပါတယ်");return}
   if(!dubFile){toast("အရင် video တင်ပါ");dubExportRefresh();return}
@@ -5337,6 +5651,31 @@ async function dubExport(){
   dubPrevStop(true);
   dubBusy=true; dubExporting=true; dubExportCancel=false;
   $("dubExportBtn").disabled=true; dubShow("dubExportCancel",true); dubShow("dubDownload",false);
+  try{
+    var fastBlob=await dubFastExport();
+    if(fastBlob&&fastBlob.size){
+      var fastName=(dubFile.name||"video").replace(/\.[^.]+$/,"")+"-burmese-dub.mp4";
+      var fa2=$("dubDownload");
+      fa2.href=URL.createObjectURL(fastBlob); fa2.download=fastName;
+      fa2.textContent="⬇️ "+fastName+" ("+(fastBlob.size/1048576).toFixed(1)+" MB) ဒေါင်းလုဒ်";
+      dubShow("dubDownload",true);
+      dubProg(3,100,"ပြီးပါပြီ (MP4 · Fast export) — အောက်က ခလုတ်နဲ့ ဒေါင်းလုဒ် လုပ်ပါ။");
+      dubBusy=false; dubExporting=false; $("dubExportBtn").disabled=false;
+      dubShow("dubExportCancel",false); dubExportRefresh();
+      return;
+    }
+    throw new Error("FAST_EMPTY");
+  }catch(fe){
+    if(dubExportCancel){
+      dubProg(3,0,"ရပ်လိုက်ပါပြီ — ဖိုင် မထုတ်တော့ဘူး");
+      dubBusy=false; dubExporting=false; $("dubExportBtn").disabled=false;
+      dubShow("dubExportCancel",false); dubExportRefresh();
+      return;
+    }
+    console.error("fast export failed, realtime fallback",fe);
+    toast("Fast export မရလို့ ပုံမှန်နည်းနဲ့ ထုတ်မယ်");
+    dubProg(3,2,"Fast export မရလို့ ပုံမှန်နည်းနဲ့ ထုတ်နေပါတယ်…");
+  }
   var url=URL.createObjectURL(dubFile), vid=document.createElement("video");
   vid.src=url; vid.playsInline=true; vid.preload="auto";
   var actx=null, rec=null, raf=0, wc=null, mixGain=null;
@@ -6115,10 +6454,17 @@ window.__dubSetStep=dubSetStep;
   var savedQuality=dubLsGet("mt_dub_quality");
   if(savedQuality&&$("dubQuality").querySelector('option[value="'+savedQuality+'"]'))
     $("dubQuality").value=savedQuality;
+  function dubQualityBtnSync(){var q=dubQualityVal();document.querySelectorAll("#dubQBtns button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-q")===q)})}
+  window.dubQualityBtnSync=dubQualityBtnSync;
+  document.querySelectorAll("#dubQBtns button").forEach(function(b){b.addEventListener("click",function(){
+    $("dubQuality").value=b.getAttribute("data-q");
+    $("dubQuality").dispatchEvent(new Event("change"));
+  })});
   $("dubQuality").addEventListener("change",function(){
-    dubLsSet("mt_dub_quality",dubQualityVal()); dubAspectUI();
+    dubLsSet("mt_dub_quality",dubQualityVal()); dubAspectUI(); dubQualityBtnSync();
     if(typeof dubSaveSoon==="function")dubSaveSoon();
   });
+  dubQualityBtnSync();
   $("dubFillMode").addEventListener("change",function(){
     dubLsSet("mt_dub_fill",dubFillVal()); dubAspectUI();
   });
