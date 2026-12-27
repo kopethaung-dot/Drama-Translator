@@ -1432,7 +1432,7 @@
     <video id="dubVideo" controls="" playsinline="" style="width:100%;max-height:52vh;border-radius:10px;background:#000;display:block"></video>
     <div id="dubSubOverlay" tabindex="0" role="button" aria-label="စာတန်း နေရာ — ဖိဆွဲပြီး ရွှေ့ပါ"></div>
     <div id="dubBlurLayer"></div><div id="dubFadeOv"></div><div id="dubOvLayer"></div><div id="dubCardOv"><span id="dubCardOvTxt"></span></div></div>
-  </div><div id="dubStudioTr"><div class="modebar" role="group" aria-label="လုပ်ဆောင်မည့်နည်းလမ်း ရွေးရန်"><button type="button" id="dubModeVideo" aria-pressed="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5"></path></svg><span class="modeFull">ဗီဒီယိုကနေ Dubbing လုပ်မယ်</span><span class="modeShort">ဗီဒီယို</span></button></div><section class="card" id="cardDubbing"><h2>၁ — ဖိုင်ရွေးပါ <span class="dubBuildTag">2026-12-27 · Fast4</span></h2><div class="drop" id="dubDrop" role="button" tabindex="0" aria-label="ဗီဒီယိုဖိုင် ရွေးရန်" style="margin-top:14px">
+  </div><div id="dubStudioTr"><div class="modebar" role="group" aria-label="လုပ်ဆောင်မည့်နည်းလမ်း ရွေးရန်"><button type="button" id="dubModeVideo" aria-pressed="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5"></path></svg><span class="modeFull">ဗီဒီယိုကနေ Dubbing လုပ်မယ်</span><span class="modeShort">ဗီဒီယို</span></button></div><section class="card" id="cardDubbing"><h2>၁ — ဖိုင်ရွေးပါ <span class="dubBuildTag">2026-12-27 · Fast5</span></h2><div class="drop" id="dubDrop" role="button" tabindex="0" aria-label="ဗီဒီယိုဖိုင် ရွေးရန်" style="margin-top:14px">
     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V5m0 0L8 9m4-4 4 4"></path><path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1"></path></svg>
     <div class="t">နှိပ်ပြီး ဖိုင်ရွေးပါ (သို့) ဒီမှာ ဆွဲချလိုက်ပါ</div>
   </div><input type="file" id="dubFile" accept="video/*" class="hidden"><div class="filemeta" id="dubFileName">ဖိုင် မရွေးရသေးပါဘူး</div><div class="grid2"><div><label class="f" for="dubEngine">🎙️ အသံနားထောင်မယ့် Engine</label><select id="dubEngine">
@@ -1551,7 +1551,7 @@
           <option value="1" selected="">ထည့်မယ်</option>
           <option value="0">မထည့်ဘူး</option>
         </select>
-      </div><div class="full"><button type="button" class="btn primary" id="dubPrevBtn" aria-pressed="false" disabled="">▶ Dub အသံနဲ့ နားထောင်မယ်</button><div class="hint" id="dubPrevHint">အဆင့် ၂ မှာ အသံ အရင်ထုတ်ပါ — ပြီးရင် Export မလုပ်ခင် video နဲ့ Dub အသံ တွဲနားထောင်လို့ရမယ်။</div></div></div><div class="hint" id="dubFmtInfo" style="margin-top:10px"></div><div class="hint" id="dubExportState" style="margin-top:6px"></div><button type="button" class="btn primary" id="dubExportBtn">၃။ ဗီဒီယို ထုတ်မယ်</button><div id="dubMbDiag" style="font-size:12px;opacity:.75;margin-top:6px;word-break:break-all"></div><div id="dubProg3" class="hidden" style="margin-top:12px">
+      </div><div class="full"><button type="button" class="btn primary" id="dubPrevBtn" aria-pressed="false" disabled="">▶ Dub အသံနဲ့ နားထောင်မယ်</button><div class="hint" id="dubPrevHint">အဆင့် ၂ မှာ အသံ အရင်ထုတ်ပါ — ပြီးရင် Export မလုပ်ခင် video နဲ့ Dub အသံ တွဲနားထောင်လို့ရမယ်။</div></div></div><div class="hint" id="dubFmtInfo" style="margin-top:10px"></div><div class="hint" id="dubExportState" style="margin-top:6px"></div><button type="button" class="btn primary" id="dubExportBtn">၃။ ဗီဒီယို ထုတ်မယ်</button><div id="dubProg3" class="hidden" style="margin-top:12px">
       <div class="dubBarWrap"><div class="dubBar" id="dubBar3"></div></div>
       <div class="hint" id="dubStatus3" style="margin-top:6px"></div>
       <button type="button" class="btn small danger-ghost hidden" id="dubExportCancel" style="margin-top:8px">ရပ်မယ်</button>
@@ -5348,9 +5348,21 @@ async function dubFastWaitQueue(enc,max){
 async function dubFastExport(){
   if(!(window.VideoEncoder&&window.AudioEncoder&&window.VideoFrame&&window.AudioData))
     throw new Error("NO_WEBCODECS");
-  if(typeof mtLoadMbCore!=="function")throw new Error("NO_MEDIABUNNY type="+(typeof window.Mediabunny)+" err="+(window.__mbErr||"-"));
   dubProg(3,1,"Fast export စမ်းနေပါတယ်…");
-  var MB=await mtLoadMbCore();
+  var MB=(window.Mediabunny&&window.Mediabunny.AudioBufferSink)?window.Mediabunny:null;
+  if(!MB){
+    for(var __ci=0;__ci<2&&!MB;__ci++){
+      try{
+        await new Promise(function(res,rej){
+          var sc=document.createElement("script");
+          sc.src=__ci?"https://cdn.jsdelivr.net/npm/mediabunny@1.65.2/dist/bundles/mediabunny.min.cjs":"https://unpkg.com/mediabunny@1.65.2/dist/bundles/mediabunny.min.cjs";
+          sc.onload=res; sc.onerror=rej; document.head.appendChild(sc);
+          setTimeout(rej,8000);
+        });
+        if(window.Mediabunny&&window.Mediabunny.AudioBufferSink)MB=window.Mediabunny;
+      }catch(e){}
+    }
+  }
   if(!MB||!MB.Input||!MB.BlobSource||!MB.CanvasSink||!MB.AudioBufferSink){
     var M0=window.Mediabunny||{};
     throw new Error("NO_MEDIABUNNY MB="+(!!MB)+" Input="+!!M0.Input+" Blob="+!!M0.BlobSource+" Canvas="+!!M0.CanvasSink+" AudioSink="+!!M0.AudioBufferSink+" keys="+(window.Mediabunny?Object.keys(window.Mediabunny).length:0)+" err="+(window.__mbErr||"-"));
@@ -5677,7 +5689,6 @@ async function dubExport(){
     console.error("fast export failed, realtime fallback",fe);
     var feWhy=(fe&&fe.message)?String(fe.message).slice(0,120):"unknown";
     toast("Fast export မရဘူး ("+feWhy+") — ပုံမှန်နည်းနဲ့ ထုတ်မယ်");
-    try{alert("Fast export မရဘူး\n"+feWhy)}catch(e){}
     dubProg(3,2,"Fast export မရဘူး ("+feWhy+") — ပုံမှန်နည်းနဲ့ ထုတ်နေပါတယ်…");
     if(typeof log==="function")log("Fast export fail: "+feWhy);
   }
@@ -7835,6 +7846,5 @@ if (typeof module === "object" && typeof module.exports === "object") Object.ass
 
 }catch(e){window.__mbErr=String(e&&e.message||e)}
 </script>
-<script>setTimeout(function(){var d=document.getElementById("dubMbDiag");if(d)d.textContent="MB diag: type="+(typeof window.Mediabunny)+" sink="+!!(window.Mediabunny&&window.Mediabunny.AudioBufferSink)+" err="+(window.__mbErr||"-")+" | "+navigator.userAgent},500)</script>
 </body>
 </html>
