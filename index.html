@@ -1432,7 +1432,7 @@
     <video id="dubVideo" controls="" playsinline="" style="width:100%;max-height:52vh;border-radius:10px;background:#000;display:block"></video>
     <div id="dubSubOverlay" tabindex="0" role="button" aria-label="စာတန်း နေရာ — ဖိဆွဲပြီး ရွှေ့ပါ"></div>
     <div id="dubBlurLayer"></div><div id="dubFadeOv"></div><div id="dubOvLayer"></div><div id="dubCardOv"><span id="dubCardOvTxt"></span></div></div>
-  </div><div id="dubStudioTr"><div class="modebar" role="group" aria-label="လုပ်ဆောင်မည့်နည်းလမ်း ရွေးရန်"><button type="button" id="dubModeVideo" aria-pressed="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5"></path></svg><span class="modeFull">ဗီဒီယိုကနေ Dubbing လုပ်မယ်</span><span class="modeShort">ဗီဒီယို</span></button></div><section class="card" id="cardDubbing"><h2>၁ — ဖိုင်ရွေးပါ <span class="dubBuildTag">2026-12-27 · Fast5</span></h2><div class="drop" id="dubDrop" role="button" tabindex="0" aria-label="ဗီဒီယိုဖိုင် ရွေးရန်" style="margin-top:14px">
+  </div><div id="dubStudioTr"><div class="modebar" role="group" aria-label="လုပ်ဆောင်မည့်နည်းလမ်း ရွေးရန်"><button type="button" id="dubModeVideo" aria-pressed="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5"></path></svg><span class="modeFull">ဗီဒီယိုကနေ Dubbing လုပ်မယ်</span><span class="modeShort">ဗီဒီယို</span></button></div><section class="card" id="cardDubbing"><h2>၁ — ဖိုင်ရွေးပါ <span class="dubBuildTag">2026-12-27 · Fast7</span></h2><div class="drop" id="dubDrop" role="button" tabindex="0" aria-label="ဗီဒီယိုဖိုင် ရွေးရန်" style="margin-top:14px">
     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V5m0 0L8 9m4-4 4 4"></path><path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1"></path></svg>
     <div class="t">နှိပ်ပြီး ဖိုင်ရွေးပါ (သို့) ဒီမှာ ဆွဲချလိုက်ပါ</div>
   </div><input type="file" id="dubFile" accept="video/*" class="hidden"><div class="filemeta" id="dubFileName">ဖိုင် မရွေးရသေးပါဘူး</div><div class="grid2"><div><label class="f" for="dubEngine">🎙️ အသံနားထောင်မယ့် Engine</label><select id="dubEngine">
@@ -3519,7 +3519,8 @@ function dubExportRefresh(){
   else if(!ready)st.textContent="Export လုပ်ဖို့ အဆင့် ၂ မှာ မြန်မာအသံ အရင် ထုတ်ပါ။";
   else st.textContent="✅ Export လုပ်လို့ ရပြီ — အသံရပြီး "+ready+" ကြောင်း။";
 }
-function dubProg(n,pct,msg){dubShow("dubProg"+n,true);if(n===1)dubShow("dubCardProg",true);$("dubBar"+n).style.width=Math.max(0,Math.min(100,pct))+"%";if(msg!=null)$("dubStatus"+n).textContent=msg}
+function dubElapsedStr(ms){var sec=Math.max(0,Math.floor(ms/1000));var h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),ss=sec%60;return (h?h+":":"")+String(m).padStart(h?2:1,"0")+":"+String(ss).padStart(2,"0")}
+function dubProg(n,pct,msg){dubShow("dubProg"+n,true);if(n===1)dubShow("dubCardProg",true);$("dubBar"+n).style.width=Math.max(0,Math.min(100,pct))+"%";if(msg!=null){if(n===3&&window.__dubExpStart)msg=msg+" · ကြာချိန် "+dubElapsedStr(Date.now()-window.__dubExpStart);$("dubStatus"+n).textContent=msg}if(n===3&&pct>=100)window.__dubExpStart=0}
 function dubErrText(e){var m=(e&&e.message)?e.message:String(e||"အမှားတစ်ခု ဖြစ်သွားပါတယ်");if(m==="DECODE")return "အသံ decode မရပါဘူး — ဒီ browser မှာ အသံဖိုင် ဖတ်မရတာ ဖြစ်နိုင်ပါတယ်";if(m==="CANCELLED")return "ရပ်လိုက်ပါပြီ";return m}
 
 /* ---- voice speed / subtitle font settings / export format ---- */
@@ -5395,9 +5396,9 @@ async function dubFastExport(){
     var aTrack=null;
     try{aTrack=await input.getPrimaryAudioTrack()}catch(e){aTrack=null}
     if(aTrack&&!(await aTrack.canDecode()))aTrack=null;
-    /* decode size: source aspect, long edge capped at 1920 like realtime */
+    /* decode size: source aspect, long edge capped at output size (faster) */
     var dispW=vTrack.displayWidth||srcW,dispH=vTrack.displayHeight||srcH;
-    var sinkScale=Math.min(1,1920/Math.max(dispW,dispH));
+    var sinkScale=Math.min(1,Math.max(W,H)/Math.max(dispW,dispH));
     var sinkW=Math.max(2,Math.round(dispW*sinkScale/2)*2);
     var sinkH=Math.max(2,Math.round(dispH*sinkScale/2)*2);
     var sink=new MB.CanvasSink(vTrack,{width:sinkW,height:sinkH,fit:"fill"});
@@ -5453,7 +5454,8 @@ async function dubFastExport(){
       },
       error:function(e){encErr=e}
     });
-    vEnc.configure(cfg.v);
+    var fastVcfg=Object.assign({},cfg.v,{latencyMode:"realtime"});
+    try{vEnc.configure(fastVcfg)}catch(e){vEnc.configure(cfg.v)}
     aEnc=new AudioEncoder({
       output:function(chunk,meta){
         var buf=new Uint8Array(chunk.byteLength);chunk.copyTo(buf);
@@ -5605,6 +5607,7 @@ async function dubFastExport(){
       var cx=canvas.getContext("2d");
       var fakeVid={videoWidth:sinkW,videoHeight:sinkH};
       var totalFrames=Math.max(1,Math.ceil(totalOut*30));
+      startMs=Date.now();
       for(var fi=0;fi<totalFrames;fi++){
         if(dubExportCancel)throw new Error("CANCELLED");
         if(encErr)throw encErr;
@@ -5663,6 +5666,7 @@ async function dubExport(){
   if(!(window.VideoEncoder&&window.AudioEncoder)&&(!window.MediaRecorder||!HTMLCanvasElement.prototype.captureStream)){
     dubProg(3,0,"❌ ဒီ browser မှာ ဗီဒီယို ပြန်ထုတ်တာ မရပါဘူး — Chrome / Edge နောက်ဆုံးဗားရှင်းနဲ့ စမ်းကြည့်ပါ");return}
   dubPrevStop(true);
+  window.__dubExpStart=Date.now();
   dubBusy=true; dubExporting=true; dubExportCancel=false;
   $("dubExportBtn").disabled=true; dubShow("dubExportCancel",true); dubShow("dubDownload",false);
   try{
