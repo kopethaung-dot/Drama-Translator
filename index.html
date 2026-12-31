@@ -1398,7 +1398,7 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
     <video id="dubVideo" controls="" playsinline="" style="width:100%;max-height:52vh;border-radius:10px;background:#000;display:block"></video>
     <div id="dubSubOverlay" tabindex="0" role="button" aria-label="စာတန်း နေရာ — ဖိဆွဲပြီး ရွှေ့ပါ"></div>
     <div id="dubBlurLayer"></div><div id="dubFadeOv"></div><div id="dubOvLayer"></div><div id="dubCardOv"><span id="dubCardOvTxt"></span></div></div>
-  </div><div id="dubStudioTr"><div class="modebar" role="group" aria-label="လုပ်ဆောင်မည့်နည်းလမ်း ရွေးရန်"><button type="button" id="dubModeVideo" aria-pressed="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5"></path></svg><span class="modeFull">ဗီဒီယိုကနေ Dubbing လုပ်မယ်</span><span class="modeShort">ဗီဒီယို</span></button></div><section class="card" id="cardDubbing"><h2>၁ — ဖိုင်ရွေးပါ <span class="dubBuildTag">2026-12-28 · Gold6</span></h2><div class="drop" id="dubDrop" role="button" tabindex="0" aria-label="ဗီဒီယိုဖိုင် ရွေးရန်" style="margin-top:14px">
+  </div><div id="dubStudioTr"><div class="modebar" role="group" aria-label="လုပ်ဆောင်မည့်နည်းလမ်း ရွေးရန်"><button type="button" id="dubModeVideo" aria-pressed="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5"></path></svg><span class="modeFull">ဗီဒီယိုကနေ Dubbing လုပ်မယ်</span><span class="modeShort">ဗီဒီယို</span></button></div><section class="card" id="cardDubbing"><h2>၁ — ဖိုင်ရွေးပါ <span class="dubBuildTag">2026-12-31 · Gold11</span></h2><div class="drop" id="dubDrop" role="button" tabindex="0" aria-label="ဗီဒီယိုဖိုင် ရွေးရန်" style="margin-top:14px">
     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V5m0 0L8 9m4-4 4 4"></path><path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1"></path></svg>
     <div class="t">နှိပ်ပြီး ဖိုင်ရွေးပါ (သို့) ဒီမှာ ဆွဲချလိုက်ပါ</div>
   </div><input type="file" id="dubFile" accept="video/*" class="hidden"><div class="filemeta" id="dubFileName">ဖိုင် မရွေးရသေးပါဘူး</div><div class="grid2"><div><label class="f" for="dubEngine">🎙️ အသံနားထောင်မယ့် Engine</label><select id="dubEngine">
@@ -1517,7 +1517,7 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
     <div class="dubBarWrap"><div class="dubBar" id="dubBar2"></div></div>
     <div class="hint" id="dubStatus2" style="margin-top:6px"></div>
     <button type="button" class="btn small danger-ghost hidden" id="dubGenCancel" style="margin-top:8px">ရပ်မယ်</button>
-  </div></section></div><div class="hidden" id="dubPanelVideo"><section class="card" id="dubCardVideo"><h2>ဗီဒီယို ပြင်ဆင်ရန်</h2><div class="empty" id="dubVideoEmpty">ဗီဒီယို မထည့်ရသေးပါဘူး — အောက်က Timeline / Edit tools တွေကို အခုကတည်းက ကြိုပြင်ထားလို့ရတယ်။</div><div id="dubVideoSlot"></div></section><section class="card" id="dubCardTimeline" tabindex="0" aria-label="Dubbing Timeline"><h2>⏱ Timeline — CapCut လို ဖြတ်ညှပ်မယ်</h2><div class="dubTlBar"><div class="ctools" role="toolbar" aria-label="Edit tools"><button type="button" id="dubTlHome" class="ct" aria-label="အစကို သွားမယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14L9 12z"></path><path d="M5 5v14"></path></svg></button><button type="button" id="dubTlPlay" class="ct" aria-label="ဖွင့် / ရပ်">▶</button><button type="button" id="dubTlEnd" class="ct" aria-label="အဆုံးကို သွားမယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14l10-7z"></path><path d="M19 5v14"></path></svg></button><span class="ctsep"></span><button type="button" class="ct" id="dubTlSplit" aria-label="စာတန်း ခွဲမယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"></path></svg></button><span class="ctsep"></span><button type="button" class="ct" id="dubSubPosReset" style="flex:1" aria-label="နေရာ ပြန်ထားမယ် (အောက်ခြေ အလယ်)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg></button><span class="ctsep"></span><button class="ct" id="dubTlTool_ratio" type="button" aria-label="အချိုးအစား (Ratio)" aria-pressed="false" data-dub-tool="ratio"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"></rect><path d="M3 8v8M21 8v8"></path></svg></button><button class="ct" id="dubTlTool_font" type="button" aria-label="ဖောင့်" aria-pressed="false" data-dub-tool="font"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 9 6l5 14M6 15h6M16 20l3-8 2 8M17 18h4"></path></svg></button><button class="ct" id="dubTlTool_size" type="button" aria-label="စာလုံးအရွယ်" aria-pressed="false" data-dub-tool="size"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8 6l5 12M5 14h6M16 18v-8M14 12l2-2 2 2M14 16l2 2 2-2"></path></svg></button><button class="ct" id="dubTlTool_style" type="button" aria-label="စာသား အရောင် / ဘောင်" aria-pressed="false" data-dub-tool="style"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3"></circle></svg></button><button class="ct" id="dubTlTool_audio" type="button" aria-label="အသံ" aria-pressed="false" data-dub-tool="audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path></svg></button><button class="ct" id="dubTlTool_preview" type="button" aria-label="နားထောင်" aria-pressed="false" data-dub-tool="preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"></path></svg></button><button class="ct" id="dubTlTool_logo" type="button" aria-label="Logo ထည့်မယ်" aria-pressed="false" data-dub-tool="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-4.5-4.5L6 21"></path></svg></button><button class="ct" id="dubTlTool_text" type="button" aria-label="စာသား ထည့်မယ်" aria-pressed="false" data-dub-tool="text"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16M9 20h6"></path></svg></button><button class="ct" id="dubTlTool_blur" type="button" aria-label="Blur ဖုံးမယ်" aria-pressed="false" data-dub-tool="blur"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2"></rect><path d="M7 10v4M11 10v4M15 10v4M19 10v4" opacity=".45"></path></svg></button><button class="ct" id="dubTlTool_bgm" type="button" aria-label="BGM ဂီတ" aria-pressed="false" data-dub-tool="bgm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></button><button class="ct" id="dubTlTool_color" type="button" aria-label="အရောင် Filter" aria-pressed="false" data-dub-tool="color"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 1 0 18z"></path></svg></button><button class="ct" id="dubTlTool_speed" type="button" aria-label="Video Speed" aria-pressed="false" data-dub-tool="speed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"></path></svg></button><button class="ct" id="dubTlTool_fade" type="button" aria-label="Fade / Transition" aria-pressed="false" data-dub-tool="fade"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18V6l8 6zM20 6v12l-8-6z" opacity=".7"></path></svg></button><button class="ct" id="dubTlTool_sticker" type="button" aria-label="Sticker" aria-pressed="false" data-dub-tool="sticker"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 14a4.5 4.5 0 0 0 7 0M9 9h.01M15 9h.01"></path></svg></button><button class="ct" id="dubTlTool_eq" type="button" aria-label="အသံ EQ" aria-pressed="false" data-dub-tool="eq"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16M2.5 9h5M9.5 15h5M16.5 7h5"></path></svg></button><button class="ct" id="dubTlTool_crop" type="button" aria-label="Crop / Zoom" aria-pressed="false" data-dub-tool="crop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14"></path></svg></button><button class="ct" id="dubTlTool_card" type="button" aria-label="Intro / Outro" aria-pressed="false" data-dub-tool="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M7 12h10M10 9h4"></path></svg></button><span class="ctsep"></span><button type="button" class="ct" id="dubTlUndoBtn" aria-label="ပြန်လှည့်မယ်" disabled>↩</button><button type="button" class="ct" id="dubTlRedoBtn" aria-label="ရှေ့ပြန်သွားမယ်" disabled>↪</button><span class="ctsp"></span><button type="button" id="dubTlZoomOut" class="ct" aria-label="Zoom ထွက်"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4M8 11h6"></path></svg></button><button type="button" id="dubTlFit" class="ct" aria-label="အပြည့်မြင်မယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path></svg></button><button type="button" id="dubTlZoomIn" class="ct" aria-label="Zoom ဝင်"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4M8 11h6M11 8v6"></path></svg></button><input type="range" id="dubTlZoom" min="4" max="200" step="1" value="40" aria-label="Timeline zoom" class="hidden"></div><button type="button" class="ct" id="dubTlExport" aria-label="Export"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"></path></svg><span>Export</span></button></div><div class="ctsheet hidden" id="dubToolSheet"><div class="hidden" id="dubToolPanel-ratio" data-dub-tool-panel="ratio"></div><div class="hidden" id="dubToolPanel-font" data-dub-tool-panel="font"></div><div class="hidden" id="dubToolPanel-size" data-dub-tool-panel="size"></div><div class="hidden" id="dubToolPanel-style" data-dub-tool-panel="style"></div><div class="hidden" id="dubToolPanel-audio" data-dub-tool-panel="audio"></div><div class="hidden" id="dubToolPanel-preview" data-dub-tool-panel="preview"></div><div class="hidden" id="dubToolPanel-logo" data-dub-tool-panel="logo"><div class="dubOvRow"><button type="button" class="btn small primary" id="dubOvLogoBtn">🖼 Logo ပုံ ရွေးမယ်</button><input type="file" id="dubOvLogoFile" accept="image/*" class="hidden"><button type="button" class="btn small ghost" id="dubOvLogoDel">Logo ဖြုတ်မယ်</button><span id="dubOvLogoState"></span></div><div class="dubOvRow"><label for="dubOvLogoSize">Logo အရွယ်</label><input type="range" id="dubOvLogoSize" min="4" max="60" step="1" value="16"><span id="dubOvLogoSizeVal">16%</span></div><div class="dubOvRow"><label for="dubOvLogoOp">ဖျော့မှု</label><input type="range" id="dubOvLogoOp" min="10" max="100" step="5" value="100"><span id="dubOvLogoOpVal">100%</span></div></div><div class="hidden" id="dubToolPanel-text" data-dub-tool-panel="text"><div class="dubOvRow"><input type="text" id="dubOvTextIn" placeholder="ထည့်ချင်တဲ့ စာသား ရေးပါ"><button type="button" class="btn small primary" id="dubOvTextAdd">＋ စာသား ထည့်မယ်</button></div><div id="dubOvTextList"></div><div class="dubOvRow"><label for="dubOvTextSize">စာလုံးအရွယ်</label><input type="range" id="dubOvTextSize" min="16" max="160" step="2" value="48"><span id="dubOvTextSizeVal">48</span><label for="dubOvTextColor">အရောင်</label><input type="color" id="dubOvTextColor" value="#ffffff"><button type="button" class="btn small ghost" id="dubOvTextDel">ရွေးထားတာ ဖျက်မယ်</button></div></div><div class="hidden" id="dubToolPanel-blur" data-dub-tool-panel="blur"><div class="dubOvRow"><button type="button" class="btn small primary" id="dubOvBlurAdd">＋ Blur ထည့်မယ်</button><button type="button" class="btn small ghost" id="dubOvBlurDel">ရွေးထားတာ ဖျက်မယ်</button></div><div id="dubOvBlurList"></div><div class="dubOvRow"><label for="dubOvBlurW">အကျယ်</label><input type="range" id="dubOvBlurW" min="5" max="100" step="1" value="60"><span id="dubOvBlurWVal">60%</span></div><div class="dubOvRow"><label for="dubOvBlurH">အမြင့်</label><input type="range" id="dubOvBlurH" min="3" max="60" step="1" value="10"><span id="dubOvBlurHVal">10%</span></div><div class="dubOvRow"><label for="dubOvBlurStr">Blur အား</label><input type="range" id="dubOvBlurStr" min="4" max="60" step="2" value="24"><span id="dubOvBlurStrVal">24</span></div></div><div class="hidden" id="dubToolPanel-bgm" data-dub-tool-panel="bgm"><div class="dubOvRow"><button type="button" class="btn small primary" id="dubFxBgmBtn">🎵 BGM ရွေးမယ်</button><input type="file" id="dubFxBgmFile" accept="audio/*" class="hidden"><button type="button" class="btn small ghost" id="dubFxBgmDel">BGM ဖြုတ်မယ်</button><span id="dubFxBgmState">BGM မရှိသေးပါဘူး</span></div><div class="dubOvRow"><label for="dubFxBgmVol">BGM အသံ</label><input type="range" id="dubFxBgmVol" min="0" max="100" step="1" value="30"><span id="dubFxBgmVolVal">30%</span></div><div class="dubOvRow"><label for="dubFxBgmDuck">Dub အသံလာရင် လျှော့မယ့်ပမာဏ</label><input type="range" id="dubFxBgmDuck" min="0" max="100" step="5" value="30"><span id="dubFxBgmDuckVal">30%</span></div></div><div class="hidden" id="dubToolPanel-color" data-dub-tool-panel="color"><div class="dubFxGrid"><button type="button" class="btn small ghost" data-dub-preset="normal">ပုံမှန်</button><button type="button" class="btn small ghost" data-dub-preset="cinema">Cinema</button><button type="button" class="btn small ghost" data-dub-preset="warm">Warm</button><button type="button" class="btn small ghost" data-dub-preset="vivid">Vivid</button><button type="button" class="btn small ghost" data-dub-preset="cool">Cool</button><button type="button" class="btn small ghost" data-dub-preset="bw">B&W</button></div><div class="dubOvRow"><label for="dubFxBright">အလင်း</label><input type="range" id="dubFxBright" min="40" max="160" step="1" value="100"><span id="dubFxBrightVal">100%</span></div><div class="dubOvRow"><label for="dubFxContrast">Contrast</label><input type="range" id="dubFxContrast" min="40" max="160" step="1" value="100"><span id="dubFxContrastVal">100%</span></div><div class="dubOvRow"><label for="dubFxSat">အရောင်ပြင်းအား</label><input type="range" id="dubFxSat" min="0" max="200" step="1" value="100"><span id="dubFxSatVal">100%</span></div></div><div class="hidden" id="dubToolPanel-speed" data-dub-tool-panel="speed"><div class="dubFxGrid"><button type="button" class="btn small ghost" data-dub-speed="0.5">0.5x</button><button type="button" class="btn small ghost" data-dub-speed="0.75">0.75x</button><button type="button" class="btn small ghost" data-dub-speed="1">1x</button><button type="button" class="btn small ghost" data-dub-speed="1.25">1.25x</button><button type="button" class="btn small ghost" data-dub-speed="1.5">1.5x</button><button type="button" class="btn small ghost" data-dub-speed="2">2x</button></div><div class="dubOvRow"><span id="dubFxSpeedState">Speed 1x</span></div></div><div class="hidden" id="dubToolPanel-fade" data-dub-tool-panel="fade"><div class="dubOvRow"><label for="dubFxFadeIn">Fade In (စက္ကန့်)</label><input type="range" id="dubFxFadeIn" min="0" max="5" step="0.5" value="0"><span id="dubFxFadeInVal">0s</span></div><div class="dubOvRow"><label for="dubFxFadeOut">Fade Out (စက္ကန့်)</label><input type="range" id="dubFxFadeOut" min="0" max="5" step="0.5" value="0"><span id="dubFxFadeOutVal">0s</span></div></div><div class="hidden" id="dubToolPanel-sticker" data-dub-tool-panel="sticker"><div class="dubEmojiGrid" id="dubEmojiGrid"></div><div class="dubOvRow"><button type="button" class="btn small primary" id="dubFxStickerImgBtn">🖼 ပုံ Sticker ရွေးမယ်</button><input type="file" id="dubFxStickerImgFile" accept="image/*" class="hidden"><button type="button" class="btn small ghost" id="dubOvStickerDel">ရွေးထားတာ ဖျက်မယ်</button></div><div id="dubOvStickerList"></div><div class="dubOvRow"><label for="dubOvStickerSize">Sticker အရွယ်</label><input type="range" id="dubOvStickerSize" min="24" max="320" step="2" value="96"><span id="dubOvStickerSizeVal">96</span></div></div><div class="hidden" id="dubToolPanel-eq" data-dub-tool-panel="eq"><div class="dubOvRow"><label for="dubFxOrigVol">မူလအသံ</label><input type="range" id="dubFxOrigVol" min="0" max="150" step="1" value="100"><span id="dubFxOrigVolVal">100%</span></div><div class="dubOvRow"><label for="dubFxBass">Bass</label><input type="range" id="dubFxBass" min="-12" max="12" step="1" value="0"><span id="dubFxBassVal">0dB</span></div><div class="dubOvRow"><label for="dubFxTreble">Treble</label><input type="range" id="dubFxTreble" min="-12" max="12" step="1" value="0"><span id="dubFxTrebleVal">0dB</span></div><div class="dubOvRow"><label for="dubFxNoise">ဆူညံသံ လျှော့မယ်</label><select id="dubFxNoise"><option value="0">မလျှော့ဘူး</option><option value="1">လျှော့မယ်</option></select></div></div><div class="hidden" id="dubToolPanel-crop" data-dub-tool-panel="crop"><div class="dubOvRow"><label for="dubFxZoom">Zoom</label><input type="range" id="dubFxZoom" min="100" max="300" step="5" value="100"><span id="dubFxZoomVal">100%</span></div><div class="dubOvRow"><label for="dubFxPanX">ဘယ်/ညာ ရွှေ့</label><input type="range" id="dubFxPanX" min="-50" max="50" step="1" value="0"><span id="dubFxPanXVal">0</span></div><div class="dubOvRow"><label for="dubFxPanY">အပေါ်/အောက် ရွှေ့</label><input type="range" id="dubFxPanY" min="-50" max="50" step="1" value="0"><span id="dubFxPanYVal">0</span></div><div class="dubOvRow"><button type="button" class="btn small ghost" id="dubFxCropReset">Crop ပြန်ထားမယ်</button></div></div><div class="hidden" id="dubToolPanel-card" data-dub-tool-panel="card"><div class="dubOvRow"><input type="text" id="dubFxIntroText" placeholder="Intro စာသား"><button type="button" class="btn small ghost" id="dubFxIntroPrev">Intro ကြည့်မယ်</button></div><div class="dubOvRow"><label for="dubFxIntroDur">Intro ကြာချိန် (စက္ကန့်)</label><input type="range" id="dubFxIntroDur" min="0" max="10" step="0.5" value="0"><span id="dubFxIntroDurVal">0s</span></div><div class="dubOvRow"><input type="text" id="dubFxOutroText" placeholder="Outro စာသား"><button type="button" class="btn small ghost" id="dubFxOutroPrev">Outro ကြည့်မယ်</button></div><div class="dubOvRow"><label for="dubFxOutroDur">Outro ကြာချိန် (စက္ကန့်)</label><input type="range" id="dubFxOutroDur" min="0" max="10" step="0.5" value="0"><span id="dubFxOutroDurVal">0s</span></div><div class="dubOvRow"><label for="dubFxCardBg">နောက်ခံအရောင်</label><input type="color" id="dubFxCardBg" value="#111318"><label for="dubFxCardColor">စာသားအရောင်</label><input type="color" id="dubFxCardColor" value="#ffffff"></div></div></div><div id="dubTlScroll">
+  </div></section></div><div class="hidden" id="dubPanelVideo"><section class="card" id="dubCardVideo"><h2>ဗီဒီယို ပြင်ဆင်ရန်</h2><div class="empty" id="dubVideoEmpty">ဗီဒီယို မထည့်ရသေးပါဘူး — အောက်က Timeline / Edit tools တွေကို အခုကတည်းက ကြိုပြင်ထားလို့ရတယ်။</div><div id="dubVideoSlot"></div></section><section class="card" id="dubCardTimeline" tabindex="0" aria-label="Dubbing Timeline"><h2>⏱ Timeline — CapCut လို ဖြတ်ညှပ်မယ်</h2><div class="dubTlBar"><div class="ctools" role="toolbar" aria-label="Edit tools"><button type="button" id="dubTlHome" class="ct" aria-label="အစကို သွားမယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14L9 12z"></path><path d="M5 5v14"></path></svg></button><button type="button" id="dubTlPlay" class="ct" aria-label="ဖွင့် / ရပ်">▶</button><button type="button" id="dubTlEnd" class="ct" aria-label="အဆုံးကို သွားမယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14l10-7z"></path><path d="M19 5v14"></path></svg></button><span class="ctsep"></span><button type="button" class="ct" id="dubTlSplit" aria-label="စာတန်း ခွဲမယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"></path></svg></button><span class="ctsep"></span><button type="button" class="ct" id="dubSubPosReset" style="flex:1" aria-label="နေရာ ပြန်ထားမယ် (အောက်ခြေ အလယ်)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg></button><span class="ctsep"></span><button class="ct" id="dubTlTool_ratio" type="button" aria-label="အချိုးအစား (Ratio)" aria-pressed="false" data-dub-tool="ratio"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"></rect><path d="M3 8v8M21 8v8"></path></svg></button><button class="ct" id="dubTlTool_font" type="button" aria-label="ဖောင့်" aria-pressed="false" data-dub-tool="font"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 9 6l5 14M6 15h6M16 20l3-8 2 8M17 18h4"></path></svg></button><button class="ct" id="dubTlTool_size" type="button" aria-label="စာလုံးအရွယ်" aria-pressed="false" data-dub-tool="size"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8 6l5 12M5 14h6M16 18v-8M14 12l2-2 2 2M14 16l2 2 2-2"></path></svg></button><button class="ct" id="dubTlTool_style" type="button" aria-label="စာသား အရောင် / ဘောင်" aria-pressed="false" data-dub-tool="style"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3"></circle></svg></button><button class="ct" id="dubTlTool_audio" type="button" aria-label="အသံ" aria-pressed="false" data-dub-tool="audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path></svg></button><button class="ct" id="dubTlTool_preview" type="button" aria-label="နားထောင်" aria-pressed="false" data-dub-tool="preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"></path></svg></button><button class="ct" id="dubTlTool_logo" type="button" aria-label="Logo ထည့်မယ်" aria-pressed="false" data-dub-tool="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-4.5-4.5L6 21"></path></svg></button><button class="ct" id="dubTlTool_text" type="button" aria-label="စာသား ထည့်မယ်" aria-pressed="false" data-dub-tool="text"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16M9 20h6"></path></svg></button><button class="ct" id="dubTlTool_blur" type="button" aria-label="Blur ဖုံးမယ်" aria-pressed="false" data-dub-tool="blur"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2"></rect><path d="M7 10v4M11 10v4M15 10v4M19 10v4" opacity=".45"></path></svg></button><button class="ct" id="dubTlTool_bgm" type="button" aria-label="BGM ဂီတ" aria-pressed="false" data-dub-tool="bgm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></button><button class="ct" id="dubTlTool_color" type="button" aria-label="အရောင် Filter" aria-pressed="false" data-dub-tool="color"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 1 0 18z"></path></svg></button><button class="ct" id="dubTlTool_speed" type="button" aria-label="Video Speed" aria-pressed="false" data-dub-tool="speed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"></path></svg></button><button class="ct" id="dubTlTool_fade" type="button" aria-label="Fade / Transition" aria-pressed="false" data-dub-tool="fade"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18V6l8 6zM20 6v12l-8-6z" opacity=".7"></path></svg></button><button class="ct" id="dubTlTool_sticker" type="button" aria-label="Sticker" aria-pressed="false" data-dub-tool="sticker"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 14a4.5 4.5 0 0 0 7 0M9 9h.01M15 9h.01"></path></svg></button><button class="ct" id="dubTlTool_eq" type="button" aria-label="အသံ EQ" aria-pressed="false" data-dub-tool="eq"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16M2.5 9h5M9.5 15h5M16.5 7h5"></path></svg></button><button class="ct" id="dubTlTool_crop" type="button" aria-label="Crop / Zoom" aria-pressed="false" data-dub-tool="crop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14"></path></svg></button><button class="ct" id="dubTlTool_card" type="button" aria-label="Intro / Outro" aria-pressed="false" data-dub-tool="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M7 12h10M10 9h4"></path></svg></button><span class="ctsep"></span><button type="button" class="ct" id="dubTlUndoBtn" aria-label="ပြန်လှည့်မယ်" disabled>↩</button><button type="button" class="ct" id="dubTlRedoBtn" aria-label="ရှေ့ပြန်သွားမယ်" disabled>↪</button><span class="ctsp"></span><button type="button" id="dubTlZoomOut" class="ct" aria-label="Zoom ထွက်"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4M8 11h6"></path></svg></button><button type="button" id="dubTlFit" class="ct" aria-label="အပြည့်မြင်မယ်"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path></svg></button><button type="button" id="dubTlZoomIn" class="ct" aria-label="Zoom ဝင်"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4M8 11h6M11 8v6"></path></svg></button><input type="range" id="dubTlZoom" min="4" max="200" step="1" value="40" aria-label="Timeline zoom" class="hidden"></div><button type="button" class="ct" id="dubTlExport" aria-label="Export"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"></path></svg><span>Export</span></button></div><div class="ctsheet hidden" id="dubToolSheet"><div class="hidden" id="dubToolPanel-ratio" data-dub-tool-panel="ratio"></div><div class="hidden" id="dubToolPanel-font" data-dub-tool-panel="font"></div><div class="hidden" id="dubToolPanel-size" data-dub-tool-panel="size"></div><div class="hidden" id="dubToolPanel-style" data-dub-tool-panel="style"></div><div class="hidden" id="dubToolPanel-audio" data-dub-tool-panel="audio"></div><div class="hidden" id="dubToolPanel-preview" data-dub-tool-panel="preview"></div><div class="hidden" id="dubToolPanel-logo" data-dub-tool-panel="logo"><div class="dubOvRow"><button type="button" class="btn small primary" id="dubOvLogoBtn">🖼 Logo ပုံ ရွေးမယ်</button><input type="file" id="dubOvLogoFile" accept="image/*" class="hidden"><button type="button" class="btn small ghost" id="dubOvLogoDel">Logo ဖြုတ်မယ်</button><span id="dubOvLogoState"></span></div><div class="dubOvRow"><label for="dubOvLogoSize">Logo အရွယ်</label><input type="range" id="dubOvLogoSize" min="4" max="60" step="1" value="16"><span id="dubOvLogoSizeVal">16%</span></div><div class="dubOvRow"><label for="dubOvLogoOp">ဖျော့မှု</label><input type="range" id="dubOvLogoOp" min="10" max="100" step="5" value="100"><span id="dubOvLogoOpVal">100%</span></div></div><div class="hidden" id="dubToolPanel-text" data-dub-tool-panel="text"><div class="dubOvRow"><input type="text" id="dubOvTextIn" placeholder="ထည့်ချင်တဲ့ စာသား ရေးပါ"><button type="button" class="btn small primary g8plus" id="dubOvTextAdd" aria-label="စာသား ထည့်မယ်">+</button></div><div id="dubOvTextList"></div><div class="dubOvRow"><label for="dubOvTextSize">စာလုံးအရွယ်</label><input type="range" id="dubOvTextSize" min="16" max="160" step="2" value="48"><span id="dubOvTextSizeVal">48</span><label for="dubOvTextColor">အရောင်</label><input type="color" id="dubOvTextColor" value="#ffffff"><button type="button" class="btn small ghost" id="dubOvTextDel">ရွေးထားတာ ဖျက်မယ်</button></div></div><div class="hidden" id="dubToolPanel-blur" data-dub-tool-panel="blur"><div class="dubOvRow"><button type="button" class="btn small primary" id="dubOvBlurAdd">＋ Blur ထည့်မယ်</button><button type="button" class="btn small ghost" id="dubOvBlurDel">ရွေးထားတာ ဖျက်မယ်</button></div><div id="dubOvBlurList"></div><div class="dubOvRow"><label for="dubOvBlurW">အကျယ်</label><input type="range" id="dubOvBlurW" min="5" max="100" step="1" value="60"><span id="dubOvBlurWVal">60%</span></div><div class="dubOvRow"><label for="dubOvBlurH">အမြင့်</label><input type="range" id="dubOvBlurH" min="3" max="60" step="1" value="10"><span id="dubOvBlurHVal">10%</span></div><div class="dubOvRow"><label for="dubOvBlurStr">Blur အား</label><input type="range" id="dubOvBlurStr" min="4" max="60" step="2" value="24"><span id="dubOvBlurStrVal">24</span></div></div><div class="hidden" id="dubToolPanel-bgm" data-dub-tool-panel="bgm"><div class="dubOvRow"><button type="button" class="btn small primary" id="dubFxBgmBtn">🎵 BGM ရွေးမယ်</button><input type="file" id="dubFxBgmFile" accept="audio/*" class="hidden"><button type="button" class="btn small ghost" id="dubFxBgmDel">BGM ဖြုတ်မယ်</button><span id="dubFxBgmState">BGM မရှိသေးပါဘူး</span></div><div class="dubOvRow"><label for="dubFxBgmVol">BGM အသံ</label><input type="range" id="dubFxBgmVol" min="0" max="100" step="1" value="30"><span id="dubFxBgmVolVal">30%</span></div><div class="dubOvRow"><label for="dubFxBgmDuck">Dub အသံလာရင် လျှော့မယ့်ပမာဏ</label><input type="range" id="dubFxBgmDuck" min="0" max="100" step="5" value="30"><span id="dubFxBgmDuckVal">30%</span></div></div><div class="hidden" id="dubToolPanel-color" data-dub-tool-panel="color"><div class="dubFxGrid"><button type="button" class="btn small ghost" data-dub-preset="normal">ပုံမှန်</button><button type="button" class="btn small ghost" data-dub-preset="cinema">Cinema</button><button type="button" class="btn small ghost" data-dub-preset="warm">Warm</button><button type="button" class="btn small ghost" data-dub-preset="vivid">Vivid</button><button type="button" class="btn small ghost" data-dub-preset="cool">Cool</button><button type="button" class="btn small ghost" data-dub-preset="bw">B&W</button></div><div class="dubOvRow"><label for="dubFxBright">အလင်း</label><input type="range" id="dubFxBright" min="40" max="160" step="1" value="100"><span id="dubFxBrightVal">100%</span></div><div class="dubOvRow"><label for="dubFxContrast">Contrast</label><input type="range" id="dubFxContrast" min="40" max="160" step="1" value="100"><span id="dubFxContrastVal">100%</span></div><div class="dubOvRow"><label for="dubFxSat">အရောင်ပြင်းအား</label><input type="range" id="dubFxSat" min="0" max="200" step="1" value="100"><span id="dubFxSatVal">100%</span></div></div><div class="hidden" id="dubToolPanel-speed" data-dub-tool-panel="speed"><div class="dubFxGrid"><button type="button" class="btn small ghost" data-dub-speed="0.5">0.5x</button><button type="button" class="btn small ghost" data-dub-speed="0.75">0.75x</button><button type="button" class="btn small ghost" data-dub-speed="1">1x</button><button type="button" class="btn small ghost" data-dub-speed="1.25">1.25x</button><button type="button" class="btn small ghost" data-dub-speed="1.5">1.5x</button><button type="button" class="btn small ghost" data-dub-speed="2">2x</button></div><div class="dubOvRow"><span id="dubFxSpeedState">Speed 1x</span></div></div><div class="hidden" id="dubToolPanel-fade" data-dub-tool-panel="fade"><div class="dubOvRow"><label for="dubFxFadeIn">Fade In (စက္ကန့်)</label><input type="range" id="dubFxFadeIn" min="0" max="5" step="0.5" value="0"><span id="dubFxFadeInVal">0s</span></div><div class="dubOvRow"><label for="dubFxFadeOut">Fade Out (စက္ကန့်)</label><input type="range" id="dubFxFadeOut" min="0" max="5" step="0.5" value="0"><span id="dubFxFadeOutVal">0s</span></div></div><div class="hidden" id="dubToolPanel-sticker" data-dub-tool-panel="sticker"><div class="dubEmojiGrid" id="dubEmojiGrid"></div><div class="dubOvRow"><button type="button" class="btn small primary" id="dubFxStickerImgBtn">🖼 ပုံ Sticker ရွေးမယ်</button><input type="file" id="dubFxStickerImgFile" accept="image/*" class="hidden"><button type="button" class="btn small ghost" id="dubOvStickerDel">ရွေးထားတာ ဖျက်မယ်</button></div><div id="dubOvStickerList"></div><div class="dubOvRow"><label for="dubOvStickerSize">Sticker အရွယ်</label><input type="range" id="dubOvStickerSize" min="24" max="320" step="2" value="96"><span id="dubOvStickerSizeVal">96</span></div></div><div class="hidden" id="dubToolPanel-eq" data-dub-tool-panel="eq"><div class="dubOvRow"><label for="dubFxOrigVol">မူလအသံ</label><input type="range" id="dubFxOrigVol" min="0" max="150" step="1" value="100"><span id="dubFxOrigVolVal">100%</span></div><div class="dubOvRow"><label for="dubFxBass">Bass</label><input type="range" id="dubFxBass" min="-12" max="12" step="1" value="0"><span id="dubFxBassVal">0dB</span></div><div class="dubOvRow"><label for="dubFxTreble">Treble</label><input type="range" id="dubFxTreble" min="-12" max="12" step="1" value="0"><span id="dubFxTrebleVal">0dB</span></div><div class="dubOvRow"><label for="dubFxNoise">ဆူညံသံ လျှော့မယ်</label><select id="dubFxNoise"><option value="0">မလျှော့ဘူး</option><option value="1">လျှော့မယ်</option></select></div></div><div class="hidden" id="dubToolPanel-crop" data-dub-tool-panel="crop"><div class="dubOvRow"><label for="dubFxZoom">Zoom</label><input type="range" id="dubFxZoom" min="100" max="300" step="5" value="100"><span id="dubFxZoomVal">100%</span></div><div class="dubOvRow"><label for="dubFxPanX">ဘယ်/ညာ ရွှေ့</label><input type="range" id="dubFxPanX" min="-50" max="50" step="1" value="0"><span id="dubFxPanXVal">0</span></div><div class="dubOvRow"><label for="dubFxPanY">အပေါ်/အောက် ရွှေ့</label><input type="range" id="dubFxPanY" min="-50" max="50" step="1" value="0"><span id="dubFxPanYVal">0</span></div><div class="dubOvRow"><button type="button" class="btn small ghost" id="dubFxCropReset">Crop ပြန်ထားမယ်</button></div></div><div class="hidden" id="dubToolPanel-card" data-dub-tool-panel="card"><div class="dubOvRow"><input type="text" id="dubFxIntroText" placeholder="Intro စာသား"><button type="button" class="btn small ghost" id="dubFxIntroPrev">Intro ကြည့်မယ်</button></div><div class="dubOvRow"><label for="dubFxIntroDur">Intro ကြာချိန် (စက္ကန့်)</label><input type="range" id="dubFxIntroDur" min="0" max="10" step="0.5" value="0"><span id="dubFxIntroDurVal">0s</span></div><div class="dubOvRow"><input type="text" id="dubFxOutroText" placeholder="Outro စာသား"><button type="button" class="btn small ghost" id="dubFxOutroPrev">Outro ကြည့်မယ်</button></div><div class="dubOvRow"><label for="dubFxOutroDur">Outro ကြာချိန် (စက္ကန့်)</label><input type="range" id="dubFxOutroDur" min="0" max="10" step="0.5" value="0"><span id="dubFxOutroDurVal">0s</span></div><div class="dubOvRow"><label for="dubFxCardBg">နောက်ခံအရောင်</label><input type="color" id="dubFxCardBg" value="#111318"><label for="dubFxCardColor">စာသားအရောင်</label><input type="color" id="dubFxCardColor" value="#ffffff"></div></div></div><div id="dubTlScroll">
     <div id="dubTlInner">
       <div id="dubTlRuler"></div>
       <div class="tlTrack"><div class="tlTag">🎬 ဗီဒီယို</div><div class="tlLane" id="dubTlVideoLane"></div></div>
@@ -3480,6 +3480,8 @@ function dubFillVal(){
 function dubEven(n){return Math.max(2,Math.round(n/2)*2)}
 function dubOutputSize(srcW,srcH){
   srcW=+srcW||1280; srcH=+srcH||720;
+  var _g9c=window.__g9Crop&&window.__g9Crop("dub");
+  if(_g9c&&dubAspectVal()==="original"){srcW=Math.max(2,Math.round(_g9c.w*srcW));srcH=Math.max(2,Math.round(_g9c.h*srcH))}
   var aspect=dubAspectVal();
   if(aspect==="original"){
     var scale=Math.min(1,dubQualityCap()/Math.max(srcW,srcH));
@@ -4570,6 +4572,8 @@ function dubFxFilterStr(){
   return "brightness("+(dubFx.bright/100)+") contrast("+(dubFx.contrast/100)+") saturate("+(dubFx.sat/100)+")";
 }
 function dubFxCropRect(srcW,srcH){
+  var _g9=window.__g9Crop&&window.__g9Crop("dub");
+  if(_g9)return{x:_g9.x*srcW,y:_g9.y*srcH,w:_g9.w*srcW,h:_g9.h*srcH};
   var z=Math.max(1,dubFx.zoom||1);
   var w=srcW/z,h=srcH/z;
   var x=(srcW-w)/2+(dubFx.panX/50)*((srcW-w)/2);
@@ -4577,6 +4581,7 @@ function dubFxCropRect(srcW,srcH){
   x=Math.max(0,Math.min(srcW-w,x)); y=Math.max(0,Math.min(srcH-h,y));
   return{x:x,y:y,w:w,h:h};
 }
+window.__g9DubCropRect=dubFxCropRect;window.__g9DubOutputSize=dubOutputSize;
 function dubFxFadeAlpha(t,dur){
   var a=0;
   if(dubFx.fadeIn>0&&t<dubFx.fadeIn)a=Math.max(a,1-t/dubFx.fadeIn);
@@ -6295,8 +6300,7 @@ window.__dubSetStep=dubSetStep;
   function blk(id){var n=$(id);if(!n)return null;while(n.parentElement&&!n.parentElement.classList.contains("burngrid"))n=n.parentElement;return n.parentElement?n:null}
   function move(panel,ids){var host=$("dubToolPanel-"+panel);if(!host)return;ids.forEach(function(id){var b=blk(id);if(b)host.appendChild(b)})}
   move("ratio",["dubAspect","dubFillMode"]);
-  move("font",["dubFontFamily"]);
-  move("size",["dubFontSize"]);
+  move("font",["dubFontFamily","dubFontSize"]);
   move("style",["dubFontColor","dubFontBold","dubOutlineWidth","dubOutlineColor","dubOutlineOn"]);
   move("audio",["dubProv","dubSlotA","dubSlotB","dubVoiceSpeed","dubRate","dubDuck"]);
   move("preview",["dubPrevBtn"]);
@@ -7942,6 +7946,672 @@ document.addEventListener("click",function(e){
  if(studioAct.indexOf(b.id)>=0){var pv=document.getElementById("preview");if(!pv||!pv.getAttribute("src")){e.preventDefault();e.stopPropagation();noVideoToast()}return}
  if(b.id==="dubTlExport"||b.id==="dubExportBtn"){if(!window.dubFile){e.preventDefault();e.stopPropagation();noVideoToast()}}
 },true);
+})();
+</script>
+
+<style id="gold7-css">
+.g7card{margin-top:10px;padding:10px;border:1px solid rgba(233,180,76,.35);border-radius:12px;background:rgba(233,180,76,.04)}
+.g7card h3{margin:0 0 8px;font-size:14px;color:var(--acc,#e9b44c)}
+.g7row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.g7row input[type=text]{flex:1;min-width:130px}
+.g7status{font-size:12.5px;margin-top:8px;line-height:1.6;color:var(--mut,#a79f8d);white-space:pre-wrap}
+.g7voice{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:7px 8px;border:1px solid rgba(233,180,76,.25);border-radius:9px;margin-top:6px;font-size:13px}
+.g7tpl{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:8px}
+.g7tpl button{border:1px solid rgba(233,180,76,.35);border-radius:9px;padding:7px 2px;font-size:11px;cursor:pointer;background:#141519;color:#fff;min-height:44px}
+.g7tpl button span{display:block;font-weight:700;font-size:13px;margin-bottom:2px}
+@media(max-width:420px){.g7tpl{grid-template-columns:repeat(4,1fr)}}
+</style>
+<script>/* Gold7 free-all: voice clone, dub style templates, batch SRT */
+(function(){
+"use strict";
+function $(id){return document.getElementById(id)}
+function toast7(m){var t=$("toast");if(t){t.textContent=m;t.classList.add("show");clearTimeout(window.__g7t);window.__g7t=setTimeout(function(){t.classList.remove("show")},3200)}}
+function elKey(){try{return (localStorage.getItem("mt_el_key")||"").trim()}catch(e){return ""}}
+function esc(x){return String(x==null?"":x).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function errText(j,status){var d=j&&(j.detail||j.message||j.error);if(typeof d==="object"&&d)d=d.message||d.status||JSON.stringify(d);return (d?String(d):"HTTP "+status)}
+/* ---------- Voice clone (own ElevenLabs key) ---------- */
+var cloneVoices=[];
+function cloneCard(suffix){
+ var d=document.createElement("div");d.className="g7card";d.id="g7Clone"+suffix;
+ d.innerHTML='<h3>🎙️ Voice Clone (အခမဲ့ — ကိုယ့် ElevenLabs Key)</h3>'
+ +'<div class="g7row"><input type="text" id="g7CloneName'+suffix+'" placeholder="Clone အသံ အမည်" autocomplete="off">'
+ +'<label class="btn small ghost" style="cursor:pointer">အသံဖိုင် ရွေးမယ်<input type="file" id="g7CloneFile'+suffix+'" accept="audio/*" class="hidden"></label></div>'
+ +'<div class="g7row"><button type="button" class="btn small" id="g7CloneRec'+suffix+'">⏺ အသံသွင်းမယ်</button>'
+ +'<button type="button" class="btn small primary" id="g7CloneGo'+suffix+'">Clone လုပ်မယ်</button>'
+ +'<button type="button" class="btn small ghost" id="g7CloneList'+suffix+'">Clone စာရင်း</button></div>'
+ +'<div class="g7status" id="g7CloneStatus'+suffix+'"></div><div id="g7CloneVoices'+suffix+'"></div>';
+ return d;
+}
+function setStatus(suffix,m){var e=$("g7CloneStatus"+suffix);if(e)e.textContent=m}
+function renderClones(){
+ ["Tts","Dub"].forEach(function(suffix){
+  var box=$("g7CloneVoices"+suffix);if(!box)return;
+  if(!cloneVoices.length){box.innerHTML='<div class="g7status">Clone အသံ မရှိသေးပါဘူး</div>';return}
+  box.innerHTML=cloneVoices.map(function(v){
+   return '<div class="g7voice"><span>'+esc(v.name)+'</span><span>'
+   +'<button type="button" class="btn small ghost" data-g7-use="'+esc(v.voice_id)+'">သုံးမယ်</button> '
+   +'<button type="button" class="btn small ghost" data-g7-del="'+esc(v.voice_id)+'">ဖျက်မယ်</button></span></div>'}).join("");
+ });
+}
+function useVoice(id){
+ var sel=$("elVoice");if(sel){var o=document.createElement("option");o.value=id;o.textContent="Clone — "+id.slice(0,8);sel.appendChild(o);sel.value=id;sel.dispatchEvent(new Event("change",{bubbles:true}))}
+ var cu=$("elVoiceCustom");if(cu)cu.value=id;
+ ["dubSlotA","dubSlotB"].forEach(function(sid){var s2=$(sid);if(s2){var o2=document.createElement("option");o2.value="eleven:"+id;o2.textContent="Clone — "+id.slice(0,8);s2.appendChild(o2)}});
+ toast7("Clone အသံ ရွေးပြီးပြီ — TTS/Dubbing မှာ သုံးလို့ရပြီ");
+}
+async function listClones(suffix){
+ var key=elKey();if(!key){setStatus(suffix,"ElevenLabs API Key အရင် ထည့်ပါ (Settings)");toast7("ElevenLabs API Key အရင် ထည့်ပါ");return}
+ setStatus(suffix,"Clone စာရင်း ဆွဲနေပါတယ်…");
+ try{
+  var r=await fetch("https://api.elevenlabs.io/v2/voices?page_size=100",{headers:{"xi-api-key":key}});
+  var j=await r.json().catch(function(){return null});
+  if(!r.ok)throw new Error(errText(j,r.status));
+  var vs=(j&&j.voices)||[];
+  cloneVoices=vs.filter(function(v){return v.category==="cloned"||v.category==="professional"});
+  renderClones();setStatus(suffix,"Clone အသံ "+cloneVoices.length+" ခု ရှိတယ်");
+ }catch(e){setStatus(suffix,"စာရင်း ဆွဲမရပါဘူး — "+e.message)}
+}
+async function createClone(suffix){
+ var key=elKey();if(!key){setStatus(suffix,"ElevenLabs API Key အရင် ထည့်ပါ (Settings)");toast7("ElevenLabs API Key အရင် ထည့်ပါ");return}
+ var name=($("g7CloneName"+suffix).value||"").trim();
+ var f=$("g7CloneFile"+suffix).files&&$("g7CloneFile"+suffix).files[0];
+ if(!name){setStatus(suffix,"Clone အသံ အမည် အရင် ရေးပါ");return}
+ if(!f){setStatus(suffix,"အသံဖိုင် အရင် ရွေးပါ (သို့) အသံသွင်းပါ");return}
+ var btn=$("g7CloneGo"+suffix);btn.disabled=true;setStatus(suffix,"Clone လုပ်နေပါတယ်… ခဏစောင့်ပါ");
+ try{
+  var fd=new FormData();fd.append("name",name);fd.append("files",f);
+  var r=await fetch("https://api.elevenlabs.io/v1/voices/add",{method:"POST",headers:{"xi-api-key":key},body:fd});
+  var j=await r.json().catch(function(){return null});
+  if(!r.ok)throw new Error(errText(j,r.status));
+  setStatus(suffix,"Clone ပြီးပြီ — "+name);toast7("Voice clone ပြီးပြီ");
+  if(j&&j.voice_id)useVoice(j.voice_id);
+  listClones(suffix);
+ }catch(e){setStatus(suffix,"Clone မရပါဘူး — "+e.message+" (Starter plan နှင့်အထက် လိုပြီး voice slot ကျန်မှ ရမယ်)")}
+ btn.disabled=false;
+}
+async function deleteClone(id,suffix){
+ var key=elKey();if(!key){toast7("ElevenLabs API Key အရင် ထည့်ပါ");return}
+ if(!confirm("ဒီ clone အသံကို ဖျက်မလား?"))return;
+ try{
+  var r=await fetch("https://api.elevenlabs.io/v1/voices/"+encodeURIComponent(id),{method:"DELETE",headers:{"xi-api-key":key}});
+  if(!r.ok){var j=await r.json().catch(function(){return null});throw new Error(errText(j,r.status))}
+  toast7("Clone ဖျက်ပြီးပြီ");listClones(suffix);
+ }catch(e){toast7("ဖျက်မရပါဘူး — "+e.message)}
+}
+function bindClone(suffix){
+ var rec=null,chunks=[];
+ $("g7CloneGo"+suffix).addEventListener("click",function(){createClone(suffix)});
+ $("g7CloneList"+suffix).addEventListener("click",function(){listClones(suffix)});
+ $("g7CloneFile"+suffix).addEventListener("change",function(){var f=this.files&&this.files[0];if(f)setStatus(suffix,"အသံဖိုင် — "+f.name+" ("+Math.round(f.size/1024)+" KB)")});
+ $("g7CloneRec"+suffix).addEventListener("click",async function(){
+  var btn=this;
+  if(rec&&rec.state==="recording"){rec.stop();return}
+  try{
+   var stream=await navigator.mediaDevices.getUserMedia({audio:true});
+   chunks=[];rec=new MediaRecorder(stream);
+   rec.ondataavailable=function(e){chunks.push(e.data)};
+   rec.onstop=function(){stream.getTracks().forEach(function(t){t.stop()});btn.textContent="⏺ အသံသွင်းမယ်";
+    var blob=new Blob(chunks,{type:rec.mimeType||"audio/webm"});
+    var file=new File([blob],"clone-sample.webm",{type:blob.type});
+    var dt=new DataTransfer();dt.items.add(file);$("g7CloneFile"+suffix).files=dt.files;
+    setStatus(suffix,"အသံသွင်းပြီးပြီ ("+Math.round(blob.size/1024)+" KB) — Clone လုပ်မယ် နှိပ်ပါ")};
+   rec.start();btn.textContent="⏹ ရပ်မယ်";setStatus(suffix,"အသံသွင်းနေပါတယ်… စကားပြောပါ");
+  }catch(e){setStatus(suffix,"မိုက်ခရိုဖုန်း ခွင့် မရပါဘူး — အသံဖိုင် ရွေးသုံးပါ")}
+ });
+ $("g7Clone"+suffix).addEventListener("click",function(e){
+  var u=e.target.closest("[data-g7-use]"),d=e.target.closest("[data-g7-del]");
+  if(u)useVoice(u.getAttribute("data-g7-use"));
+  if(d)deleteClone(d.getAttribute("data-g7-del"),suffix);
+ });
+}
+/* ---------- Subtitle style templates (Dubbing; Studio presets exist) ---------- */
+var TPLS=[
+ ["Classic","#ffffff","#000000",4,30,1],["Gold","#e9b44c","#000000",4,32,1],
+ ["Yellow","#ffe600","#000000",5,32,1],["Clean","#ffffff","#000000",0,28,0],
+ ["Cinema","#f5eeda","#1a1206",3,28,1],["Neon","#7CFCFF","#001a22",4,32,1],
+ ["Pink","#ffb7d5","#2a0016",4,32,1],["Big","#ffffff","#000000",6,42,1]];
+function applyTpl(t){
+ function set(id,v){var e=$(id);if(e){e.value=v;e.dispatchEvent(new Event("input",{bubbles:true}));e.dispatchEvent(new Event("change",{bubbles:true}))}}
+ set("dubFontColor",t[1]);set("dubOutlineColor",t[2]);set("dubOutlineWidth",t[3]);
+ set("dubOutlineOn",t[3]>0?"1":"0");set("dubFontSize",t[4]);set("dubFontBold",String(t[5]));
+ var v=$("dubFontSizeVal");if(v)v.textContent=t[4];
+ var ov=$("dubOutlineWidthVal");if(ov)ov.textContent=t[3];
+ toast7("Style template — "+t[0]+" သုံးပြီးပြီ");
+}
+/* ---------- Batch SRT export from saved projects ---------- */
+function srtTime(sec){sec=Math.max(0,+sec||0);var h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s2=Math.floor(sec%60),ms=Math.round((sec-Math.floor(sec))*1000);
+ function p(n,l){return String(n).padStart(l||2,"0")}return p(h)+":"+p(m)+":"+p(s2)+","+p(ms,3)}
+function download7(blob,name){var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},800)}
+async function batchSrt(statusEl){
+ statusEl.textContent="Project တွေ ဖတ်နေပါတယ်…";
+ try{
+  var items=await new Promise(function(res,rej){
+   var rq=indexedDB.open("movie-translate-projects",1);
+   rq.onsuccess=function(){var db=rq.result,out=[];
+    try{var cur=db.transaction("projects","readonly").objectStore("projects").openCursor();
+    cur.onsuccess=function(){var c=cur.result;if(c){if(String(c.key).indexOf("named:")===0)out.push(c.value);c.continue()}else{db.close();res(out)}};
+    cur.onerror=function(){rej(cur.error)}}catch(e){rej(e)}};
+   rq.onerror=function(){rej(rq.error)}});
+  var done=0,skipped=0;
+  for(var i=0;i<items.length;i++){
+   var d=items[i],segs=(d&&d.segments)||[];
+   var lines=segs.filter(function(s){return (s.my||s.text||"").trim()});
+   if(!lines.length){skipped++;continue}
+   var srt=lines.map(function(s,idx){return (idx+1)+"\n"+srtTime(s.start)+" --> "+srtTime(s.end)+"\n"+(s.my||s.text).trim()+"\n"}).join("\n");
+   var name=String(d.name||("project-"+(i+1))).replace(/[\\/:*?"<>|]/g,"_")+".srt";
+   download7(new Blob(["\ufeff"+srt],{type:"text/plain;charset=utf-8"}),name);done++;
+   statusEl.textContent="SRT ထုတ်နေပါတယ်… "+done+" / "+items.length;
+   await new Promise(function(r){setTimeout(r,450)});
+  }
+  statusEl.textContent=done?("Batch SRT ပြီးပြီ — "+done+" ဖိုင် ထုတ်ပြီးပြီ"+(skipped?"၊ စာတန်းမရှိလို့ "+skipped+" ခု ကျော်ခဲ့တယ်":""))
+   :"ထုတ်စရာ မရှိပါဘူး — သိမ်းထားတဲ့ project မှာ စာတန်း မရှိသေးဘူး";
+ }catch(e){statusEl.textContent="Batch SRT မရပါဘူး — "+e.message}
+}
+/* ---------- Inject UI ---------- */
+function inject(){
+ var el=$("elLoadVoices");
+ if(el&&!$("g7CloneTts")){var host=el.closest(".grid2")||el.parentNode;host.parentNode.insertBefore(cloneCard("Tts"),host.nextSibling);bindClone("Tts")}
+ var prov=$("dubProv");
+ if(prov&&!$("g7CloneDub")){var wrap=prov.closest(".full")||prov.parentNode;wrap.parentNode.insertBefore(cloneCard("Dub"),wrap.nextSibling);bindClone("Dub")}
+ var txtPanel=$("dubToolPanel-text");
+ if(txtPanel&&!$("g7TplDub")){
+  var d=document.createElement("div");d.className="g8tplWrap";d.id="g7TplDub";
+  d.innerHTML='<div class="g8tplLabel">Style</div><div class="g7tpl">'
+   +TPLS.map(function(t,i){return '<button type="button" data-g7-tpl="'+i+'"><span style="color:'+t[1]+';text-shadow:0 0 3px '+t[2]+'">Aa</span>'+t[0]+'</button>'}).join("")+'</div>';
+  txtPanel.appendChild(d);
+  d.addEventListener("click",function(e){var b=e.target.closest("[data-g7-tpl]");if(b)applyTpl(TPLS[+b.getAttribute("data-g7-tpl")])});
+ }
+ var bk=$("backupExportBtn");
+ if(bk&&!$("g7BatchSrt")){
+  var row=document.createElement("div");row.className="row";row.style.marginTop="8px";
+  row.innerHTML='<button class="btn ghost" id="g7BatchSrt" type="button">📦 Project အားလုံး SRT Batch ထုတ်မယ်</button>';
+  bk.closest(".row").parentNode.insertBefore(row,bk.closest(".row").nextSibling);
+  var st=$("backupStatus");
+  $("g7BatchSrt").addEventListener("click",function(){batchSrt(st||row)});
+ }
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",inject);else inject();
+window.__g7={applyTpl:applyTpl,batchSrt:batchSrt,listClones:listClones};
+})();
+</script>
+<style id="gold8-css">
+/* Gold8: templates inside Add text tool, + button, slim sliders */
+.g8tplWrap{margin-top:10px;padding-top:8px;border-top:1px solid rgba(233,180,76,.22)}
+.g8tplLabel{font-size:11.5px;color:var(--mut,#a79f8d);margin-bottom:2px}
+.g8tplWrap .g7tpl{margin-top:4px;gap:6px}
+.g8tplWrap .g7tpl button{min-height:38px;padding:5px 2px;font-size:10.5px;border-radius:8px}
+.g8tplWrap .g7tpl button span{font-size:12px;margin-bottom:1px}
+button.g8plus{flex:0 0 40px!important;width:40px!important;max-width:40px;height:40px;min-height:40px;padding:0;border-radius:10px;font-size:22px;line-height:1;font-weight:600;display:inline-flex;align-items:center;justify-content:center}
+input[type=range]{-webkit-appearance:none;appearance:none;height:18px!important;min-height:0!important;border:none!important;padding:0!important;box-shadow:none!important;background:transparent!important;margin:0;background:transparent!important;cursor:pointer;accent-color:#e9b44c}
+input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:rgba(233,180,76,.35)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:14px;height:14px;margin-top:-5.5px;border-radius:50%;background:#e9b44c;border:1px solid rgba(0,0,0,.45);box-shadow:0 1px 3px rgba(0,0,0,.5)}
+input[type=range]::-moz-range-track{height:3px;border-radius:2px;background:rgba(233,180,76,.35)}
+input[type=range]::-moz-range-thumb{width:13px;height:13px;border-radius:50%;background:#e9b44c;border:1px solid rgba(0,0,0,.45)}
+#dubToolPanel-text .dubOvRow:first-child{flex-wrap:nowrap}
+#dubToolPanel-text #dubOvTextIn{flex:1;min-width:0}
+input[type=color]{height:34px!important;min-height:34px!important;padding:2px!important}
+</style>
+
+<style id="gold9-css">
+/* Gold9: logo + only, real crop, font+size merged, dub font upload */
+#dubToolPanel-logo .dubOvRow,#stToolPanel-logo .dubOvRow,.g9nobox{border:none!important;background:transparent!important;box-shadow:none!important;padding:4px 0!important}
+button.g9plus{flex:0 0 40px!important;width:40px!important;max-width:40px;height:40px;min-height:40px;padding:0!important;border-radius:10px;font-size:22px;line-height:1;font-weight:600;display:inline-flex;align-items:center;justify-content:center}
+.g9cropBar{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.g9cropBar button{min-height:34px;padding:4px 10px;border-radius:8px;font-size:12.5px}
+.g9cropBar button[aria-pressed="true"]{background:#e9b44c;color:#111;border-color:#e9b44c;font-weight:700}
+.g9cropStat{font-size:12px;color:var(--mut,#a79f8d)}
+.g9cropOv{position:absolute;inset:0;z-index:60;touch-action:none}
+.g9cropShade{position:absolute;background:rgba(0,0,0,.55);pointer-events:none}
+.g9cropRect{position:absolute;border:2px solid #e9b44c;box-sizing:border-box;cursor:move;touch-action:none;box-shadow:0 0 0 1px rgba(0,0,0,.6)}
+.g9cropRect:before,.g9cropRect:after{content:"";position:absolute;background:rgba(233,180,76,.35);pointer-events:none}
+.g9cropRect:before{left:33.33%;top:0;width:1px;height:100%;box-shadow:calc(100%/2) 0 0 rgba(233,180,76,.35)}
+.g9cropRect:after{top:33.33%;left:0;height:1px;width:100%}
+.g9h{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;background:#e9b44c;border:2px solid #111;border-radius:6px;box-sizing:border-box;touch-action:none;z-index:2}
+.g9fontRow{display:flex;gap:8px;align-items:center}
+.g9fontRow select{flex:1;min-width:0}
+.g9fontStat{font-size:12px;color:var(--mut,#a79f8d);margin-top:4px}
+#dubTlTool_size{display:none!important}
+#vlibFab{bottom:calc(76px + env(safe-area-inset-bottom))!important;left:12px!important;z-index:80!important}
+</style>
+
+<script>
+/* Gold9: logo + only / real crop / font+size merged / dubbing font upload */
+(function(){ "use strict";
+function $(id){return document.getElementById(id)}
+function toast9(m){try{toast(m)}catch(e){var t=$("toast");if(t){t.textContent=m;t.classList.add("show");setTimeout(function(){t.classList.remove("show")},2600)}}}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+
+/* ---------- 1. Logo: + only, no boxes ---------- */
+function logoPlus(){
+  var b=$("dubOvLogoBtn");
+  if(b&&b.textContent.trim()!=="+"){b.textContent="+";b.classList.add("g9plus");b.setAttribute("aria-label","Logo ပုံ ထည့်မယ်");b.title="Logo";}
+  var d=$("dubOvLogoDel");
+  if(d&&d.textContent.trim()!=="×"){d.textContent="×";d.classList.add("g9plus");d.setAttribute("aria-label","Logo ဖြုတ်မယ်");}
+  var lp=$("logoPick");
+  if(lp&&lp.textContent.trim()!=="+"){lp.textContent="+";lp.classList.add("g9plus");lp.setAttribute("aria-label","Logo ပုံ ထည့်မယ်");}
+  var lr=$("logoRemove");
+  if(lr&&lr.textContent.indexOf("ဖြုတ်")>=0){lr.textContent="×";lr.classList.add("g9plus");lr.setAttribute("aria-label","Logo ဖြုတ်မယ်");}
+  /* unbox logo rows/panels */
+  ["dubToolPanel-logo"].forEach(function(id){var p=$(id);if(p){p.style.border="none";p.style.background="transparent";p.style.boxShadow="none";
+    Array.prototype.forEach.call(p.querySelectorAll(".dubOvRow"),function(r){r.classList.add("g9nobox")})}});
+  if(lp){var blk=lp.closest(".full")||lp.parentElement;
+    if(blk){blk.classList.add("g9nobox");
+      Array.prototype.forEach.call(blk.querySelectorAll("label.f"),function(l){if(l.textContent.indexOf("Logo")>=0)l.style.display="none"})}}
+}
+
+/* ---------- 2. Real crop ---------- */
+var ASPECTS=[["free","Free",0],["16:9","16:9",16/9],["9:16","9:16",9/16],["1:1","1:1",1],["4:5","4:5",4/5]];
+var cropState={};
+try{cropState=JSON.parse(localStorage.getItem("mt_g9_crop")||"{}")}catch(e){cropState={}}
+/* cropState.dub / .st = {x,y,w,h,aspect,applied} normalized 0..1 of source frame */
+function saveCrop(){try{localStorage.setItem("mt_g9_crop",JSON.stringify(cropState))}catch(e){}}
+function getCrop(kind){var c=cropState[kind];return (c&&c.applied&&c.w>0.02&&c.h>0.02)?c:null}
+window.__g9Crop=function(kind){return getCrop(kind)};
+
+function stageOf(kind){return kind==="dub"?$("dubStage"):$("vwrap")}
+function videoOf(kind){return kind==="dub"?$("dubVideo"):$("preview")}
+function panelOf(kind){return kind==="dub"?$("dubToolPanel-crop"):$("stToolPanel-crop")}
+/* displayed video content rect inside stage (object-fit contain / natural) */
+function contentRect(kind){
+  var st=stageOf(kind),v=videoOf(kind);if(!st||!v)return null;
+  var sr=st.getBoundingClientRect(),vr=v.getBoundingClientRect();
+  var vw=v.videoWidth||16,vh=v.videoHeight||9;
+  var k=Math.min(vr.width/vw,vr.height/vh);
+  var w=vw*k,h=vh*k;
+  return{left:vr.left-sr.left+(vr.width-w)/2,top:vr.top-sr.top+(vr.height-h)/2,width:w,height:h,stageW:sr.width,stageH:sr.height};
+}
+function ensureOverlay(kind){
+  var st=stageOf(kind);if(!st)return null;
+  var id="g9CropOv-"+kind,ov=$(id);
+  if(ov)return ov;
+  ov=document.createElement("div");ov.id=id;ov.className="g9cropOv hidden";
+  ov.innerHTML='<div class="g9cropShade" data-sh="t"></div><div class="g9cropShade" data-sh="b"></div>'+
+    '<div class="g9cropShade" data-sh="l"></div><div class="g9cropShade" data-sh="r"></div>'+
+    '<div class="g9cropRect" id="g9CropRect-'+kind+'">'+
+    ["nw","n","ne","e","se","s","sw","w"].map(function(h){
+      var pos={nw:"left:0;top:0;cursor:nwse-resize",n:"left:50%;top:0;cursor:ns-resize",ne:"left:100%;top:0;cursor:nesw-resize",
+      e:"left:100%;top:50%;cursor:ew-resize",se:"left:100%;top:100%;cursor:nwse-resize",s:"left:50%;top:100%;cursor:ns-resize",
+      sw:"left:0;top:100%;cursor:nesw-resize",w:"left:0;top:50%;cursor:ew-resize"}[h];
+      return '<span class="g9h" data-h="'+h+'" style="'+pos+'"></span>'}).join("")+"</div>";
+  st.appendChild(ov);
+  bindDrag(kind,ov);
+  return ov;
+}
+function curRect(kind){
+  var c=cropState[kind];
+  if(c&&c.w>0.02)return{x:c.x,y:c.y,w:c.w,h:c.h,aspect:c.aspect||"free"};
+  return{x:0.08,y:0.08,w:0.84,h:0.84,aspect:"free"};
+}
+function layoutOverlay(kind){
+  var ov=ensureOverlay(kind),cr=contentRect(kind);if(!ov||!cr)return;
+  var r=curRect(kind),rect=$("g9CropRect-"+kind);
+  var L=cr.left+r.x*cr.width,T=cr.top+r.y*cr.height,W=r.w*cr.width,H=r.h*cr.height;
+  rect.style.left=L+"px";rect.style.top=T+"px";rect.style.width=W+"px";rect.style.height=H+"px";
+  function sh(name,l,t,w,h){var e=ov.querySelector('[data-sh="'+name+'"]');if(!e)return;
+    e.style.left=l+"px";e.style.top=t+"px";e.style.width=Math.max(0,w)+"px";e.style.height=Math.max(0,h)+"px"}
+  sh("t",cr.left,cr.top,cr.width,T-cr.top);
+  sh("b",cr.left,T+H,cr.width,cr.top+cr.height-(T+H));
+  sh("l",cr.left,T,L-cr.left,H);
+  sh("r",L+W,T,cr.left+cr.width-(L+W),H);
+  var stat=$("g9CropStat-"+kind);
+  if(stat){var v=videoOf(kind),vw=v&&v.videoWidth||0,vh=v&&v.videoHeight||0;
+    stat.textContent=vw?("Crop: "+Math.round(r.w*vw)+"×"+Math.round(r.h*vh)+" px"):"Crop";}
+}
+function setRect(kind,r,aspect){
+  r.w=clamp(r.w,0.05,1);r.h=clamp(r.h,0.05,1);
+  r.x=clamp(r.x,0,1-r.w);r.y=clamp(r.y,0,1-r.h);
+  var prev=cropState[kind]||{};
+  cropState[kind]={x:r.x,y:r.y,w:r.w,h:r.h,aspect:aspect||prev.aspect||"free",applied:!!prev.applied};
+  layoutOverlay(kind);
+}
+function applyAspect(kind,name,ratio){
+  var v=videoOf(kind),vw=v&&v.videoWidth||16,vh=v&&v.videoHeight||9;
+  var r=curRect(kind);
+  if(ratio>0){
+    /* rect aspect in source pixels = ratio => (w*vw)/(h*vh)=ratio */
+    var target=ratio*vh/vw; /* w/h in normalized units */
+    var cx=r.x+r.w/2,cy=r.y+r.h/2;
+    var w=r.w,h=w/target;
+    if(h>1){h=1;w=h*target} if(w>1){w=1;h=w/target}
+    r={x:cx-w/2,y:cy-h/2,w:w,h:h};
+  }
+  setRect(kind,r,name);
+  syncAspectBtns(kind);
+}
+function syncAspectBtns(kind){
+  var p=panelOf(kind);if(!p)return;var cur=(cropState[kind]||{}).aspect||"free";
+  Array.prototype.forEach.call(p.querySelectorAll("[data-g9-asp]"),function(b){
+    b.setAttribute("aria-pressed",b.getAttribute("data-g9-asp")===cur?"true":"false")});
+}
+function bindDrag(kind,ov){
+  var drag=null;
+  ov.addEventListener("pointerdown",function(e){
+    var cr=contentRect(kind);if(!cr)return;
+    var h=e.target.getAttribute&&e.target.getAttribute("data-h");
+    var inRect=e.target.closest&&e.target.closest(".g9cropRect");
+    if(!h&&!inRect)return;
+    drag={id:e.pointerId,h:h||"move",sx:e.clientX,sy:e.clientY,r0:curRect(kind),cr:cr};
+    try{ov.setPointerCapture(e.pointerId)}catch(_){}
+    e.preventDefault();e.stopPropagation();
+  });
+  ov.addEventListener("pointermove",function(e){
+    if(!drag||e.pointerId!==drag.id)return;
+    var dx=(e.clientX-drag.sx)/drag.cr.width,dy=(e.clientY-drag.sy)/drag.cr.height;
+    var r={x:drag.r0.x,y:drag.r0.y,w:drag.r0.w,h:drag.r0.h};
+    var asp=(cropState[kind]||{}).aspect||"free";
+    var ratio=0;ASPECTS.forEach(function(a){if(a[0]===asp)ratio=a[2]});
+    var v=videoOf(kind),vw=v&&v.videoWidth||16,vh=v&&v.videoHeight||9;
+    var target=ratio>0?ratio*vh/vw:0;
+    if(drag.h==="move"){r.x+=dx;r.y+=dy}
+    else{
+      if(drag.h.indexOf("e")>=0)r.w+=dx;
+      if(drag.h.indexOf("s")>=0)r.h+=dy;
+      if(drag.h.indexOf("w")>=0){r.x+=dx;r.w-=dx}
+      if(drag.h.indexOf("n")>=0){r.y+=dy;r.h-=dy}
+      if(target>0&&drag.h.length===2){ /* corner: keep aspect, anchor opposite corner */
+        r.h=r.w/target;
+        if(drag.h.indexOf("n")>=0)r.y=drag.r0.y+drag.r0.h-r.h;
+      }
+    }
+    setRect(kind,r,asp);
+    e.preventDefault();
+  });
+  function end(e){if(drag&&e.pointerId===drag.id)drag=null}
+  ov.addEventListener("pointerup",end);ov.addEventListener("pointercancel",end);
+}
+function buildCropPanel(kind){
+  var p=panelOf(kind);if(!p||p.getAttribute("data-g9"))return;
+  p.setAttribute("data-g9","1");
+  /* remove zoom/pan sliders (real crop replaces them) */
+  Array.prototype.forEach.call(p.querySelectorAll("input[type=range]"),function(inp){
+    var row=inp.closest(".dubOvRow")||inp.parentElement;if(row)row.remove()});
+  var bar=document.createElement("div");bar.className="g9cropBar";
+  bar.innerHTML=ASPECTS.map(function(a){
+    return '<button type="button" class="btn small ghost" data-g9-asp="'+a[0]+'" aria-pressed="false">'+a[1]+"</button>"}).join("")+
+    '<button type="button" class="btn small primary" id="g9CropApply-'+kind+'">Crop သုံးမယ်</button>'+
+    '<button type="button" class="btn small ghost" id="g9CropReset-'+kind+'">ပြန်ထားမယ်</button>'+
+    '<span class="g9cropStat" id="g9CropStat-'+kind+'"></span>';
+  p.insertBefore(bar,p.firstChild);
+  bar.addEventListener("click",function(e){
+    var b=e.target.closest("[data-g9-asp]");
+    if(b){var name=b.getAttribute("data-g9-asp"),ratio=0;
+      ASPECTS.forEach(function(a){if(a[0]===name)ratio=a[2]});
+      applyAspect(kind,name,ratio);return}
+    if(e.target.id==="g9CropApply-"+kind){
+      var r=curRect(kind);
+      cropState[kind]={x:r.x,y:r.y,w:r.w,h:r.h,aspect:(cropState[kind]||{}).aspect||"free",applied:true};
+      saveCrop();applyPreviewCrop(kind);
+      toast9("Crop သုံးလိုက်ပြီ — Export မှာ ဒီအပိုင်းပဲ ပါမယ်");
+    }
+    if(e.target.id==="g9CropReset-"+kind){
+      delete cropState[kind];saveCrop();
+      setRect(kind,{x:0.08,y:0.08,w:0.84,h:0.84},"free");
+      cropState[kind].applied=false;saveCrop();
+      applyPreviewCrop(kind);syncAspectBtns(kind);
+      toast9("Crop မူရင်း ပြန်ထားပြီးပြီ");
+    }
+  });
+  /* old reset button: hide (new one replaces) */
+  var old=$(kind==="dub"?"dubFxCropReset":"stFxCropReset");
+  if(old){var orow=old.closest(".dubOvRow")||old.parentElement;if(orow&&orow!==bar)orow.style.display="none"}
+  syncAspectBtns(kind);
+}
+function cropOpen(kind){
+  var p=panelOf(kind);
+  return !!(p&&!p.classList.contains("hidden")&&p.offsetParent!==null);
+}
+function applyPreviewCrop(kind){
+  var v=videoOf(kind);if(!v)return;
+  var c=getCrop(kind);
+  if(c&&!cropOpen(kind)){
+    v.style.transformOrigin="0 0";
+    v.style.transform="translate("+(-c.x*100)+"%, "+(-c.y*100)+"%) scale("+(1/c.w)+", "+(1/c.h)+")";
+  }else if(cropOpen(kind)){
+    v.style.transform="";
+  }
+}
+function tickCrop(){
+  ["dub","st"].forEach(function(kind){
+    buildCropPanel(kind);
+    var ov=ensureOverlay(kind);if(!ov)return;
+    var open=cropOpen(kind);
+    ov.classList.toggle("hidden",!open);
+    if(open){var v=videoOf(kind);if(v&&v.style.transform)v.style.transform="";layoutOverlay(kind)}
+    else applyPreviewCrop(kind);
+  });
+}
+
+/* export: Dubbing crop rect in source coordinates */
+if(typeof dubFxCropRect==="function"){
+  var _origDubCrop=dubFxCropRect;
+  dubFxCropRect=function(srcW,srcH){
+    var c=getCrop("dub");
+    if(c)return{x:c.x*srcW,y:c.y*srcH,w:c.w*srcW,h:c.h*srcH};
+    return _origDubCrop(srcW,srcH);
+  };
+}
+if(typeof dubOutputSize==="function"){
+  var _origDubOut=dubOutputSize;
+  dubOutputSize=function(srcW,srcH){
+    var c=getCrop("dub");
+    var aspect=(typeof dubAspectVal==="function")?dubAspectVal():"original";
+    if(c&&aspect==="original")return _origDubOut(Math.round(c.w*srcW),Math.round(c.h*srcH));
+    return _origDubOut(srcW,srcH);
+  };
+}
+/* export: Studio via __stFxPre wrap */
+if(window.__stFxPre&&!window.__stFxPre.__g9){
+  var _origPre=window.__stFxPre;
+  var wrapped=function(cx,W,H){
+    _origPre(cx,W,H);
+    var c=getCrop("st");
+    if(c){cx.translate(-c.x*W,-c.y*H);cx.scale(1/c.w,1/c.h)}
+  };
+  wrapped.__g9=true;window.__stFxPre=wrapped;
+}
+if(window.__stFxCropRect){
+  var _origStCrop=window.__stFxCropRect;
+  window.__stFxCropRect=function(srcW,srcH){
+    var c=getCrop("st");
+    if(c)return{x:c.x*srcW,y:c.y*srcH,w:c.w*srcW,h:c.h*srcH};
+    return _origStCrop(srcW,srcH);
+  };
+  if(window.__stFx)window.__stFx.cropRect=window.__stFxCropRect;
+}
+
+/* ---------- 3+4. Font + size merged, Dubbing font upload ---------- */
+function fontMerge(){
+  /* remove separate size tool button (panel merged into font) */
+  var sb=$("dubTlTool_size");if(sb)sb.style.display="none";
+  var sp=$("dubToolPanel-size");if(sp)sp.classList.add("hidden");
+  var fp=$("dubToolPanel-font");if(!fp||fp.getAttribute("data-g9font"))return;
+  fp.setAttribute("data-g9font","1");
+  /* move size block in if move() change missed (already-moved DOM) */
+  var size=$("dubFontSize");
+  if(size&&!fp.contains(size)){
+    var blk=size;while(blk.parentElement&&!blk.parentElement.classList.contains("burngrid")&&blk.parentElement!==fp)blk=blk.parentElement;
+    fp.appendChild(blk);
+  }
+  /* upload row: + button + hidden input + status, beside family select */
+  var sel=$("dubFontFamily");
+  if(sel&&!$("dubFontUploadBtn")){
+    var row=document.createElement("div");row.className="g9fontRow";
+    row.innerHTML='<button type="button" class="btn small primary g9plus" id="dubFontUploadBtn" aria-label="ဖုန်းထဲက ဖောင့် ထည့်မယ်" title="Add font">+</button>'+
+      '<input type="file" id="dubFontFile" accept=".ttf,.otf,.woff,.woff2" class="hidden">';
+    var host=sel.closest("div")||sel.parentElement;
+    host.appendChild(row);
+    var stat=document.createElement("div");stat.className="g9fontStat";stat.id="dubFontStat";
+    host.appendChild(stat);
+    $("dubFontUploadBtn").addEventListener("click",function(){$("dubFontFile").click()});
+    $("dubFontFile").addEventListener("change",function(e){
+      var f=e.target.files&&e.target.files[0];if(f)addDubFont(f);
+      e.target.value="";
+    });
+  }
+  restoreDubFonts();
+}
+/* IndexedDB font library (same DB as Studio font library) */
+function fontDb(){return new Promise(function(res,rej){
+  var r=indexedDB.open("mt-font-library",1);
+  r.onupgradeneeded=function(){try{r.result.createObjectStore("fonts",{keyPath:"key"})}catch(e){}};
+  r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)}})}
+function fontTx(mode,fn){return fontDb().then(function(d){return new Promise(function(res,rej){
+  var t=d.transaction("fonts",mode),rq=fn(t.objectStore("fonts"));
+  t.oncomplete=function(){d.close();res(rq&&rq.result)};
+  t.onerror=t.onabort=function(){rej(t.error)}})})}
+function registerFace(family,buf){
+  var face=new FontFace(family,buf,{weight:"400 700"});
+  return face.load().then(function(){document.fonts.add(face);return face});
+}
+function addFontOption(family,selectIt){
+  var sel=$("dubFontFamily");if(!sel)return;
+  var exists=false;
+  Array.prototype.forEach.call(sel.options,function(o){if(o.value===family)exists=true});
+  if(!exists){var o=document.createElement("option");o.value=family;o.textContent=family+" 📱";sel.appendChild(o)}
+  if(selectIt){sel.value=family;sel.dispatchEvent(new Event("change",{bubbles:true}))}
+}
+function addDubFont(f){
+  var stat=$("dubFontStat");
+  var family=f.name.replace(/\.[^.]+$/,"").replace(/[^A-Za-z0-9 _-]/g," ").replace(/\s+/g," ").trim()||"CustomFont";
+  if(stat)stat.textContent="ဖောင့် ထည့်နေတယ်…";
+  f.arrayBuffer().then(function(buf){
+    return registerFace(family,buf).then(function(){
+      addFontOption(family,true);
+      try{localStorage.setItem("mt_dub_custom_font",family)}catch(e){}
+      if(stat)stat.textContent="ဖောင့် သုံးနေပြီ: "+family;
+      toast9("ဖောင့် ထည့်ပြီးပြီ: "+family);
+      /* persist file in IndexedDB (shared library) */
+      var rec={key:f.name+"|"+f.size,name:f.name,family:family,size:f.size,added:Date.now(),blob:f};
+      return fontTx("readwrite",function(s){return s.put(rec)}).catch(function(){
+        if(stat)stat.textContent="ဖောင့် သုံးနေပြီ: "+family+" (reload လုပ်ရင် ပြန်ထည့်ရမယ်)"});
+    });
+  }).catch(function(err){
+    if(stat)stat.textContent="ဖောင့် ထည့်မရဘူး: "+((err&&err.message)||err);
+    toast9("ဖောင့် ဖိုင် ဖတ်မရဘူး — .ttf/.otf/.woff ဖိုင် စစ်ပါ");
+  });
+}
+var _restored=false;
+function restoreDubFonts(){
+  if(_restored||!("indexedDB"in window))return;_restored=true;
+  fontTx("readonly",function(s){return s.getAll()}).then(function(recs){
+    (recs||[]).forEach(function(r){
+      if(!r||!r.blob||!r.family)return;
+      r.blob.arrayBuffer().then(function(buf){return registerFace(r.family,buf)})
+        .then(function(){addFontOption(r.family,false)}).catch(function(){});
+    });
+    var saved="";try{saved=localStorage.getItem("mt_dub_custom_font")||""}catch(e){}
+    if(saved)setTimeout(function(){addFontOption(saved,true)},600);
+  }).catch(function(){});
+}
+
+function init(){logoPlus();fontMerge();tickCrop()}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+setInterval(function(){logoPlus();fontMerge();tickCrop()},700);
+window.addEventListener("resize",function(){layoutOverlay("dub");layoutOverlay("st")});
+window.__g9={cropState:function(){return cropState},setRect:setRect,layout:layoutOverlay,addDubFont:addDubFont};
+})();
+</script>
+
+<style id="gold10-compact-panels">
+/* Gold10: compact mobile-fit tool dropdown panels/sheets */
+html body .ctsheet,html body #stToolSheet,html body .dubToolSheet{padding:10px!important;margin-top:6px!important;border-radius:12px!important;max-height:48vh;overflow-y:auto;overscroll-behavior:contain}
+html body .xpop{padding:10px!important;border-radius:12px!important;max-height:60vh;overflow-y:auto}
+html body .xpop>div{margin-bottom:8px!important}
+html body .ctsheet>div>div,html body .ctsheet>div>details,html body .ctsheet>div>.full{margin-bottom:8px}
+html body .ctsheet>div>div:last-child,html body .xpop>div:last-child{margin-bottom:0!important}
+html body :is(.ctsheet,.xpop) label.f{font-size:12px!important;line-height:1.35!important;margin-bottom:3px!important}
+html body :is(.ctsheet,.xpop) label{font-size:12px;line-height:1.35}
+html body :is(.ctsheet,.xpop) select,html body :is(.ctsheet,.xpop) input[type=text],html body :is(.ctsheet,.xpop) input[type=number],html body :is(.ctsheet,.xpop) input[type=password]{height:36px!important;min-height:36px!important;font-size:13px!important;padding:0 10px!important;border-radius:8px}
+html body :is(.ctsheet,.xpop) input[type=color]{height:36px!important;min-height:36px!important;padding:3px!important;border-radius:8px}
+html body :is(.ctsheet,.xpop) textarea{min-height:44px!important;padding:8px!important;font-size:13px!important;line-height:1.5!important}
+html body :is(.ctsheet,.xpop) .btn{min-height:36px!important;padding:6px 10px!important;font-size:13px!important;border-radius:9px}
+html body :is(.ctsheet,.xpop) .btn.small{min-height:34px!important;padding:5px 10px!important;font-size:12.5px!important}
+html body button.g8plus,html body button.g9plus{flex:0 0 36px!important;width:36px!important;max-width:36px!important;height:36px!important;min-height:36px!important;font-size:20px!important;border-radius:9px!important}
+html body :is(.ctsheet,.xpop) input[type=range]{height:22px!important;min-height:22px!important;margin:0!important}
+html body :is(.ctsheet,.xpop) :is(.burngrid,.grid2,.dubGrid){display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:8px!important}
+html body :is(.ctsheet,.xpop) :is(.burngrid,.grid2,.dubGrid)>.full{grid-column:1/-1}
+html body .dubOvRow{margin-top:8px!important;gap:6px!important}
+html body .dubOvRow:first-child{margin-top:0!important}
+html body .dubOvRow input[type=color]{flex:0 0 44px;width:44px!important}
+html body :is(.ctsheet,.xpop) .row{margin-top:8px!important;gap:6px!important}
+html body .dubToolHead{margin-bottom:8px!important}
+html body .dubToolHead b{font-size:14px!important}
+html body .dubToolClose{width:36px!important;height:36px!important;border-radius:9px!important}
+html body :is(.dubFxGrid,.stFxGrid){margin-top:8px!important;gap:6px!important}
+html body :is(.dubFxGrid,.stFxGrid) button{min-height:34px!important;padding:4px 8px!important;font-size:12.5px!important}
+html body .g8tplWrap{margin-top:8px!important;padding-top:6px!important}
+html body .g8tplWrap .g7tpl button,html body .g7tpl button{min-height:34px!important;padding:4px 2px!important}
+html body #dubOvTextList{margin-top:6px!important}
+html body #dubOvTextList:empty{display:none!important}
+html body :is(.ctsheet,.xpop) :is(.enginebar,.modebar,.subseg)>button{min-height:36px!important;padding:6px 4px!important;font-size:12.5px!important}
+html body :is(.ctsheet,.xpop) details>summary{min-height:36px!important;font-size:13px!important}
+html body :is(.ctsheet,.xpop) .shiftbox{padding:8px!important}
+html body :is(.ctsheet,.xpop) .burnbox{padding:10px!important;margin-top:8px!important;border-radius:12px!important}
+/* Font panel: select + upload (+) on one row, size slider tight below */
+html body #dubToolPanel-font>div:first-child{display:grid;grid-template-columns:minmax(0,1fr) 36px;gap:6px;align-items:end}
+html body #dubToolPanel-font>div:first-child>label{grid-column:1/-1}
+html body #dubToolPanel-font .g9fontRow{display:flex;margin:0!important}
+html body #dubToolPanel-font .g9fontStat{grid-column:1/-1;font-size:12px;margin-top:2px}
+html body #dubToolPanel-font .g9fontStat:empty{display:none!important}
+/* Ratio/style panels: short controls two-column */
+html body #dubToolPanel-ratio,html body #dubToolPanel-style{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+html body #dubToolPanel-ratio>div,html body #dubToolPanel-style>div{margin-bottom:0!important;min-width:0}
+html body #dubToolPanel-style>div:nth-child(3){grid-column:1/-1}
+/* Sticker grid buttons smaller */
+html body :is(#dubToolPanel-sticker,#stToolPanel-sticker) button{width:38px!important;height:38px!important;min-height:38px!important}
+@media(max-width:640px){
+ html body .ctsheet,html body #stToolSheet,html body .dubToolSheet{padding:10px!important}
+}
+
+html body :is(.ctsheet,.xpop) input[type=color]{box-sizing:border-box!important}
+html body .g7tpl button{height:34px!important;max-height:34px!important;overflow:hidden;line-height:1.15!important}
+html body .stOvRow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+html body .stOvRow:first-child{margin-top:0}
+html body .stOvRow input[type=range]{flex:1;min-width:110px}
+html body .stOvRow input[type=text]{flex:1;min-width:140px}
+html body .stOvRow input[type=color]{flex:0 0 44px;width:44px!important}
+</style>
+
+<style id="gold11-plusall-css">
+/* Gold11: every add button is + only */
+button.g11plus,label.g11plus{flex:0 0 36px!important;width:36px!important;max-width:36px!important;height:36px!important;min-height:36px!important;padding:0!important;border-radius:9px!important;font-size:20px!important;line-height:1!important;font-weight:600;display:inline-flex!important;align-items:center;justify-content:center;cursor:pointer}
+</style>
+<script>/* Gold11: all add buttons + only (Studio + Dubbing) */
+(function(){ "use strict";
+ var MAP={
+  addSeg:"စာကြောင်းအသစ် ထည့်မယ်", recapAddSeg:"စာကြောင်းအသစ် ထည့်မယ်",
+  fontPick:"ဖုန်းထဲက ဖောင့် ထည့်မယ်", recapFontPick:"ဖုန်းထဲက ဖောင့် ထည့်မယ်",
+  logoPick:"Logo ပုံ ထည့်မယ်", recapLogoPick:"Logo ပုံ ထည့်မယ်", dubOvLogoBtn:"Logo ပုံ ထည့်မယ်",
+  dubOvTextAdd:"စာသား ထည့်မယ်", dubFontUploadBtn:"ဖုန်းထဲက ဖောင့် ထည့်မယ်",
+  dubOvBlurAdd:"Blur ထည့်မယ်", stOvBlurAdd:"Blur ထည့်မယ်",
+  dubFxBgmBtn:"BGM ထည့်မယ်", stFxBgmBtn:"BGM ထည့်မယ်",
+  dubFxStickerImgBtn:"ပုံ Sticker ထည့်မယ်", stFxStickerImgBtn:"ပုံ Sticker ထည့်မယ်",
+  studioNewProjBtn:"Project အသစ် ထည့်မယ်", dubNewProjBtn:"Project အသစ် ထည့်မယ်",
+  ttsLoadTxt:".txt ဖိုင်က စာသား ထည့်မယ်", aiImgToSlide:"ဒီပုံကို slideshow ထဲ ထည့်မယ်"
+ };
+ function plus(el,label){
+  if(!el)return;
+  if(el.textContent.trim()!=="+")el.textContent="+";
+  el.classList.add("g11plus");
+  if(!el.classList.contains("primary"))el.classList.add("primary");
+  el.setAttribute("aria-label",label); el.title=label;
+ }
+ function apply(){
+  Object.keys(MAP).forEach(function(id){plus(document.getElementById(id),MAP[id])});
+  /* voice-clone sample file labels (TTS + Dubbing) */
+  ["g7CloneFileTts","g7CloneFileDub"].forEach(function(id){
+   var inp=document.getElementById(id); if(!inp)return;
+   var lab=inp.closest("label"); if(!lab)return;
+   Array.prototype.slice.call(lab.childNodes).forEach(function(n){if(n.nodeType===3)n.textContent="";});
+   if(!lab.querySelector(".g11plusSign")){var sp=document.createElement("span");sp.className="g11plusSign";sp.textContent="+";lab.insertBefore(sp,lab.firstChild);}
+   lab.classList.add("g11plus","primary"); lab.setAttribute("aria-label","အသံဖိုင် ထည့်မယ်"); lab.title="အသံဖိုင် ထည့်မယ်";
+  });
+ }
+ apply();
+ /* panels/cards injected after load */
+ var mo=new MutationObserver(function(){apply()});
+ mo.observe(document.body,{childList:true,subtree:true});
+ setTimeout(function(){mo.disconnect()},15000);
 })();
 </script>
 </body>
